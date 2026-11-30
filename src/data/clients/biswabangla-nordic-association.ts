@@ -1,10 +1,10 @@
 import logoImg from "@/assets/brand logo/biswabangla-nordic-association.png";
-import coverImg from "@/assets/projects/biswabangla-nordic-association/cover.png";
-import invitationImg from "@/assets/projects/biswabangla-nordic-association/opening-invitation.png";
-import homeImg from "@/assets/projects/biswabangla-nordic-association/homepage.png";
-import scheduleImg from "@/assets/projects/biswabangla-nordic-association/five-day-schedule.png";
-import venueImg from "@/assets/projects/biswabangla-nordic-association/venue-travel.png";
-import rsvpImg from "@/assets/projects/biswabangla-nordic-association/rsvp-mobile-experience.png";
+import coverImg from "@/assets/clients/biswabangla-nordic-association/cover.png";
+import invitationImg from "@/assets/clients/biswabangla-nordic-association/opening-invitation.png";
+import homeImg from "@/assets/clients/biswabangla-nordic-association/homepage.png";
+import scheduleImg from "@/assets/clients/biswabangla-nordic-association/five-day-schedule.png";
+import venueImg from "@/assets/clients/biswabangla-nordic-association/venue-travel.png";
+import rsvpImg from "@/assets/clients/biswabangla-nordic-association/rsvp-mobile-experience.png";
 
 export const biswabanglaNordicAssociation = {
     id: "biswabangla-nordic-association",

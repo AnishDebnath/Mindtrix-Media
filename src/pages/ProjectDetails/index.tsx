@@ -1,7 +1,8 @@
 import React, { useEffect } from 'react';
 import { useParams, Link, useNavigate } from 'react-router-dom';
 import { motion, useScroll, useTransform } from 'framer-motion';
-import { products } from '../../data/products';
+import { products, productItems } from '../../data/products';
+import { prebuiltProjects } from '../../data/pre-built-projects';
 import { CTA } from '../../components/sections';
 import ProjectDetailHeader from './ProjectDetailHeader';
 import TitleIconCapsule from '../../components/ui/TitleIconCapsule';
@@ -74,6 +75,10 @@ const ProductDetail: React.FC = () => {
                     title={product.title}
                     subtitle={product.subtitle}
                     liveLink={product.liveLink}
+                    buyLink={product.buyLink}
+                    customiseLink={product.customiseLink}
+                    isPrebuilt={prebuiltProjects.some(p => p.id === product.id)}
+                    isProduct={productItems.some(p => p.id === product.id)}
                     logo={(product as any).logo}
                 />
 
@@ -158,7 +163,7 @@ const ProductDetail: React.FC = () => {
                                     viewport={{ once: true, margin: "-100px" }}
                                     className={`aspect-video w-full rounded-[1.2rem] overflow-hidden shadow-2xl ring-1 ring-slate-900/5 dark:ring-white/10 ${block.className}`}
                                 >
-                                    <img src={block.src} alt={block.alt} loading="lazy" className="w-full h-auto" />
+                                    <img src={block.src} alt={block.alt} loading="lazy" className="w-full h-full object-cover" />
                                 </motion.div>
                             );
                         } else if (block.type === 'grid') {

@@ -3,10 +3,10 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
 
 // ponytail: local carousel product images
-import tphCover from '@/assets/projects/the-photographer-house/cover.png';
-import tphGallery from '@/assets/projects/the-photographer-house/wedding-gallery.png';
-import tphBooking from '@/assets/projects/the-photographer-house/booking-enquiry.png';
-import tphHome from '@/assets/projects/the-photographer-house/homepage-hero.png';
+import tphCover from '@/assets/clients/the-photographer-house/cover.png';
+import tphGallery from '@/assets/clients/the-photographer-house/wedding-gallery.png';
+import tphBooking from '@/assets/clients/the-photographer-house/booking-enquiry.png';
+import tphHome from '@/assets/clients/the-photographer-house/homepage-hero.png';
 
 const charuCover = ""; // import charuCover from '@/assets/products/charu enterprise/cover.png';
 const charuEcommerceCover = ""; // import charuEcommerceCover from '@/assets/products/charu enterprise ecommerce/cover.png';

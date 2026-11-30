@@ -2,7 +2,8 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Link, useNavigate } from 'react-router-dom';
 
-import { Product } from '../../data/products';
+import { Product, productItems } from '../../data/products';
+import { prebuiltProjects } from '../../data/pre-built-projects';
 
 interface ProductCardProps {
     product: Product;
@@ -12,6 +13,8 @@ interface ProductCardProps {
 const ProjectCard: React.FC<ProductCardProps> = ({ product, index }) => {
     const navigate = useNavigate();
     const isAlternate = index % 2 === 1;
+    const isProduct = productItems.some(p => p.id === product.id);
+    const detailPath = isProduct ? `/product/${product.id}` : `/clients/${product.id}`;
 
     return (
         <motion.div
@@ -27,7 +30,7 @@ const ProjectCard: React.FC<ProductCardProps> = ({ product, index }) => {
 
                     {/* Left/Right Visual Box: Gradient Frame + Floating UI Preview Window */}
                     <div
-                        onClick={() => navigate(`/clients/${product.id}`)}
+                        onClick={() => navigate(detailPath)}
                         className={`w-full lg:w-[46%] rounded-xl md:rounded-2xl p-4 sm:p-5 md:p-5 flex items-center justify-center relative overflow-hidden cursor-pointer group ${
                             isAlternate
                                 ? 'bg-gradient-to-br from-secondary/20 via-amber-100/70 to-primary/15 dark:from-secondary/15 dark:via-neutral-900 dark:to-primary/10'
@@ -70,7 +73,7 @@ const ProjectCard: React.FC<ProductCardProps> = ({ product, index }) => {
 
                         {/* Title */}
                         <h3
-                            onClick={() => navigate(`/clients/${product.id}`)}
+                            onClick={() => navigate(detailPath)}
                             className="cursor-pointer text-xl sm:text-2xl md:text-3xl font-bold text-slate-900 dark:text-white mb-2.5 tracking-tight leading-tight hover:text-primary transition-colors"
                         >
                             {product.title.split(':')[0]}
@@ -95,33 +98,62 @@ const ProjectCard: React.FC<ProductCardProps> = ({ product, index }) => {
 
                         {/* Action Area */}
                         <div className="flex flex-wrap items-center gap-2.5 w-full sm:w-auto">
-                            {product.category === "Prebuilt" ? (
-                                <Link
-                                    to={product.buyLink || "/contact"}
-                                    className="inline-flex items-center justify-center gap-2 bg-slate-950 hover:bg-slate-800 dark:bg-white dark:hover:bg-neutral-200 text-white dark:text-black px-4 py-2 rounded-xl font-medium text-xs sm:text-sm shadow-sm hover:scale-[1.02] active:scale-95 transition-all group/btn"
-                                >
-                                    <span>Buy Now</span>
-                                    <span className="material-symbols-rounded text-sm group-hover/btn:translate-x-0.5 transition-transform">shopping_cart</span>
-                                </Link>
+                            {productItems.some(p => p.id === product.id) ? (
+                                <>
+                                    <Link
+                                        to={product.buyLink || "/contact"}
+                                        className="inline-flex items-center justify-center gap-2 bg-slate-950 hover:bg-slate-800 dark:bg-white dark:hover:bg-neutral-200 text-white dark:text-black px-4 py-2 rounded-xl font-medium text-xs sm:text-sm shadow-sm hover:scale-[1.02] active:scale-95 transition-all group/btn"
+                                    >
+                                        <span>Book a Demo</span>
+                                        <span className="material-symbols-rounded text-sm group-hover/btn:translate-x-0.5 transition-transform">calendar_today</span>
+                                    </Link>
+                                    <a
+                                        href={product.liveLink}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="inline-flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 dark:bg-neutral-900/60 dark:hover:bg-neutral-800 text-slate-700 dark:text-neutral-300 px-4 py-2 rounded-xl border border-slate-200/80 dark:border-white/[0.1] font-medium text-xs sm:text-sm backdrop-blur-md hover:scale-[1.02] active:scale-95 transition-all"
+                                    >
+                                        <span className="material-symbols-rounded text-sm">visibility</span>
+                                        <span>Live Preview</span>
+                                    </a>
+                                </>
+                            ) : prebuiltProjects.some(p => p.id === product.id) ? (
+                                <>
+                                    <Link
+                                        to={product.buyLink || "/contact"}
+                                        className="inline-flex items-center justify-center gap-2 bg-slate-950 hover:bg-slate-800 dark:bg-white dark:hover:bg-neutral-200 text-white dark:text-black px-4 py-2 rounded-xl font-medium text-xs sm:text-sm shadow-sm hover:scale-[1.02] active:scale-95 transition-all group/btn"
+                                    >
+                                        <span>Buy Now</span>
+                                        <span className="material-symbols-rounded text-sm group-hover/btn:translate-x-0.5 transition-transform">shopping_cart</span>
+                                    </Link>
+                                    <Link
+                                        to={product.customiseLink || "/contact"}
+                                        className="inline-flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 dark:bg-neutral-900/60 dark:hover:bg-neutral-800 text-slate-700 dark:text-neutral-300 px-4 py-2 rounded-xl border border-slate-200/80 dark:border-white/[0.1] font-medium text-xs sm:text-sm backdrop-blur-md hover:scale-[1.02] active:scale-95 transition-all group/btn"
+                                    >
+                                        <span>Customise</span>
+                                        <span className="material-symbols-rounded text-sm group-hover/btn:translate-x-0.5 transition-transform">tune</span>
+                                    </Link>
+                                </>
                             ) : (
-                                <Link
-                                    to={product.customiseLink || "/contact"}
-                                    className="inline-flex items-center justify-center gap-2 bg-slate-950 hover:bg-slate-800 dark:bg-white dark:hover:bg-neutral-200 text-white dark:text-black px-4 py-2 rounded-xl font-medium text-xs sm:text-sm shadow-sm hover:scale-[1.02] active:scale-95 transition-all group/btn"
-                                >
-                                    <span>Customise</span>
-                                    <span className="material-symbols-rounded text-sm group-hover/btn:translate-x-0.5 transition-transform">tune</span>
-                                </Link>
+                                <>
+                                    <Link
+                                        to={product.customiseLink || "/contact"}
+                                        className="inline-flex items-center justify-center gap-2 bg-slate-950 hover:bg-slate-800 dark:bg-white dark:hover:bg-neutral-200 text-white dark:text-black px-4 py-2 rounded-xl font-medium text-xs sm:text-sm shadow-sm hover:scale-[1.02] active:scale-95 transition-all group/btn"
+                                    >
+                                        <span>Customise</span>
+                                        <span className="material-symbols-rounded text-sm group-hover/btn:translate-x-0.5 transition-transform">tune</span>
+                                    </Link>
+                                    <a
+                                        href={product.liveLink}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="inline-flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 dark:bg-neutral-900/60 dark:hover:bg-neutral-800 text-slate-700 dark:text-neutral-300 px-4 py-2 rounded-xl border border-slate-200/80 dark:border-white/[0.1] font-medium text-xs sm:text-sm backdrop-blur-md hover:scale-[1.02] active:scale-95 transition-all"
+                                    >
+                                        <span className="material-symbols-rounded text-sm">visibility</span>
+                                        <span>Live Preview</span>
+                                    </a>
+                                </>
                             )}
-
-                            <a
-                                href={product.liveLink}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="inline-flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 dark:bg-neutral-900/60 dark:hover:bg-neutral-800 text-slate-700 dark:text-neutral-300 px-4 py-2 rounded-xl border border-slate-200/80 dark:border-white/[0.1] font-medium text-xs sm:text-sm backdrop-blur-md hover:scale-[1.02] active:scale-95 transition-all"
-                            >
-                                <span className="material-symbols-rounded text-sm">visibility</span>
-                                <span>{product.liveLabel || "View Live"}</span>
-                            </a>
                         </div>
                     </div>
 

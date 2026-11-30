@@ -1,14 +1,14 @@
 // ponytail: local product assets
-import coverImg from "@/assets/projects/the-photographer-house/cover.png";
+import coverImg from "@/assets/clients/the-photographer-house/cover.png";
 import logoImg from "@/assets/brand logo/the-photographer-house.png";
-import homepageHeroImg from "@/assets/projects/the-photographer-house/homepage-hero.png";
-import homepageOverviewImg from "@/assets/projects/the-photographer-house/homepage-overview.png";
-import weddingGalleryImg from "@/assets/projects/the-photographer-house/wedding-gallery.png";
-import cinematicFilmsImg from "@/assets/projects/the-photographer-house/cinematic-films.png";
-import servicesCatalogueImg from "@/assets/projects/the-photographer-house/services-catalogue.png";
-import portfolioDirectoryImg from "@/assets/projects/the-photographer-house/portfolio-directory.png";
-import responsiveDesignImg from "@/assets/projects/the-photographer-house/responsive-design.png";
-import bookingEnquiryImg from "@/assets/projects/the-photographer-house/booking-enquiry.png";
+import homepageHeroImg from "@/assets/clients/the-photographer-house/homepage-hero.png";
+import homepageOverviewImg from "@/assets/clients/the-photographer-house/homepage-overview.png";
+import weddingGalleryImg from "@/assets/clients/the-photographer-house/wedding-gallery.png";
+import cinematicFilmsImg from "@/assets/clients/the-photographer-house/cinematic-films.png";
+import servicesCatalogueImg from "@/assets/clients/the-photographer-house/services-catalogue.png";
+import portfolioDirectoryImg from "@/assets/clients/the-photographer-house/portfolio-directory.png";
+import responsiveDesignImg from "@/assets/clients/the-photographer-house/responsive-design.png";
+import bookingEnquiryImg from "@/assets/clients/the-photographer-house/booking-enquiry.png";
 
 export const thePhotographersHouse = {
     id: "the-photographers-house",

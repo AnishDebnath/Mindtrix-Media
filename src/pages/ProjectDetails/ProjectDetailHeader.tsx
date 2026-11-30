@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import TitleIconCapsule from '../../components/ui/TitleIconCapsule';
 
@@ -13,10 +14,14 @@ interface ProjectDetailHeaderProps {
     title: string;
     subtitle: string;
     liveLink?: string;
+    buyLink?: string;
+    customiseLink?: string;
+    isPrebuilt?: boolean;
+    isProduct?: boolean;
     logo?: string;
 }
 
-const ProjectDetailHeader: React.FC<ProjectDetailHeaderProps> = ({ title, subtitle, liveLink, logo }) => {
+const ProjectDetailHeader: React.FC<ProjectDetailHeaderProps> = ({ title, subtitle, liveLink, buyLink, customiseLink, isPrebuilt, isProduct, logo }) => {
     return (
         <div className="mb-12 text-center">
             <motion.div
@@ -64,7 +69,33 @@ const ProjectDetailHeader: React.FC<ProjectDetailHeaderProps> = ({ title, subtit
                     </p>
                 </motion.div>
 
-                {liveLink && (
+                {isPrebuilt ? (
+                    <motion.div
+                        initial={{ opacity: 0, x: 20 }}
+                        animate={{ opacity: 1, x: 0 }}
+                        transition={{ delay: 0.2 }}
+                        className="mt-8 flex flex-wrap items-center justify-center gap-3"
+                    >
+                        <Link
+                            to={buyLink || "/contact"}
+                            className="inline-flex items-center gap-2 bg-slate-950 hover:bg-slate-800 dark:bg-white dark:hover:bg-neutral-200 text-white dark:text-black pl-4 pr-1.5 py-1.5 rounded-xl font-medium text-xs sm:text-sm shadow-sm hover:scale-[1.02] active:scale-95 transition-all group"
+                        >
+                            <span>Buy Now</span>
+                            <div className="w-7 h-7 rounded-lg bg-white dark:bg-black text-slate-950 dark:text-white flex items-center justify-center">
+                                <span className="material-symbols-rounded text-sm transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">shopping_cart</span>
+                            </div>
+                        </Link>
+                        <Link
+                            to={customiseLink || "/contact"}
+                            className="inline-flex items-center gap-2 bg-slate-100 hover:bg-slate-200 dark:bg-neutral-900/60 dark:hover:bg-neutral-800 text-slate-700 dark:text-neutral-300 pl-4 pr-1.5 py-1.5 rounded-xl border border-slate-200/80 dark:border-white/[0.1] font-medium text-xs sm:text-sm backdrop-blur-md hover:scale-[1.02] active:scale-95 transition-all group"
+                        >
+                            <span>Customise</span>
+                            <div className="w-7 h-7 rounded-lg bg-white dark:bg-black text-slate-950 dark:text-white flex items-center justify-center">
+                                <span className="material-symbols-rounded text-sm transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">tune</span>
+                            </div>
+                        </Link>
+                    </motion.div>
+                ) : liveLink && (
                     <motion.div
                         initial={{ opacity: 0, x: 20 }}
                         animate={{ opacity: 1, x: 0 }}
@@ -77,7 +108,7 @@ const ProjectDetailHeader: React.FC<ProjectDetailHeaderProps> = ({ title, subtit
                             rel="noopener noreferrer"
                             className="inline-flex items-center gap-2 bg-slate-950 hover:bg-slate-800 dark:bg-white dark:hover:bg-neutral-200 text-white dark:text-black pl-4 pr-1.5 py-1.5 rounded-xl font-medium text-xs sm:text-sm shadow-sm hover:scale-[1.02] active:scale-95 transition-all group"
                         >
-                            <span>View Live Project</span>
+                            <span>Live Preview</span>
                             <div className="w-7 h-7 rounded-lg bg-white dark:bg-black text-slate-950 dark:text-white flex items-center justify-center">
                                 <span className="material-symbols-rounded text-sm transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">arrow_outward</span>
                             </div>

@@ -1,7 +1,6 @@
 import { clientProjects } from '../clients';
 import { prebuiltProjects } from '../pre-built-projects';
-import { jewelleryCrmSystem } from './jewellery-crm-system';
-import { carRentalErp } from './car-rental-erp';
+import { rentalOne } from './rentalone';
 
 export interface Product {
     id: string;
@@ -40,6 +39,7 @@ export interface Product {
 
 export const categories = ["Clients", "Pre-built"];
 
-export const productItems = [jewelleryCrmSystem, carRentalErp];
+export const productItems: Product[] = [rentalOne];
 
 export const products: Product[] = [...clientProjects, ...prebuiltProjects, ...productItems];
+export { rentalOne };

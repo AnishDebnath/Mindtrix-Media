@@ -1,12 +1,12 @@
 import logoImg from "@/assets/brand logo/gaurlink.png";
-import coverImg from "@/assets/projects/gaurlink/cover.png";
-import homeImg from "@/assets/projects/gaurlink/homepage.png";
-import trustImg from "@/assets/projects/gaurlink/manufacturing-credentials.png";
-import catalogueImg from "@/assets/projects/gaurlink/product-catalogue.png";
-import productDetailImg from "@/assets/projects/gaurlink/product-specifications.png";
-import orderingImg from "@/assets/projects/gaurlink/factory-direct-ordering-journey.png";
-import logisticsImg from "@/assets/projects/gaurlink/US-freight-coverage.png";
-import mobileImg from "@/assets/projects/gaurlink/wholesale-mobile-experience.png";
+import coverImg from "@/assets/clients/gaurlink/cover.png";
+import homeImg from "@/assets/clients/gaurlink/homepage.png";
+import trustImg from "@/assets/clients/gaurlink/manufacturing-credentials.png";
+import catalogueImg from "@/assets/clients/gaurlink/product-catalogue.png";
+import productDetailImg from "@/assets/clients/gaurlink/product-specifications.png";
+import orderingImg from "@/assets/clients/gaurlink/factory-direct-ordering-journey.png";
+import logisticsImg from "@/assets/clients/gaurlink/US-freight-coverage.png";
+import mobileImg from "@/assets/clients/gaurlink/wholesale-mobile-experience.png";
 
 export const gaurLink = {
     id: "gaurlink",

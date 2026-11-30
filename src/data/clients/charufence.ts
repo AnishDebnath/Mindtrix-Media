@@ -1,12 +1,12 @@
 import logoImg from "@/assets/brand logo/charu-enterprises.png";
-import coverImg from "@/assets/projects/charufence/cover.png";
-import homeImg from "@/assets/projects/charufence/homepage.png";
-import catalogueImg from "@/assets/projects/charufence/product-catalogue.png";
-import productDetailImg from "@/assets/projects/charufence/product-detail.png";
-import grid1Img from "@/assets/projects/charufence/applications.png";
-import grid2Img from "@/assets/projects/charufence/manufacturing-quality.png";
-import shippingProcessImg from "@/assets/projects/charufence/shipping-process.png";
-import contactQuoteImg from "@/assets/projects/charufence/contact-quote.png";
+import coverImg from "@/assets/clients/charufence/cover.png";
+import homeImg from "@/assets/clients/charufence/homepage.png";
+import catalogueImg from "@/assets/clients/charufence/product-catalogue.png";
+import productDetailImg from "@/assets/clients/charufence/product-detail.png";
+import grid1Img from "@/assets/clients/charufence/applications.png";
+import grid2Img from "@/assets/clients/charufence/manufacturing-quality.png";
+import shippingProcessImg from "@/assets/clients/charufence/shipping-process.png";
+import contactQuoteImg from "@/assets/clients/charufence/contact-quote.png";
 
 export const charuFence = {
     id: "charufence",

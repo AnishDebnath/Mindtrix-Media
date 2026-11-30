@@ -4,8 +4,9 @@ import { motion, AnimatePresence } from 'framer-motion';
 import ProjectCard from './ProjectCard';
 import ProjectHeader from './ProjectHeader';
 import ProjectFilter from './ProjectFilter';
-import { products, categories } from '../../data/products';
+import { categories } from '../../data/products';
 import { clientProjects } from '../../data/clients';
+import { prebuiltProjects } from '../../data/pre-built-projects';
 import useSEO from '../../utils/useSEO';
 
 // Lazy Components
@@ -67,7 +68,7 @@ const ProductPage: React.FC = () => {
 
     const filteredProducts = activeCategory === "Clients"
         ? clientProjects
-        : products.filter(p => p.category === "Prebuilt");
+        : prebuiltProjects;
 
     return (
         <div className="pt-28 md:pt-36 2xl:pt-40 pb-0 relative">
