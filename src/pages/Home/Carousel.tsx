@@ -1,6 +1,9 @@
 import React, { useState, useRef, useEffect } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion, AnimatePresence, useMotionValue, useAnimationFrame } from 'framer-motion';
 import { Link } from 'react-router-dom';
+import { clientProjects } from '../../data/clients';
+import { prebuiltProjects } from '../../data/pre-built-projects';
+import { rentalOne } from '../../data/products';
 
 // ponytail: local carousel product images
 import tphCover from '@/assets/clients/the-photographer-house/cover.png';
@@ -238,9 +241,41 @@ const categories = [
 ];
 
 const itemsMap: Record<string, CarouselItem[]> = {
-    'live-projects': clientProjectsItems,
-    'pre-built-projects': allProjectsItems,
-    'rentalone': rentaloneItems,
+    'live-projects': clientProjects.map((p) => ({
+        id: p.id,
+        title: p.client || p.title,
+        category: p.industry || p.category,
+        img: p.image,
+        link: `/clients/${p.id}`
+    })),
+    'pre-built-projects': prebuiltProjects.map((p) => ({
+        id: p.id,
+        title: p.title,
+        category: p.industry || p.category,
+        img: p.image,
+        link: `/clients/${p.id}`
+    })),
+    'rentalone': (() => {
+        const shortTitles = [
+            "RentalOne Overview",
+            "Product Discovery",
+            "Booking Management",
+            "QR Verification",
+            "Asset Tracking",
+            "Handover & Returns",
+            "Business Dashboard",
+            "Complete Ecosystem",
+        ];
+        return rentalOne.content
+            .filter((b): b is { type: string; src: string; alt?: string } => b.type === 'image' && Boolean(b.src))
+            .map((b, idx) => ({
+                id: `rentalone-${idx}`,
+                title: shortTitles[idx] || rentalOne.title,
+                category: rentalOne.industry,
+                img: b.src,
+                link: `/product/${rentalOne.id}`
+            }));
+    })(),
     'digital-album': digitalAlbumItems,
     'digital-invitation': digitalInvitationItems,
 };
@@ -258,6 +293,39 @@ const Carousel: React.FC<CarouselProps> = ({ windowWidth }) => {
     const [hasDragged, setHasDragged] = useState(false);
     const [canScrollLeft, setCanScrollLeft] = useState(false);
     const [canScrollRight, setCanScrollRight] = useState(false);
+    const marqueeTrackRef = useRef<HTMLDivElement>(null);
+    const marqueeX = useMotionValue(0);
+    const [isMarqueeDragging, setIsMarqueeDragging] = useState(false);
+    const hasMarqueeDraggedRef = useRef(false);
+
+    useEffect(() => {
+        marqueeX.set(0);
+    }, [selectedCategory, marqueeX]);
+
+    useAnimationFrame((_, delta) => {
+        if (isMarqueeDragging || !marqueeTrackRef.current) return;
+        const thirdWidth = marqueeTrackRef.current.scrollWidth / 3;
+        if (thirdWidth === 0) return;
+
+        let next = marqueeX.get() - delta * 0.05;
+        if (next <= -thirdWidth) next += thirdWidth;
+        if (next > 0) next -= thirdWidth;
+        marqueeX.set(next);
+    });
+
+    const handleMarqueePan = (_: unknown, info: { delta: { x: number }; offset: { x: number } }) => {
+        if (Math.abs(info.offset.x) > 5) {
+            hasMarqueeDraggedRef.current = true;
+        }
+        if (!marqueeTrackRef.current) return;
+        const thirdWidth = marqueeTrackRef.current.scrollWidth / 3;
+        if (thirdWidth === 0) return;
+
+        let next = marqueeX.get() + info.delta.x;
+        if (next <= -thirdWidth) next += thirdWidth;
+        if (next > 0) next -= thirdWidth;
+        marqueeX.set(next);
+    };
 
     const updateScrollButtons = () => {
         if (!scrollRef.current) return;
@@ -345,7 +413,7 @@ const Carousel: React.FC<CarouselProps> = ({ windowWidth }) => {
     const marqueeItems = [...currentItems, ...currentItems, ...currentItems];
 
     return (
-        <div className="w-full relative z-20 pb-8 md:pb-12 2xl:pb-16 pt-0 bg-transparent">
+        <div className="w-full relative z-20 pb-2 md:pb-4 2xl:pb-6 pt-0 bg-transparent">
             {/* Top Category Select Pill Showcase: Drag to scroll on all screen sizes */}
             <div className="flex justify-center mb-6 sm:mb-8 px-4 relative z-40">
                 <div className="relative max-w-full inline-flex items-center">
@@ -433,21 +501,26 @@ const Carousel: React.FC<CarouselProps> = ({ windowWidth }) => {
                 <div className="absolute inset-y-0 right-0 w-20 md:w-40 bg-gradient-to-l from-background-light dark:from-background-dark to-transparent z-20 pointer-events-none" />
 
                 {/* Marquee Track with Category Transition */}
-                <div className="flex overflow-hidden">
+                <div className="flex overflow-hidden cursor-grab active:cursor-grabbing select-none touch-pan-y">
                     <AnimatePresence mode="wait">
                         <motion.div
+                            ref={marqueeTrackRef}
                             key={selectedCategory}
+                            style={{ x: marqueeX }}
                             initial={{ opacity: 0 }}
-                            animate={{ opacity: 1, x: "-33.33%" }}
+                            animate={{ opacity: 1 }}
                             exit={{ opacity: 0 }}
-                            transition={{
-                                opacity: { duration: 0.3 },
-                                x: {
-                                    duration: 30,
-                                    ease: "linear",
-                                    repeat: Infinity,
-                                    repeatType: "loop"
-                                }
+                            transition={{ opacity: { duration: 0.3 } }}
+                            onPanStart={() => {
+                                hasMarqueeDraggedRef.current = false;
+                                setIsMarqueeDragging(true);
+                            }}
+                            onPan={handleMarqueePan}
+                            onPanEnd={() => {
+                                setIsMarqueeDragging(false);
+                                setTimeout(() => {
+                                    hasMarqueeDraggedRef.current = false;
+                                }, 50);
                             }}
                             className="flex gap-4 md:gap-6 px-4 min-w-max"
                         >
@@ -462,14 +535,19 @@ const Carousel: React.FC<CarouselProps> = ({ windowWidth }) => {
 
                                     <Link
                                         to={item.link}
+                                        draggable={false}
+                                        onClick={(e) => {
+                                            if (hasMarqueeDraggedRef.current) e.preventDefault();
+                                        }}
                                         className="relative w-full bg-white dark:bg-neutral-950/70 rounded-2xl sm:rounded-3xl p-1.5 sm:p-2 border border-slate-200/80 dark:border-white/[0.08] hover:border-slate-300 dark:hover:border-neutral-700 shadow-sm dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.06)] backdrop-blur-md transition-all duration-300 flex flex-col"
                                     >
-                                        {/* Clean 4/3 Aspect Ratio Image Frame (Nothing overlaid on card) */}
-                                        <div className="w-full aspect-[4/3] rounded-xl sm:rounded-2xl overflow-hidden relative isolate group/image border border-slate-100 dark:border-white/[0.05]">
+                                        {/* Clean 16/9 Aspect Ratio Image Frame (Nothing overlaid on card) */}
+                                        <div className="w-full aspect-video rounded-xl sm:rounded-2xl overflow-hidden relative isolate group/image border border-slate-100 dark:border-white/[0.05]">
                                             <img
                                                 src={item.img}
                                                 alt={item.title}
-                                                className="w-full h-full object-cover transform group-hover/image:scale-105 transition-transform duration-700 ease-out"
+                                                draggable={false}
+                                                className="w-full h-full object-cover transform group-hover/image:scale-105 transition-transform duration-700 ease-out pointer-events-none"
                                             />
                                         </div>
                                     </Link>

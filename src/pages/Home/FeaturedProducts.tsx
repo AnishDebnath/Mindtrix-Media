@@ -83,12 +83,6 @@ const FeaturedProducts: React.FC<FeaturedProductsProps> = ({ projectIds }) => {
                                         loading="lazy"
                                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-90 group-hover:opacity-100"
                                     />
-
-                                    {product.featuredTag && (
-                                        <div className="absolute top-3 right-3 px-2.5 py-1 bg-slate-950/85 backdrop-blur-md border border-secondary/50 text-secondary text-[9px] font-bold uppercase tracking-widest rounded-lg shadow-sm z-10 flex items-center gap-1">
-                                            <span>★</span> {product.featuredTag}
-                                        </div>
-                                    )}
                                 </div>
 
                                 {/* Info Area */}

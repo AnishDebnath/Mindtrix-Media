@@ -230,16 +230,10 @@ const ProductDetail: React.FC = () => {
                                         loading="lazy"
                                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-90 group-hover:opacity-100"
                                     />
-                                    <div className="absolute top-3 right-3 px-2.5 py-1 bg-slate-950/85 backdrop-blur-md text-secondary text-[9px] font-semibold uppercase tracking-wider rounded-lg z-10 border border-secondary/50">
-                                        {p.category}
-                                    </div>
                                 </div>
 
                                 <div className="px-2 flex justify-between items-end gap-3">
                                     <div className="min-w-0 flex-1">
-                                        {(p as any).logo && (
-                                            <img src={(p as any).logo} alt={p.client} className="h-5 w-auto object-contain mb-1.5" />
-                                        )}
                                         <h3 className="text-base sm:text-lg font-semibold text-slate-900 dark:text-white mb-0.5 leading-tight truncate">{p.title.split(':')[0]}</h3>
                                         <p className="text-slate-600 dark:text-slate-400 font-medium text-sm truncate">{p.client}</p>
                                     </div>

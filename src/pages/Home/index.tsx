@@ -93,7 +93,7 @@ const Home: React.FC = () => {
                 <Process />
             </Suspense>
             <Suspense fallback={null}>
-                <FeaturedProducts projectIds={['the-photographers-house', 'digital-business-card', 'ecommerce-platform', 'car-rental-erp']} />
+                <FeaturedProducts projectIds={['the-photographers-house', 'charufence', 'gaurlink', 'biswabangla-nordic-association']} />
             </Suspense>
             <Suspense fallback={null}>
                 <OurSolution />
