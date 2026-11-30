@@ -1,24 +1,24 @@
 import { ecommercePlatform } from './ecommerce-platform';
 import { digitalBusinessCard } from './digital-business-card';
 import { fenceFittingsEcommerce } from './fence-fittings-ecommerce';
-import { luxuryJewelleryEcommerce } from './jewellery-ecommerce';
+import { JewelleryEcommerce } from './jewellery-ecommerce';
 import { jewelleryCrmSystem } from './jewellery-crm-system';
-import { carRentalErp } from './car-rental-erp';
+import { fleetStreamERP } from './fleetstream-erp';
 
 export const prebuiltProjects = [
     digitalBusinessCard,
-    luxuryJewelleryEcommerce,
-    fenceFittingsEcommerce,
-    carRentalErp,
+    JewelleryEcommerce,
+    fleetStreamERP,
     jewelleryCrmSystem,
+    fenceFittingsEcommerce,
     ecommercePlatform,
 ];
 
 export {
-    ecommercePlatform,
     digitalBusinessCard,
-    fenceFittingsEcommerce,
-    luxuryJewelleryEcommerce,
+    JewelleryEcommerce,
+    fleetStreamERP,
     jewelleryCrmSystem,
-    carRentalErp,
+    fenceFittingsEcommerce,
+    ecommercePlatform,
 };

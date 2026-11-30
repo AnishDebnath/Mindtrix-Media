@@ -6,7 +6,7 @@ import savedImg from "@/assets/pre-built/jewellery-ecommerce/wishlist.png";
 import accountImg from "@/assets/pre-built/jewellery-ecommerce/login.png";
 import ecosystemImg from "@/assets/pre-built/jewellery-ecommerce/complete-ecosystem.png";
 
-export const luxuryJewelleryEcommerce = {
+export const JewelleryEcommerce = {
     id: "jewellery-ecommerce",
     title: "Jewellery E-commerce",
     category: "Custom",
