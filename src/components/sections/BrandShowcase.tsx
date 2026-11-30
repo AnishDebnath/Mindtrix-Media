@@ -4,7 +4,6 @@ import { motion, useMotionValue, useAnimationFrame } from 'framer-motion';
 // ponytail: import local brand assets directly
 import tphLogo from '@/assets/brand logo/the-photographer-house.png';
 import charuLogo from '@/assets/brand logo/charu-enterprises.png';
-import gconnectLogo from '@/assets/brand logo/g-connect.png';
 import crhLogo from '@/assets/brand logo/camera-rental-house.png';
 import goldLogo from '@/assets/brand logo/rajkiya-jewellers.png';
 import biswabanglaLogo from '@/assets/brand logo/biswabangla-nordic-association.png';
@@ -15,7 +14,6 @@ const BrandShowcase: React.FC = () => {
     const brands = [
         { name: 'The Photographer House', image: tphLogo },
         { name: 'Charu Enterprise', image: charuLogo },
-        { name: 'GConnect', image: gconnectLogo },
         { name: 'Camera Rental House', image: crhLogo },
         { name: 'Gold CRM', image: goldLogo },
         { name: 'Biswabangla Nordic Association', image: biswabanglaLogo },

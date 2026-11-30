@@ -72,3 +72,72 @@ export const servicesList = [
         tags: ["Professional Design", "Lead Generation", "SEO Ready"]
     }
 ];
+
+const CREATIVE_VIDEO_BASE = `${(import.meta.env.VITE_IMAGEKIT_BASE_URL || 'https://ik.imagekit.io/mindtrixmedia/Creative-Mindtrix-Media').replace(/\/+$/, '')}/videos`;
+
+export const creativeServices = [
+    {
+        id: 'ai-powered-product-advertising',
+        badge: 'AI Advertising',
+        title: 'AI-Powered Product Advertising',
+        description: 'Turn product photos into cinematic video ads that boost sales.',
+        features: ['Cinematic Product Commercials', 'Scroll-Stopping Social Ads', 'High-Converting Campaigns'],
+        videoSrc: `${CREATIVE_VIDEO_BASE}/fashion/luxury-perfume-noir-splash.mp4`,
+    },
+    {
+        id: 'product-photography-ai-image-creation',
+        badge: 'Product Visuals',
+        title: 'Product Photography & AI Image Creation',
+        description: 'Studio-quality photos with realistic AI backgrounds and lighting.',
+        features: ['Studio Shots & Retouching', 'AI Lifestyle Environments', 'Clean Background Replacement'],
+        videoSrc: `${CREATIVE_VIDEO_BASE}/beauty/mens-luxury-perfume-nocturne.mp4`,
+    },
+    {
+        id: 'social-media-reels-video-content',
+        badge: 'Social Media',
+        title: 'Social Media Reels & Video Content',
+        description: 'Engaging 9:16 reels for Instagram, TikTok, and YouTube Shorts.',
+        features: ['Instagram Reels & Shorts', 'Viral Product Hooks', 'Weekly Ready-to-Post Content'],
+        videoSrc: `${CREATIVE_VIDEO_BASE}/fashion/fashion-model-lookbook.mp4`,
+    },
+    {
+        id: 'digital-advertising-creatives',
+        badge: 'Digital Advertising',
+        title: 'Digital Advertising Creatives',
+        description: 'High-converting ad creatives for Meta, Google, and TikTok.',
+        features: ['Feed & Story Ads', 'Google & YouTube Creatives', 'Offer & Discount Banners'],
+        videoSrc: `${CREATIVE_VIDEO_BASE}/beauty/beauty-lipstick-spotlight.mp4`,
+    },
+    {
+        id: 'ai-spokesperson-ugc-videos',
+        badge: 'AI Video Solutions',
+        title: 'AI Spokesperson & UGC-Style Videos',
+        description: 'Photorealistic AI presenters and authentic UGC product reviews.',
+        features: ['AI Presenter Videos', 'Creator-Style UGC Reviews', 'Product Explainer Demos'],
+        videoSrc: `${CREATIVE_VIDEO_BASE}/fashion/sukoon-wellness-essentials.mp4`,
+    },
+    {
+        id: 'ecommerce-product-content',
+        badge: 'E-commerce',
+        title: 'E-commerce Product Content',
+        description: 'Clear product callouts, lifestyle shots, and shop banners.',
+        features: ['Amazon & Shopify Images', 'Feature Callout Infographics', 'Store Banners & Catalogs'],
+        videoSrc: `${CREATIVE_VIDEO_BASE}/fashion/streetwear-tee-technical.mp4`,
+    },
+    {
+        id: 'brand-identity-graphic-design',
+        badge: 'Brand Design',
+        title: 'Brand Identity & Graphic Design',
+        description: 'Custom logo, premium packaging, and brand marketing graphics.',
+        features: ['Logo & Visual Identity', 'Packaging & Label Design', 'Marketing Flyers & Graphics'],
+        videoSrc: `${CREATIVE_VIDEO_BASE}/commercials/gourmet-food-branding.mp4`,
+    },
+    {
+        id: 'brand-campaign-creative-strategy',
+        badge: 'Creative Strategy',
+        title: 'Brand Campaign & Creative Strategy',
+        description: 'Campaign concepts, viral video scripts, and sales ad copy.',
+        features: ['Creative Concepts & Direction', 'Launch & Seasonal Campaigns', 'Ad Scripts & Copywriting'],
+        videoSrc: `${CREATIVE_VIDEO_BASE}/fashion/paris-fashion-runway.mp4`,
+    },
+];
