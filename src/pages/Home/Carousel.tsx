@@ -3,7 +3,7 @@ import { motion, AnimatePresence, useMotionValue, useAnimationFrame } from 'fram
 import { Link } from 'react-router-dom';
 import { clientProjects } from '../../data/clients';
 import { prebuiltProjects } from '../../data/pre-built-projects';
-import { rentalOne, digitalAlbum } from '../../data/products';
+import { rentalOne, digitalAlbum, digitalInvitation } from '../../data/products';
 
 // ponytail: local carousel product images
 import tphCover from '@/assets/clients/the-photographer-house/cover.png';
@@ -293,7 +293,23 @@ const itemsMap: Record<string, CarouselItem[]> = {
                 link: `/product/${digitalAlbum.id}`
             }));
     })(),
-    'digital-invitation': digitalInvitationItems,
+    'digital-invitation': (() => {
+        const shortTitles = [
+            "Invitation Cover",
+            "Mobile Experience",
+            "Event Details & Schedule",
+            "Venue & Directions",
+        ];
+        return digitalInvitation.content
+            .filter((b): b is { type: string; src: string; alt?: string } => b.type === 'image' && Boolean(b.src))
+            .map((b, idx) => ({
+                id: `digital-invitation-${idx}`,
+                title: shortTitles[idx] || digitalInvitation.title,
+                category: digitalInvitation.industry,
+                img: b.src,
+                link: `/product/${digitalInvitation.id}`
+            }));
+    })(),
 };
 
 interface CarouselProps {
