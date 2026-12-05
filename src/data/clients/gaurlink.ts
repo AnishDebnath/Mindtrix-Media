@@ -36,12 +36,24 @@ export const gaurLink = {
     year: "2026",
     featured: true,
     featuredTag: "Industrial B2B Website",
+    seo: {
+        metaTitle: "GaurLink | Wholesale Fence Hardware B2B Website & Catalogue — Mindtrix Media",
+        metaDescription: "Wholesale-first B2B website for GaurLink featuring factory-direct fence fittings, technical specifications, US duty-paid freight coverage, and RFQ lead generation.",
+        keywords: [
+            "GaurLink",
+            "wholesale fence hardware website",
+            "B2B fence fittings catalogue",
+            "factory-direct US fence hardware",
+            "industrial B2B website design",
+            "Mindtrix Media"
+        ]
+    },
 
     content: [
         {
             type: "text",
             body:
-                "GaurLink is built for wholesale decision-making. The website immediately communicates the company’s direct-manufacturer model, core material capabilities, factory pricing, ASTM-focused production, and duty-paid delivery support for US buyers."
+                "GaurLink is a wholesale fence hardware B2B website built to showcase factory-direct pricing, pressed steel and malleable iron manufacturing, ASTM-grade quality, and duty-paid US freight delivery."
         },
         {
             type: "image",
@@ -51,7 +63,7 @@ export const gaurLink = {
         {
             type: "text",
             body:
-                "The homepage gives fence supply yards and commercial contractors a fast route to the information they need: what is manufactured, why the hardware is dependable, how to request pricing, and how freight reaches their warehouse. The hierarchy is clear, practical, and conversion-focused."
+                "The wholesale fence fittings homepage guides US supply yards and commercial fence contractors directly to manufacturing capabilities, product categories, pricing enquiries, and warehouse freight coverage."
         },
         {
             type: "image",
@@ -61,7 +73,7 @@ export const gaurLink = {
         {
             type: "text",
             body:
-                "Trust is supported through specific business proof points, including 55+ years of manufacturing heritage, more than 150 million pieces produced, ISO 9001:2015 quality messaging, ASTM-aligned production, custom tooling capability, and duty-paid US freight."
+                "Industrial trust signals highlight 55+ years of fence hardware manufacturing, 150M+ units produced, ISO 9001:2015 quality assurance, ASTM compliance, custom OEM tooling, and duty-paid US shipping."
         },
         {
             type: "image",
@@ -71,7 +83,7 @@ export const gaurLink = {
         {
             type: "text",
             body:
-                "The product experience organizes fence hardware into clear, scannable product groups. Barbed arms, gate rollers, brace bands, box hinges, clamps, post caps, rail ends, and fasteners are presented as commercially useful product families instead of a generic gallery."
+                "The B2B fence hardware catalogue organizes barbed arms, gate rollers, brace bands, box hinges, clamps, post caps, rail ends, and fasteners into scannable wholesale product families."
         },
         {
             type: "image",
@@ -81,7 +93,7 @@ export const gaurLink = {
         {
             type: "text",
             body:
-                "Detailed product content supports purchase confidence with materials, available sizes, product applications, and wholesale relevance. This gives distributors and contractors a practical reference point before sending part numbers, quantities, or custom drawings."
+                "Technical product pages provide material specs, size options, and wholesale application details so fence distributors and contractors can submit part numbers, container quantities, or OEM drawings via RFQ."
         },
         {
             type: "image",
@@ -91,7 +103,7 @@ export const gaurLink = {
         {
             type: "text",
             body:
-                "A four-step ordering journey turns a complex procurement process into a simple path: send requirements, receive a direct factory quote, move through precision production and quality control, then receive duty-paid delivery at the warehouse."
+                "A four-step factory-direct ordering workflow simplifies wholesale procurement: submit fence hardware requirements, get a direct factory quote, pass ISO quality control, and receive duty-paid warehouse delivery."
         },
         {
             type: "image",
@@ -101,7 +113,7 @@ export const gaurLink = {
         {
             type: "text",
             body:
-                "Nationwide freight messaging makes the service footprint visible. Distribution support is framed around US wholesale buyers, pallets and container-volume orders, and delivery directly to the customer’s yard or warehouse."
+                "Nationwide US freight coverage highlights pallet and container-volume wholesale fence hardware delivery directly to customer supply yards and warehouses."
         },
         {
             type: "results",

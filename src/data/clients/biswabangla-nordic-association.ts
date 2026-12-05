@@ -35,12 +35,24 @@ export const biswabanglaNordicAssociation = {
     year: "2026",
     featured: true,
     featuredTag: "Cultural Event Website",
+    seo: {
+        metaTitle: "Biswabangla Nordic Association | Bilingual Durga Puja Event Website — Mindtrix Media",
+        metaDescription: "Bilingual digital invitation and event-planning website for Biswabangla Nordic Association's 5th Annual Durga Puja in Denmark with 5-day schedule, venue guide, and mobile RSVP.",
+        keywords: [
+            "Biswabangla Nordic Association",
+            "Durga Puja Denmark website",
+            "bilingual cultural event website",
+            "digital invitation and RSVP website",
+            "community event web design",
+            "Mindtrix Media"
+        ]
+    },
 
     content: [
         {
             type: "text",
             body:
-                "The website was designed as more than an event page—it is a warm digital invitation. The experience welcomes Bengali families and the wider Nordic community into a celebration of faith, heritage, rhythm, and togetherness."
+                "Biswabangla Nordic Association's bilingual cultural event website serves as a digital Durga Puja invitation for Bengali families and the Nordic community across Denmark and Scandinavia."
         },
         {
             type: "image",
@@ -50,7 +62,7 @@ export const biswabanglaNordicAssociation = {
         {
             type: "text",
             body:
-                "The opening experience creates a ceremonial first impression with the association identity, the 5th Annual Durga Puja title, Bengali greetings, 2026 event details, and a clear invitation to enter the celebration."
+                "The ceremonial digital invitation opens with Biswabangla Nordic Association branding, 5th Annual Durga Puja 2026 details, Bengali greetings, and one-click event entry."
         },
         {
             type: "image",
@@ -60,7 +72,7 @@ export const biswabanglaNordicAssociation = {
         {
             type: "text",
             body:
-                "A cinematic homepage balances devotional visual storytelling with practical information. It gives visitors immediate access to the event dates, the Vanløse venue, the cultural significance of the festival, and the next step to explore the invitation."
+                "The Durga Puja event homepage highlights festival dates, the Vanløse Copenhagen venue, cultural heritage storytelling, and quick navigation to the full programme and RSVP."
         },
         {
             type: "image",
@@ -70,7 +82,7 @@ export const biswabanglaNordicAssociation = {
         {
             type: "text",
             body:
-                "The five-day timetable makes a detailed festival programme easy to navigate. Visitors can understand key rituals, Pushpanjali, bhog, cultural programmes, community dinners, and highlighted Maha Ashtami activities without searching through scattered announcements."
+                "An interactive five-day Durga Puja schedule organizes Pushpanjali timings, bhog, cultural performances, community dinners, and Maha Ashtami rituals in one structured timetable."
         },
         {
             type: "image",
@@ -80,7 +92,7 @@ export const biswabanglaNordicAssociation = {
         {
             type: "text",
             body:
-                "Venue content helps families plan their visit with a clear Copenhagen location, public-transport guidance, parking information, accessibility details, and a direct route to map directions."
+                "The Copenhagen venue and travel guide provides Vanløse address details, public-transport routes, parking, accessibility info, and direct map directions."
         },
         {
             type: "image",
@@ -90,12 +102,12 @@ export const biswabanglaNordicAssociation = {
         {
             type: "text",
             body:
-                "The RSVP flow supports hospitality planning by collecting attendance details, adult and child counts, selected celebration days, and special requests. It is tailored to work smoothly on mobile, where most guests will access the invitation."
+                "A mobile-first event RSVP form collects guest attendance, adult and child counts, selected Puja days, and dietary requests for effortless community hospitality planning."
         },
         {
             type: "text",
             body:
-                "A dedicated contribution and contact section respectfully brings together family and single contribution information, MobilePay and bank-transfer options, organiser helplines, WhatsApp support, and a quick inquiry form."
+                "The community contribution and contact section integrates family/single donation details, MobilePay and bank transfer options, organiser helplines, and WhatsApp support."
         },
         {
             type: "results",

@@ -35,10 +35,22 @@ export const thePhotographersHouse = {
     year: "2025",
     featured: true,
     featuredTag: "Featured",
+    seo: {
+        metaTitle: "The Photographer House | Photography Portfolio Website Design — Mindtrix Media",
+        metaDescription: "Custom wedding photography and cinematography portfolio website with organised galleries, film library, service packages, and online booking enquiry form.",
+        keywords: [
+            "The Photographer House",
+            "photography portfolio website design",
+            "wedding photography website Kolkata",
+            "cinematography studio website",
+            "online photography booking website",
+            "Mindtrix Media"
+        ]
+    },
     content: [
         {
             type: "text",
-            body: "The Photographer House is a Kolkata-based photography and cinematography studio offering wedding photography, pre-wedding shoots, cinematic wedding films, event coverage, jewellery photography, product shoots, milestone celebrations, and bespoke photo albums. Mindtrix Media created a custom website that gives the studio a central place to present its creative work, explain its services, and receive photography booking enquiries online."
+            body: "The Photographer House is a Kolkata-based wedding photography and cinematography studio offering pre-wedding shoots, cinematic wedding films, event coverage, jewellery photography, and bespoke photo albums through a custom portfolio website."
         },
         {
             type: "image",
@@ -48,7 +60,7 @@ export const thePhotographersHouse = {
         {
             type: "text",
             title: "The Challenge",
-            body: "The studio needed a professional website that could organise a large and varied body of photography work without overwhelming visitors. Potential clients needed an easy way to explore relevant galleries, including weddings, receptions, engagements, pre-wedding shoots, haldi ceremonies, rice ceremonies, baby shoots, birthdays, and jewellery photography. The website also needed to make it simple for visitors to understand the services offered and submit an enquiry for an upcoming event or commercial project."
+            body: "The photography studio needed a fast, structured portfolio website to organize wedding photography, reception, engagement, pre-wedding, haldi, baby shoot, and jewellery photography galleries while simplifying online booking enquiries."
         },
         {
             type: "image",
@@ -58,7 +70,7 @@ export const thePhotographersHouse = {
         {
             type: "text",
             title: "Our Approach",
-            body: "We planned the website around the journey a prospective photography client typically takes. The experience begins with the studio's visual identity and featured work, then guides visitors to portfolio categories, cinematic films, service information, client reviews, frequently asked questions, and booking options. This structure gives visitors useful context before they make contact, while helping search engines understand the site's photography, cinematography, location, and service relevance."
+            body: "We designed the photography website around client discovery—guiding couples and brands from featured visual storytelling to categorized galleries, cinematic wedding films, service packages, client reviews, FAQs, and online booking."
         },
         {
             type: "image",
@@ -68,7 +80,7 @@ export const thePhotographersHouse = {
         {
             type: "text",
             title: "Portfolio and Gallery Experience",
-            body: "The portfolio was designed as a structured browsing experience rather than a single, unorganised image feed. Visitors can explore work by project type and open dedicated galleries to view selected photography collections. This makes the site more useful for couples looking for wedding or pre-wedding inspiration, families planning a milestone celebration, and brands searching for jewellery or product photography."
+            body: "The custom photography portfolio organizes shoots by category into dedicated galleries, making it effortless for couples and commercial brands to browse wedding, pre-wedding, and jewellery photography collections."
         },
         {
             type: "image",
@@ -78,7 +90,7 @@ export const thePhotographersHouse = {
         {
             type: "text",
             title: "The Solution",
-            body: "Mindtrix Media developed a responsive photography portfolio website with dedicated pages for the studio's portfolio, films, services, albums, story, client reviews, special moments, and booking. The platform combines visual storytelling with practical information, allowing prospective clients to browse the work, learn about photography packages and creative services, and share the details of their required shoot through an online enquiry form."
+            body: "Mindtrix Media built a responsive photography and cinematography website with dedicated pages for galleries, wedding films, studio services, photo albums, client reviews, and online shoot booking."
         },
         {
             type: "image",
@@ -93,7 +105,7 @@ export const thePhotographersHouse = {
         {
             type: "text",
             title: "Online Booking Enquiry Flow",
-            body: "The booking page allows visitors to submit the key details needed to begin a photography enquiry. Clients can share their name, phone number, email address, event duration, event date, shoot type, location, and message. This gives The Photographer House a clear starting point for responding to wedding, event, commercial, and portrait photography enquiries."
+            body: "The online photography booking form captures client name, phone, email, event dates, shoot type, and location so The Photographer House can respond to wedding and commercial enquiries faster."
         },
         {
             type: "image",
@@ -103,7 +115,7 @@ export const thePhotographersHouse = {
         {
             type: "text",
             title: "Key Features",
-            body: "The website includes category-based photography galleries, individual project views, a cinematic film library, photography and cinematography service pages, photo album presentation, client reviews, frequently asked questions, direct phone and email access, social-media links, contact details, and an online booking enquiry form. The experience is designed to work across mobile, tablet, and desktop devices."
+            body: "Key features include category-based wedding galleries, cinematic film library, service packages, photo album showcases, client testimonials, FAQs, direct call/email links, and responsive mobile-ready booking."
         },
         {
             type: "image",
