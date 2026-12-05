@@ -81,9 +81,9 @@ const productList: ProductItem[] = [
 
 const categoryTabs = [
     { id: 'all', label: 'All Products', icon: 'grid_view' },
-    { id: 'erp', label: 'ERP & Fleet', icon: 'directions_car' },
-    { id: 'media', label: 'Media & Studio', icon: 'photo_camera' },
-    { id: 'events', label: 'Events & RSVP', icon: 'celebration' }
+    { id: 'erp', label: 'RentalOne', icon: 'directions_car' },
+    { id: 'media', label: 'Digital Album', icon: 'photo_camera' },
+    { id: 'events', label: 'Digital Invitation', icon: 'celebration' }
 ];
 
 export const ProductsPage: React.FC = () => {
@@ -96,9 +96,16 @@ export const ProductsPage: React.FC = () => {
         canonicalPath: '/products'
     });
 
-    const filtered = selectedCategory === 'all'
-        ? productList
-        : productList.filter(item => item.category === selectedCategory);
+    const getProductCategory = (id: string) => {
+        if (id === 'rentalone-rental-management-software') return 'erp';
+        if (id === 'digital-album') return 'media';
+        if (id === 'digital-invitation') return 'events';
+        return 'all';
+    };
+
+    const filteredProducts = selectedCategory === 'all'
+        ? productItems
+        : productItems.filter(item => getProductCategory(item.id) === selectedCategory);
 
     return (
         <div className="pt-28 md:pt-36 2xl:pt-40 pb-0 relative bg-[#F8FAFC] dark:bg-black text-slate-900 dark:text-white min-h-screen">
@@ -185,7 +192,7 @@ export const ProductsPage: React.FC = () => {
                     className="flex flex-col max-w-6xl mx-auto"
                 >
                     <AnimatePresence mode="popLayout">
-                        {productItems.map((product, index) => (
+                        {filteredProducts.map((product, index) => (
                             <ProjectCard key={product.id} product={product} index={index} />
                         ))}
                     </AnimatePresence>

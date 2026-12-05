@@ -3,8 +3,8 @@ import { Link } from 'react-router-dom';
 import { motion, AnimatePresence, Variants } from 'framer-motion';
 
 import rentaloneLogo from '@/assets/brand logo/rentalone.png';
-import tphLogo from '@/assets/brand logo/the-photographer-house.png';
-import goldLogo from '@/assets/brand logo/rajkiya-jewellers.png';
+import digitalAlbumVideo from '@/assets/products/digital-album/cover-demo.mp4';
+import digitalInvitationVideo from '@/assets/products/digital-invitation/cover-demo.mp4';
 
 export interface ProductCardItem {
     id: string;
@@ -26,29 +26,29 @@ const featuredProducts: ProductCardItem[] = [
         title: 'RentAlone',
         category: 'erp',
         logo: rentaloneLogo,
-        path: '/product/car-rental-erp'
+        path: '/product/rentalone-rental-management-software'
     },
     {
         id: 'digital-album',
         title: 'Digital Album',
         category: 'media',
-        logo: tphLogo,
-        path: '/product/the-photographers-house'
+        logo: digitalAlbumVideo,
+        path: '/product/digital-album'
     },
     {
         id: 'digital-invitation',
         title: 'Digital Invitation',
         category: 'events',
-        logo: goldLogo,
-        path: '/product'
+        logo: digitalInvitationVideo,
+        path: '/product/digital-invitation'
     }
 ];
 
 const categories = [
     { id: 'all', label: 'All', icon: 'grid_view' },
-    { id: 'erp', label: 'ERP & Fleet', icon: 'directions_car' },
-    { id: 'media', label: 'Media & Studio', icon: 'photo_camera' },
-    { id: 'events', label: 'Events & RSVP', icon: 'celebration' },
+    { id: 'erp', label: 'RentalOne', icon: 'directions_car' },
+    { id: 'media', label: 'Digital Album', icon: 'photo_camera' },
+    { id: 'events', label: 'Digital Invitation', icon: 'celebration' },
 ];
 
 const containerVariants: Variants = {
@@ -202,7 +202,7 @@ export const Products: React.FC<ProductsProps> = ({ onClose, isMobile = false })
                                     className="group flex flex-col items-center cursor-pointer"
                                 >
                                     {/* Card Graphic Viewport */}
-                                    <div className={`relative w-full ${isMobile ? 'h-24' : 'h-20 sm:h-24 md:h-28'} rounded-xl bg-[#F8FAFC] dark:bg-black border border-slate-200 dark:border-white/10 group-hover:border-primary/50 group-hover:shadow-sm transition-all duration-300 p-2 sm:p-3 flex items-center justify-center overflow-hidden`}>
+                                    <div className={`relative w-full ${isMobile ? 'h-24' : 'h-20 sm:h-24 md:h-28'} rounded-xl bg-[#F8FAFC] dark:bg-black border border-slate-200 dark:border-white/10 group-hover:border-primary/50 group-hover:shadow-sm transition-all duration-300 ${/\.mp4(\?.*)?$/i.test(product.logo) ? '' : 'p-2 sm:p-3'} flex items-center justify-center overflow-hidden`}>
                                         {/* 45-degree Top-Left Corner Ribbon */}
                                         <div className="absolute top-0 left-0 w-20 h-20 overflow-hidden pointer-events-none z-10 rounded-tl-xl">
                                             <div
@@ -220,11 +220,23 @@ export const Products: React.FC<ProductsProps> = ({ onClose, isMobile = false })
                                             </div>
                                         </div>
 
-                                        <img
-                                            src={product.logo}
-                                            alt={product.title}
-                                            className="max-h-9 sm:max-h-12 max-w-[85%] object-contain filter group-hover:scale-105 transition-transform duration-300"
-                                        />
+                                        {/\.mp4(\?.*)?$/i.test(product.logo) ? (
+                                            <video
+                                                src={product.logo}
+                                                autoPlay
+                                                loop
+                                                muted
+                                                playsInline
+                                                preload="auto"
+                                                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                                            />
+                                        ) : (
+                                            <img
+                                                src={product.logo}
+                                                alt={product.title}
+                                                className="max-h-9 sm:max-h-12 max-w-[85%] object-contain filter group-hover:scale-105 transition-transform duration-300"
+                                            />
+                                        )}
                                     </div>
 
                                     {/* Product Title Below Div */}
