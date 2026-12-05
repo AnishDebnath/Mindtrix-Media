@@ -15,7 +15,7 @@ export const rentalOne = {
   image: coverImg,
   logo: logoImg,
 
-  client: "RentalOne – Mindtrix Media",
+  client: "RentalOne",
   industry: "Equipment Rental & Rental Business Management",
 
   subtitle:
@@ -38,7 +38,7 @@ export const rentalOne = {
   ],
 
   liveLink: "https://rentalone.in/",
-  liveLabel: "Explore RentalOne",
+  liveLabel: "Visit Site",
   buyLink: "/contact?product=rentalone",
   customiseLink: "/contact?service=custom-rental-management-software",
 

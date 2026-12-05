@@ -49,12 +49,24 @@ const ProjectCard: React.FC<ProductCardProps> = ({ product, index }) => {
                         {/* Floating Inner Image Frame (Clean Image Only) */}
                         <div className="relative z-10 w-full max-w-[440px] bg-white dark:bg-neutral-950 rounded-xl md:rounded-2xl border border-slate-200/90 dark:border-white/10 shadow-xl overflow-hidden transform group-hover:scale-[1.02] transition-transform duration-500">
                             <div className="aspect-video w-full overflow-hidden bg-slate-100 dark:bg-black">
-                                <img
-                                    src={product.image}
-                                    alt={product.title}
-                                    loading="lazy"
-                                    className="w-full h-full object-cover"
-                                />
+                                {/\.mp4(\?.*)?$/i.test(product.image || '') ? (
+                                    <video
+                                        src={product.image}
+                                        autoPlay
+                                        loop
+                                        muted
+                                        playsInline
+                                        preload="auto"
+                                        className="w-full h-full object-cover"
+                                    />
+                                ) : (
+                                    <img
+                                        src={product.image}
+                                        alt={product.title}
+                                        loading="lazy"
+                                        className="w-full h-full object-cover"
+                                    />
+                                )}
                             </div>
                         </div>
                     </div>
@@ -99,24 +111,45 @@ const ProjectCard: React.FC<ProductCardProps> = ({ product, index }) => {
                         {/* Action Area */}
                         <div className="flex flex-wrap items-center gap-2.5 w-full sm:w-auto">
                             {productItems.some(p => p.id === product.id) ? (
-                                <>
-                                    <Link
-                                        to={product.buyLink || "/contact"}
-                                        className="inline-flex items-center justify-center gap-2 bg-slate-950 hover:bg-slate-800 dark:bg-white dark:hover:bg-neutral-200 text-white dark:text-black px-4 py-2 rounded-xl font-medium text-xs sm:text-sm shadow-sm hover:scale-[1.02] active:scale-95 transition-all group/btn"
-                                    >
-                                        <span>Book a Demo</span>
-                                        <span className="material-symbols-rounded text-sm group-hover/btn:translate-x-0.5 transition-transform">calendar_today</span>
-                                    </Link>
-                                    <a
-                                        href={product.liveLink}
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        className="inline-flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 dark:bg-neutral-900/60 dark:hover:bg-neutral-800 text-slate-700 dark:text-neutral-300 px-4 py-2 rounded-xl border border-slate-200/80 dark:border-white/[0.1] font-medium text-xs sm:text-sm backdrop-blur-md hover:scale-[1.02] active:scale-95 transition-all"
-                                    >
-                                        <span className="material-symbols-rounded text-sm">visibility</span>
-                                        <span>Live Preview</span>
-                                    </a>
-                                </>
+                                product.id === 'digital-album' ? (
+                                    <>
+                                        <Link
+                                            to={product.buyLink || "/contact"}
+                                            className="inline-flex items-center justify-center gap-2 bg-slate-950 hover:bg-slate-800 dark:bg-white dark:hover:bg-neutral-200 text-white dark:text-black px-4 py-2 rounded-xl font-medium text-xs sm:text-sm shadow-sm hover:scale-[1.02] active:scale-95 transition-all group/btn"
+                                        >
+                                            <span>Get Digital Album</span>
+                                            <span className="material-symbols-rounded text-sm group-hover/btn:translate-x-0.5 transition-transform">photo_album</span>
+                                        </Link>
+                                        <a
+                                            href={product.liveLink}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="inline-flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 dark:bg-neutral-900/60 dark:hover:bg-neutral-800 text-slate-700 dark:text-neutral-300 px-4 py-2 rounded-xl border border-slate-200/80 dark:border-white/[0.1] font-medium text-xs sm:text-sm backdrop-blur-md hover:scale-[1.02] active:scale-95 transition-all"
+                                        >
+                                            <span className="material-symbols-rounded text-sm">visibility</span>
+                                            <span>{product.liveLabel || 'Live Preview'}</span>
+                                        </a>
+                                    </>
+                                ) : (
+                                    <>
+                                        <Link
+                                            to={product.buyLink || "/contact"}
+                                            className="inline-flex items-center justify-center gap-2 bg-slate-950 hover:bg-slate-800 dark:bg-white dark:hover:bg-neutral-200 text-white dark:text-black px-4 py-2 rounded-xl font-medium text-xs sm:text-sm shadow-sm hover:scale-[1.02] active:scale-95 transition-all group/btn"
+                                        >
+                                            <span>Book a Demo</span>
+                                            <span className="material-symbols-rounded text-sm group-hover/btn:translate-x-0.5 transition-transform">calendar_today</span>
+                                        </Link>
+                                        <a
+                                            href={product.liveLink}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="inline-flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 dark:bg-neutral-900/60 dark:hover:bg-neutral-800 text-slate-700 dark:text-neutral-300 px-4 py-2 rounded-xl border border-slate-200/80 dark:border-white/[0.1] font-medium text-xs sm:text-sm backdrop-blur-md hover:scale-[1.02] active:scale-95 transition-all"
+                                        >
+                                            <span className="material-symbols-rounded text-sm">open_in_new</span>
+                                            <span>{product.liveLabel || 'Visit Site'}</span>
+                                        </a>
+                                    </>
+                                )
                             ) : prebuiltProjects.some(p => p.id === product.id) ? (
                                 <>
                                     <Link

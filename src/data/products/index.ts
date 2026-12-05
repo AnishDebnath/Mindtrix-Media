@@ -1,6 +1,7 @@
 import { clientProjects } from '../clients';
 import { prebuiltProjects } from '../pre-built-projects';
 import { rentalOne } from './rentalone';
+import { digitalAlbum } from './digital-album';
 
 export interface Product {
     id: string;
@@ -39,7 +40,7 @@ export interface Product {
 
 export const categories = ["Clients", "Pre-built"];
 
-export const productItems: Product[] = [rentalOne];
+export const productItems: Product[] = [rentalOne, digitalAlbum];
 
 export const products: Product[] = [...clientProjects, ...prebuiltProjects, ...productItems];
-export { rentalOne };
+export { rentalOne, digitalAlbum };

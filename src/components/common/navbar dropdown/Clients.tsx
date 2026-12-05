@@ -6,8 +6,7 @@ import tphLogo from '@/assets/brand logo/the-photographer-house.png';
 import charuLogo from '@/assets/brand logo/charu-enterprises.png';
 import garulinkLogo from '@/assets/brand logo/gaurlink.png';
 import biswabanglaLogo from '@/assets/brand logo/biswabangla-nordic-association.png';
-import { products } from '@/data/products';
-import { clientProjects } from '@/data/clients';
+import { prebuiltProjects } from '@/data/pre-built-projects';
 
 export interface ClientCardItem {
     id: string;
@@ -69,11 +68,8 @@ const getProjectIcon = (id: string): string => {
     }
 };
 
-// Exclude client projects from pre-built/products list
-const clientIds = new Set(clientProjects.map((c) => c.id));
-const projectList = products.filter(
-    (p) => !clientIds.has(p.id)
-);
+// Only show pre-built projects in the Pre-built Projects section
+const projectList = prebuiltProjects;
 
 const containerVariants: Variants = {
     hidden: { opacity: 0, y: 10, scale: 0.98 },

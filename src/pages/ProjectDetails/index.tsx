@@ -87,7 +87,11 @@ const ProductDetail: React.FC = () => {
                     style={{ scale: heroScale, opacity: heroOpacity }}
                     className="aspect-video w-full rounded-[1.5rem] overflow-hidden shadow-2xl mb-16 md:mb-24 ring-1 ring-slate-900/5 dark:ring-white/10"
                 >
-                    <img src={product.image} alt={product.title} className="w-full h-full object-cover will-change-transform" />
+                    {/\.mp4(\?.*)?$/i.test(product.image || '') ? (
+                        <video src={product.image} autoPlay loop muted playsInline preload="auto" className="w-full h-full object-cover will-change-transform" />
+                    ) : (
+                        <img src={product.image} alt={product.title} className="w-full h-full object-cover will-change-transform" />
+                    )}
                 </motion.div>
 
                 {/* Overview Section */}
