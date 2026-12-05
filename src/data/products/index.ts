@@ -2,6 +2,7 @@ import { clientProjects } from '../clients';
 import { prebuiltProjects } from '../pre-built-projects';
 import { rentalOne } from './rentalone';
 import { digitalAlbum } from './digital-album';
+import { digitalInvitation } from './digital-invitation';
 
 export interface Product {
     id: string;
@@ -20,7 +21,7 @@ export interface Product {
     description: string;
     services: string[];
     date?: string;
-    liveLink: string;
+    liveLink?: string;
     liveLabel?: string;
     buyLink?: string;
     customiseLink?: string;
@@ -40,7 +41,7 @@ export interface Product {
 
 export const categories = ["Clients", "Pre-built"];
 
-export const productItems: Product[] = [rentalOne, digitalAlbum];
+export const productItems: Product[] = [rentalOne, digitalAlbum, digitalInvitation];
 
 export const products: Product[] = [...clientProjects, ...prebuiltProjects, ...productItems];
-export { rentalOne, digitalAlbum };
+export { rentalOne, digitalAlbum, digitalInvitation };

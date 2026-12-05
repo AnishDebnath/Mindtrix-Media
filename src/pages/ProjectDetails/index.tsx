@@ -72,9 +72,11 @@ const ProductDetail: React.FC = () => {
 
                 {/* Header */}
                 <ProjectDetailHeader
+                    productId={product.id}
                     title={product.title}
                     subtitle={product.subtitle}
                     liveLink={product.liveLink}
+                    liveLabel={product.liveLabel}
                     buyLink={product.buyLink}
                     customiseLink={product.customiseLink}
                     isPrebuilt={prebuiltProjects.some(p => p.id === product.id)}

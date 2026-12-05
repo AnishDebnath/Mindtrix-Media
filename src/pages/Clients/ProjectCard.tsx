@@ -111,14 +111,16 @@ const ProjectCard: React.FC<ProductCardProps> = ({ product, index }) => {
                         {/* Action Area */}
                         <div className="flex flex-wrap items-center gap-2.5 w-full sm:w-auto">
                             {productItems.some(p => p.id === product.id) ? (
-                                product.id === 'digital-album' ? (
+                                product.id === 'digital-album' || product.id === 'digital-invitation' ? (
                                     <>
                                         <Link
                                             to={product.buyLink || "/contact"}
                                             className="inline-flex items-center justify-center gap-2 bg-slate-950 hover:bg-slate-800 dark:bg-white dark:hover:bg-neutral-200 text-white dark:text-black px-4 py-2 rounded-xl font-medium text-xs sm:text-sm shadow-sm hover:scale-[1.02] active:scale-95 transition-all group/btn"
                                         >
-                                            <span>Get Digital Album</span>
-                                            <span className="material-symbols-rounded text-sm group-hover/btn:translate-x-0.5 transition-transform">photo_album</span>
+                                            <span>{product.id === 'digital-invitation' ? 'Get Digital Invitation' : 'Get Digital Album'}</span>
+                                            <span className="material-symbols-rounded text-sm group-hover/btn:translate-x-0.5 transition-transform">
+                                                {product.id === 'digital-invitation' ? 'celebration' : 'photo_album'}
+                                            </span>
                                         </Link>
                                         <a
                                             href={product.liveLink}

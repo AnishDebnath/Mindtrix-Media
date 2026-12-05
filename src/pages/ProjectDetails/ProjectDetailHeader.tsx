@@ -11,9 +11,11 @@ const caseStudyIcons = [
 ];
 
 interface ProjectDetailHeaderProps {
+    productId?: string;
     title: string;
     subtitle: string;
     liveLink?: string;
+    liveLabel?: string;
     buyLink?: string;
     customiseLink?: string;
     isPrebuilt?: boolean;
@@ -21,7 +23,7 @@ interface ProjectDetailHeaderProps {
     logo?: string;
 }
 
-const ProjectDetailHeader: React.FC<ProjectDetailHeaderProps> = ({ title, subtitle, liveLink, buyLink, customiseLink, isPrebuilt, isProduct, logo }) => {
+const ProjectDetailHeader: React.FC<ProjectDetailHeaderProps> = ({ productId, title, subtitle, liveLink, liveLabel, buyLink, customiseLink, isPrebuilt, isProduct, logo }) => {
     return (
         <div className="mb-12 text-center">
             <motion.div
@@ -69,7 +71,53 @@ const ProjectDetailHeader: React.FC<ProjectDetailHeaderProps> = ({ title, subtit
                     </p>
                 </motion.div>
 
-                {isPrebuilt ? (
+                {isProduct ? (
+                    <motion.div
+                        initial={{ opacity: 0, x: 20 }}
+                        animate={{ opacity: 1, x: 0 }}
+                        transition={{ delay: 0.2 }}
+                        className="mt-8 flex flex-wrap items-center justify-center gap-3"
+                    >
+                        <Link
+                            to={buyLink || "/contact"}
+                            className="inline-flex items-center gap-2 bg-slate-950 hover:bg-slate-800 dark:bg-white dark:hover:bg-neutral-200 text-white dark:text-black pl-4 pr-1.5 py-1.5 rounded-xl font-medium text-xs sm:text-sm shadow-sm hover:scale-[1.02] active:scale-95 transition-all group"
+                        >
+                            <span>
+                                {productId === 'digital-album'
+                                    ? 'Get Digital Album'
+                                    : productId === 'digital-invitation'
+                                        ? 'Get Digital Invitation'
+                                        : 'Book a Demo'}
+                            </span>
+                            <div className="w-7 h-7 rounded-lg bg-white dark:bg-black text-slate-950 dark:text-white flex items-center justify-center">
+                                <span className="material-symbols-rounded text-sm transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">
+                                    {productId === 'digital-album'
+                                        ? 'photo_album'
+                                        : productId === 'digital-invitation'
+                                            ? 'celebration'
+                                            : 'calendar_today'}
+                                </span>
+                            </div>
+                        </Link>
+                        {liveLink && (
+                            <a
+                                href={liveLink}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center gap-2 bg-slate-100 hover:bg-slate-200 dark:bg-neutral-900/60 dark:hover:bg-neutral-800 text-slate-700 dark:text-neutral-300 pl-4 pr-1.5 py-1.5 rounded-xl border border-slate-200/80 dark:border-white/[0.1] font-medium text-xs sm:text-sm backdrop-blur-md hover:scale-[1.02] active:scale-95 transition-all group"
+                            >
+                                <span>
+                                    {liveLabel || (productId === 'digital-album' || productId === 'digital-invitation' ? 'Live Preview' : 'Visit Site')}
+                                </span>
+                                <div className="w-7 h-7 rounded-lg bg-white dark:bg-black text-slate-950 dark:text-white flex items-center justify-center">
+                                    <span className="material-symbols-rounded text-sm transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">
+                                        {productId === 'digital-album' || productId === 'digital-invitation' ? 'visibility' : 'open_in_new'}
+                                    </span>
+                                </div>
+                            </a>
+                        )}
+                    </motion.div>
+                ) : isPrebuilt ? (
                     <motion.div
                         initial={{ opacity: 0, x: 20 }}
                         animate={{ opacity: 1, x: 0 }}
