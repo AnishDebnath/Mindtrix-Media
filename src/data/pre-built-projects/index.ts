@@ -4,6 +4,7 @@ import { project as fenceFittingsEcommerce } from './fence-fitting-website';
 import { JewelleryEcommerce } from './jewellery-ecommerce';
 import { project as jewelleryCrmSystem } from './jewellery-crm';
 import { fleetStreamERP } from './fleetstream-erp';
+import { project as usIndustrialHardwareStore } from './amazon-style-fence-fitting-ecommerce';
 
 export const prebuiltProjects = [
     digitalBusinessCard,
@@ -12,6 +13,7 @@ export const prebuiltProjects = [
     jewelleryCrmSystem,
     fenceFittingsEcommerce,
     ecommercePlatform,
+    usIndustrialHardwareStore,
 ];
 
 export {
@@ -21,4 +23,5 @@ export {
     jewelleryCrmSystem,
     fenceFittingsEcommerce,
     ecommercePlatform,
+    usIndustrialHardwareStore,
 };
