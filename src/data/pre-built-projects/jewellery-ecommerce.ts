@@ -11,7 +11,7 @@ export const JewelleryEcommerce = {
     title: "Jewellery E-commerce",
     category: "Custom",
     image: coverImg,
-    client: "Confidential Jewellery Retailer",
+    client: "Pre-Built Solution",
     industry: "Luxury Jewellery & E-commerce",
     subtitle:
         "A high-conversion digital storefront that brings fine-jewellery discovery, product confidence, saved pieces, and premium shopping journeys into one experience.",

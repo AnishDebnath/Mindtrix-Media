@@ -11,7 +11,7 @@ export const fleetStreamERP = {
     title: "FleetStream ERP",
     category: "Custom",
     image: coverImg,
-    client: "FleetStream",
+    client: "Pre-Built Solution",
     industry: "Fleet Operations & Transport Management",
     subtitle:
         "A unified ERP platform for managing fleet assets, drivers, trips, expenses, vendors, finance, reporting, and operational compliance.",
@@ -27,8 +27,6 @@ export const fleetStreamERP = {
         "Role-Based Admin Interface",
         "Responsive Web Application Development"
     ],
-    liveLink: "https://fleetstreamerp.netlify.app/",
-    liveLabel: "View Live",
     buyLink: "/contact?project=fleetstream-erp",
     customiseLink: "/contact?service=erp-dashboard-development",
     year: "2026",

@@ -16,8 +16,6 @@ export const ecommercePlatform = {
     subtitle: "A modern B2B e-commerce platform built for a global fence fitting manufacturer with multi-currency support and wholesale quote management.",
     description: "A professional e-commerce platform developed for Charu Enterprise to showcase fence fittings, gate hardware, and industrial accessories while simplifying wholesale inquiries and international customer engagement. The platform enables buyers to browse products, request bulk quotations, manage cart items, and view pricing in multiple currencies through a seamless user experience.",
     services: ["UI/UX Design", "E-Commerce Platform", "Multi-Currency Integration", "Wholesale Quote System", "Responsive Web Design"],
-    liveLink: "https://charuenterprise-usa.netlify.app/",
-    liveLabel: "View Live",
     buyLink: "/contact?project=ecommerce-platform",
     customiseLink: "/contact?service=web-development",
     year: "2025-26",

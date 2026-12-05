@@ -23,8 +23,6 @@ export const project = {
         "Live Gold Rate Management",
         "Dashboard & Reporting"
     ],
-    liveLink: "https://madhusudangd.netlify.app/",
-    liveLabel: "View Demo",
     buyLink: "/contact?project=jewellery-crm",
     customiseLink: "/contact?service=jewellery-crm",
     year: "2026",

@@ -10,7 +10,7 @@ export const digitalBusinessCard = {
     title: "Digital Business Card",
     category: "Custom",
     image: coverImg,
-    client: "Confidential B2B Manufacturer",
+    client: "Pre-Built Solution",
     industry: "Industrial Manufacturing & Export",
     subtitle:
         "A mobile-first digital business card designed to present manufacturing credibility, global contact points, and inquiry access in one shareable experience.",
@@ -26,8 +26,6 @@ export const digitalBusinessCard = {
         "Responsive Website Development",
         "Shareable Lead Generation Experience"
     ],
-    liveLink: "#",
-    liveLabel: "View Project",
     buyLink: "/contact?project=digital-business-card",
     customiseLink: "/contact?service=digital-business-card",
     year: "2026",
