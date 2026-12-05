@@ -2,7 +2,7 @@ import { ecommercePlatform } from './ecommerce-platform';
 import { digitalBusinessCard } from './digital-business-card';
 import { fenceFittingsEcommerce } from './fence-fittings-ecommerce';
 import { JewelleryEcommerce } from './jewellery-ecommerce';
-import { jewelleryCrmSystem } from './jewellery-crm-system';
+import { project as jewelleryCrmSystem } from './jewellery-crm';
 import { fleetStreamERP } from './fleetstream-erp';
 
 export const prebuiltProjects = [

@@ -134,7 +134,7 @@ const ProductDetail: React.FC = () => {
                 {/* Content Sections */}
                 <div className="mx-auto mb-20 md:mb-32 space-y-10 md:space-y-16">
                     {product.content.map((block, index) => {
-                        if (block.type === 'text') {
+                        if (block.type === 'text' || block.type === 'results') {
                             return (
                                 <motion.div
                                     key={index}
@@ -169,18 +169,22 @@ const ProductDetail: React.FC = () => {
                         } else if (block.type === 'grid') {
                             return (
                                 <div key={index} className="grid md:grid-cols-2 gap-6 md:gap-8">
-                                    {block.images.map((img, i) => (
-                                        <motion.div
-                                            key={i}
-                                            initial={{ opacity: 0, y: 40 }}
-                                            whileInView={{ opacity: 1, y: 0 }}
-                                            viewport={{ once: true, margin: "-50px" }}
-                                            transition={{ delay: i * 0.2 }}
-                                            className="rounded-[1.2rem] overflow-hidden shadow-xl ring-1 ring-slate-900/5 dark:ring-white/10 aspect-video"
-                                        >
-                                            <img src={img} alt="" loading="lazy" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
-                                        </motion.div>
-                                    ))}
+                                    {block.images.map((img: any, i: number) => {
+                                        const imgSrc = typeof img === 'string' ? img : img.src;
+                                        const imgAlt = typeof img === 'string' ? '' : (img.alt || '');
+                                        return (
+                                            <motion.div
+                                                key={i}
+                                                initial={{ opacity: 0, y: 40 }}
+                                                whileInView={{ opacity: 1, y: 0 }}
+                                                viewport={{ once: true, margin: "-50px" }}
+                                                transition={{ delay: i * 0.2 }}
+                                                className="rounded-[1.2rem] overflow-hidden shadow-xl ring-1 ring-slate-900/5 dark:ring-white/10 aspect-video"
+                                            >
+                                                <img src={imgSrc} alt={imgAlt} loading="lazy" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+                                            </motion.div>
+                                        );
+                                    })}
                                 </div>
                             );
                         }
