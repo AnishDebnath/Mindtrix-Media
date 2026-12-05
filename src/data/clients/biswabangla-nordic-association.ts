@@ -1,4 +1,5 @@
 import logoImg from "@/assets/brand logo/biswabangla-nordic-association.png";
+import coverDemoVideo from "@/assets/clients/biswabangla-nordic-association/cover-demo.mp4";
 import coverImg from "@/assets/clients/biswabangla-nordic-association/cover.png";
 import invitationImg from "@/assets/clients/biswabangla-nordic-association/opening-invitation.png";
 import homeImg from "@/assets/clients/biswabangla-nordic-association/homepage.png";
@@ -10,7 +11,7 @@ export const biswabanglaNordicAssociation = {
     id: "biswabangla-nordic-association",
     title: "Biswabangla Nordic Association",
     category: "Customized",
-    image: coverImg,
+    image: coverDemoVideo,
     logo: logoImg,
     client: "Biswabangla Nordic Association",
     industry: "Community, Cultural Events & Nonprofit",
@@ -56,13 +57,18 @@ export const biswabanglaNordicAssociation = {
         },
         {
             type: "image",
-            src: invitationImg,
-            alt: "Biswabangla Nordic Association Durga Puja digital invitation design"
+            src: coverImg,
+            alt: "Biswabangla Nordic Association bilingual cultural event website and Durga Puja digital invitation cover."
         },
         {
             type: "text",
             body:
                 "The ceremonial digital invitation opens with Biswabangla Nordic Association branding, 5th Annual Durga Puja 2026 details, Bengali greetings, and one-click event entry."
+        },
+        {
+            type: "image",
+            src: invitationImg,
+            alt: "Biswabangla Nordic Association Durga Puja digital invitation design"
         },
         {
             type: "image",

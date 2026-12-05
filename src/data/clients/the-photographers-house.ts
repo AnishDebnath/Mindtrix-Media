@@ -1,4 +1,5 @@
 // ponytail: local product assets
+import coverDemoVideo from "@/assets/clients/the-photographer-house/cover-demo.mp4";
 import coverImg from "@/assets/clients/the-photographer-house/cover.png";
 import logoImg from "@/assets/brand logo/the-photographer-house.png";
 import homepageHeroImg from "@/assets/clients/the-photographer-house/homepage-hero.png";
@@ -14,7 +15,7 @@ export const thePhotographersHouse = {
     id: "the-photographers-house",
     title: "Photography Portfolio Website Design with Online Booking",
     category: "Customized",
-    image: coverImg,
+    image: coverDemoVideo,
     logo: logoImg,
     client: "The Photographer House",
     industry: "Photography & Cinematography",
@@ -54,13 +55,18 @@ export const thePhotographersHouse = {
         },
         {
             type: "image",
-            src: homepageHeroImg,
-            alt: "The Photographer House photography portfolio website homepage hero"
+            src: coverImg,
+            alt: "The Photographer House wedding photography and cinematography portfolio website cover."
         },
         {
             type: "text",
             title: "The Challenge",
             body: "The photography studio needed a fast, structured portfolio website to organize wedding photography, reception, engagement, pre-wedding, haldi, baby shoot, and jewellery photography galleries while simplifying online booking enquiries."
+        },
+        {
+            type: "image",
+            src: homepageHeroImg,
+            alt: "The Photographer House photography portfolio website homepage hero"
         },
         {
             type: "image",

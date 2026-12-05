@@ -1,4 +1,5 @@
 import logoImg from "@/assets/brand logo/gaurlink.png";
+import coverDemoVideo from "@/assets/clients/gaurlink/cover-demo.mp4";
 import coverImg from "@/assets/clients/gaurlink/cover.png";
 import homeImg from "@/assets/clients/gaurlink/homepage.png";
 import trustImg from "@/assets/clients/gaurlink/manufacturing-credentials.png";
@@ -12,7 +13,7 @@ export const gaurLink = {
     id: "gaurlink",
     title: "Fence Hardware Website & B2C Catalogue",
     category: "Customized",
-    image: coverImg,
+    image: coverDemoVideo,
     logo: logoImg,
     client: "GaurLink",
     industry: "Fence Hardware Manufacturing & B2C Supply",
@@ -57,13 +58,18 @@ export const gaurLink = {
         },
         {
             type: "image",
-            src: homeImg,
-            alt: "GaurLink wholesale fence fittings manufacturing homepage design"
+            src: coverImg,
+            alt: "GaurLink wholesale fence hardware B2B website cover."
         },
         {
             type: "text",
             body:
                 "The wholesale fence fittings homepage guides US supply yards and commercial fence contractors directly to manufacturing capabilities, product categories, pricing enquiries, and warehouse freight coverage."
+        },
+        {
+            type: "image",
+            src: homeImg,
+            alt: "GaurLink wholesale fence fittings manufacturing homepage design"
         },
         {
             type: "image",

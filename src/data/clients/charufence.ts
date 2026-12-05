@@ -1,4 +1,5 @@
 import logoImg from "@/assets/brand logo/charu-enterprises.png";
+import coverDemoVideo from "@/assets/clients/charufence/cover-demo.mp4";
 import coverImg from "@/assets/clients/charufence/cover.png";
 import homeImg from "@/assets/clients/charufence/homepage.png";
 import catalogueImg from "@/assets/clients/charufence/product-catalogue.png";
@@ -12,7 +13,7 @@ export const charuFence = {
     id: "charufence",
     title: "Industrial Fence Fittings Website & Product Catalogue",
     category: "Customized",
-    image: coverImg,
+    image: coverDemoVideo,
     logo: logoImg,
     client: "Charu Enterprises",
     industry: "Industrial Manufacturing & Global Export",
@@ -53,13 +54,18 @@ export const charuFence = {
         },
         {
             type: "image",
-            src: homeImg,
-            alt: "Charu Enterprises industrial fence fittings website homepage"
+            src: coverImg,
+            alt: "Charu Enterprises B2B fence fittings manufacturer website cover."
         },
         {
             type: "text",
             title: "The Challenge",
             body: "Global fence hardware buyers need instant access to product categories, size specifications, ISO quality standards, OEM manufacturing capability, and B2B quotation workflows across a complex industrial catalogue."
+        },
+        {
+            type: "image",
+            src: homeImg,
+            alt: "Charu Enterprises industrial fence fittings website homepage"
         },
         {
             type: "image",
