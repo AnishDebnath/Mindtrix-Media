@@ -29,12 +29,23 @@ export const project = {
     year: "2026",
     featured: true,
     featuredTag: "Pre-Built Industrial Website",
+    seo: {
+        metaTitle: "Fence Fittings Website | Pre-Built Industrial Catalogue & B2B Site — Mindtrix Media",
+        metaDescription: "Pre-built industrial manufacturer website for fence fittings and hardware with structured product catalogue and B2B enquiry flow.",
+        keywords: [
+            "fence fittings website",
+            "industrial manufacturer website",
+            "B2B hardware catalogue website",
+            "pre-built industrial web design",
+            "Mindtrix Media"
+        ]
+    },
 
     content: [
         {
             type: "text",
             body:
-                "Fence Fittings Website is built for industrial brands that need to present their manufacturing capability and product range with clarity. The design pairs a confident blue visual system with clean typography, detailed product information and focused B2B enquiry actions."
+                "Fence Fittings Website is a pre-built industrial manufacturer website built to showcase fencing hardware, gate components, and export-ready B2B enquiry workflows."
         },
         {
             type: "image",

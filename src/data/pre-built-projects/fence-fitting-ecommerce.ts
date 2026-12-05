@@ -30,12 +30,23 @@ export const project = {
     year: "2026",
     featured: true,
     featuredTag: "Pre-Built B2C E-Commerce",
+    seo: {
+        metaTitle: "Fence Fittings E-Commerce | Pre-Built B2C Online Store — Mindtrix Media",
+        metaDescription: "Pre-built B2C e-commerce platform for fence fittings, gate hardware, and industrial components with bulk pricing and export support.",
+        keywords: [
+            "fence fittings e-commerce",
+            "B2C hardware online store",
+            "gate hardware e-commerce website",
+            "pre-built industrial e-commerce",
+            "Mindtrix Media"
+        ]
+    },
 
     content: [
         {
             type: "text",
             body:
-                "Industrial Hardware E-Commerce is designed for businesses that sell technical products to contractors, distributors, procurement teams and international buyers. It combines the speed of modern online shopping with the detailed information, bulk-pricing logic and export support expected in a B2C buying journey."
+                "Fence Fittings E-Commerce is a pre-built B2C e-commerce platform for hardware suppliers, contractors, and international buyers. It combines fast online shopping with bulk pricing, technical specifications, and global export logistics."
         },
         {
             type: "image",
@@ -44,9 +55,9 @@ export const project = {
         },
         {
             type: "results",
-            title: "Built to Scale Industrial Distribution",
+            title: "Built to Scale Industrial Hardware E-Commerce",
             body:
-                "The homepage makes the commercial proposition immediately clear: a manufacturer-direct product catalogue, bulk purchasing pathways, global export capability and confidence-building standards information. High-impact visual storytelling guides buyers from discovery to enquiry."
+                "The B2C e-commerce homepage highlights a manufacturer-direct fence fittings catalogue, bulk purchasing options, export readiness, and quality standards to convert visitors into buyers."
         },
         {
             type: "image",
@@ -56,13 +67,13 @@ export const project = {
         {
             type: "text",
             body:
-                "Category pages make large product ranges easy to navigate. Buyers can explore departments, filter products by material and review quality, compare ratings, see quantity-sensitive pricing and add products directly to their cart."
+                "Product category pages organize fence fittings and gate hardware with department filters, material specs, customer ratings, volume pricing, and instant add-to-cart controls."
         },
         {
             type: "results",
-            title: "Technical Details That Help Buyers Decide",
+            title: "Technical Specifications That Drive Hardware Sales",
             body:
-                "The product page is structured around practical procurement information: images, pricing, bulk savings, stock status, quantity controls, engineering specifications, material information, compliance references, product feedback and wholesale call-to-actions."
+                "Each fence fitting product page displays high-res imagery, bulk savings, live stock status, engineering specifications, material details, compliance standards, and direct checkout actions."
         },
         {
             type: "image",
@@ -72,7 +83,7 @@ export const project = {
         {
             type: "text",
             body:
-                "The cart experience keeps multi-item industrial orders organised while highlighting product availability, quantity management, shipping qualification and business-account options. It supports a frictionless transition from catalogue browsing to checkout."
+                "The B2C hardware shopping cart keeps multi-item industrial orders clear with quantity controls, stock availability, shipping thresholds, and a streamlined online checkout."
         },
         {
             type: "image",
@@ -81,14 +92,14 @@ export const project = {
         },
         {
             type: "results",
-            title: "Wholesale Workflows for Larger Orders",
+            title: "Bulk Quote & Export Logistics Workflows",
             body:
-                "Bulk purchasing is built into the customer journey rather than treated as an afterthought. Dedicated quote forms capture company information, product requirements and project details, making it easier for sales teams to respond to container-load and high-volume enquiries."
+                "Dedicated bulk quote forms and export logistics guidance capture container-load requirements, port details, and shipping documentation for high-volume hardware buyers."
         },
         {
             type: "text",
             body:
-                "Export logistics content gives international buyers the information needed to plan confidently. Container guidance, port connections, estimated transit information, shipping documentation and cargo-support content turn complex logistics into a clear service advantage."
+                "Export logistics content gives international buyers clear container guidance, port connections, transit estimates, and cargo-support documentation."
         },
         {
             type: "image",
@@ -97,9 +108,9 @@ export const project = {
         },
         {
             type: "results",
-            title: "Designed for Global B2C Conversations",
+            title: "Designed for Global Hardware Support & Enquiries",
             body:
-                "A dedicated support experience brings together project enquiries, callback requests, specialist departments, FAQs and working hours. It gives distributors and project buyers a direct path to technical, commercial and logistics assistance."
+                "A dedicated B2C support hub connects project enquiries, callback requests, specialist departments, and FAQs for fast commercial and logistics assistance."
         }
     ]
 };

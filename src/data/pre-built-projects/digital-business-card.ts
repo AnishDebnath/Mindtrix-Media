@@ -31,12 +31,23 @@ export const digitalBusinessCard = {
     year: "2026",
     featured: true,
     featuredTag: "Digital Business Card",
+    seo: {
+        metaTitle: "Digital Business Card | Pre-Built Mobile-First B2B Card — Mindtrix Media",
+        metaDescription: "Pre-built mobile-first digital business card for manufacturers and B2B teams to share capabilities, trust signals, and direct enquiry links.",
+        keywords: [
+            "digital business card",
+            "B2B digital visiting card",
+            "mobile-first business card",
+            "shareable company profile card",
+            "Mindtrix Media"
+        ]
+    },
 
     content: [
         {
             type: "text",
             body:
-                "A traditional business card gives a prospect a name and number. This digital version gives them a complete, mobile-ready introduction to the business—its capability, credibility, contact routes, and a direct path to make an enquiry."
+                "Digital Business Card is a pre-built mobile-first B2B digital visiting card that showcases company capabilities, certifications, global contacts, and direct enquiry links."
         },
         {
             type: "image",
@@ -46,7 +57,7 @@ export const digitalBusinessCard = {
         {
             type: "text",
             body:
-                "The experience is designed for fast sharing during meetings, factory visits, exhibitions, and sales conversations. A prospect can open the card on their phone and immediately see the company profile, industry focus, global support options, and contact actions."
+                "Built for trade shows, factory visits, and B2B sales meetings, the mobile digital business card lets prospects view company credentials, industry focus, and instant contact options."
         },
         {
             type: "image",
@@ -56,7 +67,7 @@ export const digitalBusinessCard = {
         {
             type: "text",
             body:
-                "Instead of handing over a printed card that may be lost, the business owner can share one digital link. It makes the brand feel organised, modern, and prepared for international B2B conversations."
+                "Replacing printed visiting cards, a single shareable digital business card URL positions your manufacturing brand as modern, organized, and ready for global B2B deals."
         },
         {
             type: "image",
@@ -66,7 +77,7 @@ export const digitalBusinessCard = {
         {
             type: "text",
             body:
-                "Capability highlights turn a compact digital card into a meaningful sales tool. Manufacturing expertise, engineering support, quality commitment, export readiness, and custom project capability can be communicated without overwhelming the visitor."
+                "Industrial capability highlights showcase manufacturing capacity, engineering support, export readiness, and OEM production without cluttering the mobile screen."
         },
         {
             type: "image",
@@ -76,7 +87,7 @@ export const digitalBusinessCard = {
         {
             type: "text",
             body:
-                "Certification, experience, quality standards, global delivery coverage, and manufacturing proof are organised into concise visual signals. This helps a potential buyer evaluate the business before making first contact."
+                "ISO certifications, manufacturing heritage, quality standards, and global shipping coverage build immediate buyer trust before the first sales call."
         },
         {
             type: "image",
@@ -86,13 +97,13 @@ export const digitalBusinessCard = {
         {
             type: "text",
             body:
-                "A focused inquiry flow lets prospects connect directly from the card. The design supports quick contact, catalogue requests, project discussions, and future business opportunities without requiring a large multi-page website."
+                "The built-in B2B enquiry form captures product catalogue requests, quotation enquiries, and direct WhatsApp or phone connections right from the digital card."
         },
         {
             type: "results",
-            title: "A Business Card That Continues the Conversation",
+            title: "Mobile-First Digital Business Card for B2B Lead Generation",
             body:
-                "The final product is a compact digital sales asset that is easy to share, simple to update, and built for mobile. It helps industrial businesses present themselves professionally wherever a conversation begins."
+                "Digital Business Card gives manufacturers and B2B sales teams a shareable, mobile-first lead-generation asset that turns every networking conversation into a qualified enquiry."
         }
     ]
 };

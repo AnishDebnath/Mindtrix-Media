@@ -34,12 +34,23 @@ export const JewelleryEcommerce = {
     year: "2026",
     featured: true,
     featuredTag: "Luxury E-commerce",
+    seo: {
+        metaTitle: "Jewellery E-Commerce | Pre-Built Luxury Jewellery Online Store — Mindtrix Media",
+        metaDescription: "Pre-built luxury jewellery e-commerce storefront with collection filtering, product detail pages, wishlist, and customer account flows.",
+        keywords: [
+            "jewellery e-commerce website",
+            "luxury jewellery online store",
+            "pre-built jewellery storefront",
+            "fine jewellery e-commerce design",
+            "Mindtrix Media"
+        ]
+    },
 
     content: [
         {
             type: "text",
             body:
-                "The experience was designed to create the feeling of a private jewellery consultation online. Deep editorial colour, considered typography, collection storytelling, and product-focused layouts give every stage of the journey a premium, intentional character."
+                "Jewellery E-Commerce is a pre-built luxury jewellery online store designed with editorial typography, collection storytelling, and high-conversion product discovery."
         },
         {
             type: "image",
@@ -49,7 +60,7 @@ export const JewelleryEcommerce = {
         {
             type: "text",
             body:
-                "The homepage introduces the brand through a cinematic campaign-led entry point, then guides visitors through seasonal offers, curated masterpieces, signature collections, new arrivals, gifting ideas, and occasion-led jewellery discovery."
+                "The luxury jewellery e-commerce homepage welcomes shoppers with a campaign-led hero, seasonal offers, signature collections, new arrivals, and occasion-based jewellery discovery."
         },
         {
             type: "image",
@@ -59,7 +70,7 @@ export const JewelleryEcommerce = {
         {
             type: "text",
             body:
-                "Collection browsing combines visual merchandising with practical filtering. Shoppers can narrow their selection by jewellery type, material, style, metal purity, price range, and intended recipient while still enjoying an editorial product-grid experience."
+                "Jewellery collection filtering lets buyers browse by category, metal purity, gemstone style, price range, and gifting occasion within an editorial online storefront."
         },
         {
             type: "image",
@@ -69,7 +80,7 @@ export const JewelleryEcommerce = {
         {
             type: "text",
             body:
-                "Product pages bring confidence to high-consideration purchases through large product photography, supporting visual angles, specifications, material information, sizing details, product storytelling, saved-item actions, and clear bag or purchase paths."
+                "Fine jewellery product detail pages showcase high-resolution photography, metal specifications, sizing details, wishlist saving, and seamless add-to-bag checkout actions."
         },
         {
             type: "image",
@@ -79,12 +90,12 @@ export const JewelleryEcommerce = {
         {
             type: "text",
             body:
-                "The saved-pieces experience lets shoppers return to designs they love, compare options at their own pace, and move selected products into the shopping bag without losing their place in the discovery journey."
+                "The jewellery wishlist experience lets shoppers save favorite designs, compare fine jewellery pieces, and move items directly into the shopping bag."
         },
         {
             type: "text",
             body:
-                "The shopping bag maintains a calm, premium checkout lead-in. Product selections, quantities, order summary, delivery messaging, and the next action are presented with clarity rather than pressure."
+                "The luxury shopping bag provides a clean checkout summary with item quantities, order totals, insured delivery details, and fast online purchase flow."
         },
         {
             type: "image",
@@ -94,7 +105,7 @@ export const JewelleryEcommerce = {
         {
             type: "text",
             body:
-                "Account access, registration, and password recovery follow the same elevated visual language as the storefront. The result is a consistent digital journey from first visit through return shopping."
+                "Customer login, registration, and order-history access follow the same luxury jewellery UI/UX system for repeat online shopping."
         },
         {
             type: "image",
@@ -103,9 +114,9 @@ export const JewelleryEcommerce = {
         },
         {
             type: "results",
-            title: "A Premium Jewellery Storefront Built for Discovery and Desire",
+            title: "Pre-Built Luxury Jewellery E-Commerce Storefront",
             body:
-                "The final product turns a broad catalogue into a curated luxury experience. It helps shoppers explore, save, compare, and purchase jewellery through a digital environment that feels elegant, personal, and easy to trust."
+                "Jewellery E-Commerce transforms a large fine-jewellery inventory into a high-converting online store built for product discovery, trust, and luxury retail sales."
         }
     ]
 };

@@ -26,12 +26,12 @@ const ProductDetail: React.FC = () => {
     useSEO(
         product
             ? {
-                title: `${product.title.split(':')[0]} | Case Study — Mindtrix Media`,
-                description: product.description,
-                keywords: `${product.title}, ${product.industry}, ${product.services.join(', ')}, Mindtrix Media case study`,
+                title: (product as any).seo?.metaTitle || `${product.title.split(':')[0]} | Case Study — Mindtrix Media`,
+                description: (product as any).seo?.metaDescription || product.description,
+                keywords: (product as any).seo?.keywords?.join(', ') || `${product.title}, ${product.industry}, ${product.services.join(', ')}, Mindtrix Media case study`,
                 canonicalPath: `/product/${product.id}`,
-                ogTitle: `${product.title.split(':')[0]} — Mindtrix Media Case Study`,
-                ogDescription: product.subtitle,
+                ogTitle: (product as any).seo?.metaTitle || `${product.title.split(':')[0]} — Mindtrix Media Case Study`,
+                ogDescription: (product as any).seo?.metaDescription || product.subtitle,
                 ogImage: product.image,
                 twitterImage: product.image,
                 structuredData: {

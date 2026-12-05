@@ -28,12 +28,23 @@ export const project = {
     year: "2026",
     featured: true,
     featuredTag: "Pre-Built Jewellery ERP",
+    seo: {
+        metaTitle: "Jewellery CRM & ERP | Pre-Built Jewellery Retail & POS Software — Mindtrix Media",
+        metaDescription: "Pre-built Jewellery CRM & ERP with POS billing, live gold/silver rates, customer CRM, accounts, and HR payroll in one workspace.",
+        keywords: [
+            "jewellery CRM software",
+            "jewellery ERP system",
+            "jewellery POS billing software",
+            "live gold rate CRM",
+            "Mindtrix Media"
+        ]
+    },
 
     content: [
         {
             type: "text",
             body:
-                "Jewellery CRM is a pre-built business management platform created for jewellery retailers, wholesalers and manufacturing teams. It brings together billing, customer relationships, sales enquiries, finance, payroll and live metal-rate management in one premium operational workspace."
+                "Jewellery CRM is a pre-built jewellery ERP and retail management software for jewellers, wholesalers, and manufacturers—combining POS billing, customer CRM, accounts, payroll, and live gold rate management in one workspace."
         },
         {
             type: "image",
@@ -42,9 +53,9 @@ export const project = {
         },
         {
             type: "results",
-            title: "A Smarter Way to Run a Jewellery Business",
+            title: "All-in-One Jewellery Retail & ERP Dashboard",
             body:
-                "Designed around the daily rhythm of a jewellery operation, the platform gives teams a clear overview of sales, cash position, stock availability, active customer enquiries and financial performance—without moving between disconnected tools."
+                "Designed for jewellery store operations, the Jewellery CRM dashboard tracks daily sales, cash flow, gold inventory, customer enquiries, and financial performance in one unified ERP platform."
         },
         {
             type: "image",
@@ -54,7 +65,7 @@ export const project = {
         {
             type: "text",
             body:
-                "The dashboard turns key business activity into an immediate, easy-to-read view. Sales, cash in hand, gold stock, active leads, income-versus-expense charts, recent transactions and low-stock notifications are all available from one central screen."
+                "The jewellery ERP dashboard converts showroom activity into real-time insights—displaying total sales, cash in hand, gold stock, active leads, income-versus-expense charts, recent transactions, and low-stock alerts."
         },
         {
             type: "image",
@@ -63,9 +74,9 @@ export const project = {
         },
         {
             type: "results",
-            title: "Built for Faster Showroom Billing",
+            title: "Fast Jewellery POS Billing & GST Invoicing",
             body:
-                "The point-of-sale workflow supports product discovery, barcode-ready search, customer selection, cart creation, discount input, GST calculation, multiple payment methods and print-and-save invoices. It is structured to make every showroom sale faster and more accurate."
+                "The jewellery POS billing software supports barcode search, product catalogue browsing, customer selection, discounts, GST calculation, multi-mode payments, and print-ready invoices for showroom checkout."
         },
         {
             type: "image",
@@ -75,7 +86,7 @@ export const project = {
         {
             type: "text",
             body:
-                "Customer management keeps purchase history, contact details, client value and VIP information accessible in one place. The connected lead pipeline also gives sales teams a simple way to organise jewellery enquiries, monitor opportunities and follow up through direct communication channels."
+                "Jewellery customer CRM stores purchase history, contact records, lifetime value, and VIP client profiles while helping sales teams track and convert jewellery leads faster."
         },
         {
             type: "image",
@@ -84,9 +95,9 @@ export const project = {
         },
         {
             type: "results",
-            title: "Finance and Team Operations in One System",
+            title: "Jewellery Accounting, Ledger & HR Payroll Software",
             body:
-                "Accounts, ledger entries, income, expenses, cash flow, staff records and payroll workflows are connected within the same platform. This gives business owners a more complete view of operational performance and supports better everyday financial control."
+                "Built-in jewellery accounting, ledger entries, income and expense tracking, cash flow, staff management, and HR payroll keep showroom finance and operations under full control."
         },
         {
             type: "image",
@@ -96,13 +107,13 @@ export const project = {
         {
             type: "text",
             body:
-                "Live gold and silver rate controls make it easier to keep sales, stock and billing decisions aligned with current market values. The settings workspace also supports shop configuration, permissions, notifications and data controls for a flexible business setup."
+                "Live gold and silver rate integration keeps jewellery pricing, inventory valuation, and POS billing aligned with real-time bullion market rates, backed by role-based store permissions."
         },
         {
             type: "results",
-            title: "Ready to Use, Ready to Grow",
+            title: "Scalable Pre-Built Jewellery CRM & ERP Solution",
             body:
-                "Jewellery CRM is built as a flexible pre-built solution for businesses that want a professional digital foundation without starting from scratch. Its modular structure can be adapted for different showroom sizes, operational processes and growth plans."
+                "Jewellery CRM gives retail jewellers and wholesalers a ready-to-launch digital foundation that adapts to any showroom size, billing workflow, and business expansion plan."
         }
     ]
 };

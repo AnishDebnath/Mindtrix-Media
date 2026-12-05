@@ -29,12 +29,24 @@ export const project = {
   year: "2026",
   featured: true,
   featuredTag: "Pre-Built Industrial Store",
+  seo: {
+    metaTitle: "US Industrial Hardware Store | Pre-Built B2C E-Commerce Platform — Mindtrix Media",
+    metaDescription: "Launch a US-market industrial hardware & fence fittings B2C e-commerce store with bulk pricing, technical specs, and fast checkout.",
+    keywords: [
+      "US industrial hardware e-commerce",
+      "fence fittings online store",
+      "pre-built B2C e-commerce platform",
+      "industrial hardware storefront",
+      "bulk hardware e-commerce website",
+      "Mindtrix Media"
+    ]
+  },
 
   content: [
     {
       type: "text",
       body:
-        "US Industrial Hardware Store is built for manufacturers and distributors that need to sell technical products through a clear, high-conversion online storefront. Its familiar commerce patterns reduce buying friction while keeping technical specifications and volume-pricing information easy to access."
+        "US Industrial Hardware Store is a pre-built B2C e-commerce website for fence fittings, gate hardware, and industrial metal components. Designed for US hardware distributors and contractors, it pairs a high-conversion online storefront with clear technical specifications and bulk pricing."
     },
     {
       type: "image",
@@ -43,9 +55,9 @@ export const project = {
     },
     {
       type: "results",
-      title: "A Familiar Storefront for Technical Buyers",
+      title: "High-Conversion Storefront for Industrial Hardware Buyers",
       body:
-        "The homepage combines a search-led navigation structure with product categories, best sellers, new arrivals and strong calls to action for wholesale accounts, bulk orders and technical documentation."
+        "The industrial hardware e-commerce homepage combines search-led navigation, best-selling fence fittings, new arrivals, and direct calls to action for bulk hardware orders and technical specifications."
     },
     {
       type: "image",
@@ -55,7 +67,7 @@ export const project = {
     {
       type: "text",
       body:
-        "Category pages make large inventories easier to shop. Department navigation, material filters, review signals, bulk-price indicators, stock availability and quick add-to-cart actions help buyers compare products and build an order quickly."
+        "Industrial hardware category pages simplify large inventory browsing with department navigation, material filters, customer ratings, bulk-price indicators, live stock status, and quick add-to-cart controls."
     },
     {
       type: "image",
@@ -64,9 +76,9 @@ export const project = {
     },
     {
       type: "results",
-      title: "Specifications and Commercial Detail in One View",
+      title: "Technical Specifications & Volume Pricing in One View",
       body:
-        "Each product page gives buyers the information needed to make a confident purchasing decision: product imagery, stock status, volume tiers, quantity controls, engineering specifications, material and finish details, standards, performance benefits and purchase actions."
+        "Each fence fitting product page presents product imagery, stock availability, volume discount tiers, engineering specifications, material and finish details, industry standards, and instant add-to-cart actions."
     },
     {
       type: "image",
@@ -76,13 +88,13 @@ export const project = {
     {
       type: "text",
       body:
-        "The cart keeps multi-item orders clear and manageable. Buyers can adjust quantities, review item-level pricing, confirm stock status, access free-shipping information and move directly to a business-ready checkout path."
+        "The B2C hardware shopping cart keeps multi-item industrial orders organized with quantity controls, item-level pricing, stock confirmation, free-shipping thresholds, and a fast online checkout."
     },
     {
       type: "results",
-      title: "Designed for Trade and Wholesale Growth",
+      title: "Built for US Hardware Retail & Bulk Growth",
       body:
-        "Business pricing, bulk-order visibility and wholesale account pathways are integrated throughout the store. The platform supports repeat purchasers, contractors, distributors and project buyers without compromising the simplicity of the shopping experience."
+        "Volume pricing, bulk-order visibility, and wholesale quote pathways are built into the e-commerce store, helping US fence hardware suppliers convert contractors, distributors, and retail buyers."
     }
   ]
 };

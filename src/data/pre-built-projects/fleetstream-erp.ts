@@ -32,12 +32,23 @@ export const fleetStreamERP = {
     year: "2026",
     featured: true,
     featuredTag: "Fleet Operations ERP",
+    seo: {
+        metaTitle: "FleetStream ERP | Pre-Built Fleet & Car Rental Management Software — Mindtrix Media",
+        metaDescription: "Pre-built FleetStream ERP for transport and car rental businesses: fleet tracking, driver management, expenses, accounts, and audit analytics.",
+        keywords: [
+            "FleetStream ERP",
+            "fleet management ERP software",
+            "car rental ERP system",
+            "transport operations dashboard",
+            "Mindtrix Media"
+        ]
+    },
 
     content: [
         {
             type: "text",
             body:
-                "FleetStream turns disconnected fleet activity into one operational control centre. The platform gives administrators a clear view of vehicles, drivers, trips, expenses, vendors, accounts, and reporting without switching between separate systems."
+                "FleetStream ERP is a pre-built fleet management and car rental ERP software that unifies vehicle tracking, driver management, trips, expenses, vendors, accounts, and compliance reporting."
         },
         {
             type: "image",
@@ -47,7 +58,7 @@ export const fleetStreamERP = {
         {
             type: "text",
             body:
-                "The dashboard gives teams a fast operational overview through revenue, active-trip, fleet-status, and efficiency indicators. Visual reporting makes availability and performance easier to understand at a glance."
+                "The FleetStream ERP dashboard delivers real-time fleet analytics across revenue, active trips, vehicle utilization, and operational efficiency."
         },
         {
             type: "image",
@@ -57,12 +68,12 @@ export const fleetStreamERP = {
         {
             type: "text",
             body:
-                "The fleet ecosystem brings vehicle inventory, trip status, odometer readings, scheduled service, insurance, permits, and mechanical health into a clear card-based management experience."
+                "Vehicle fleet management tracks car rental inventory, trip status, odometer readings, scheduled maintenance, insurance, permits, and mechanical health in one place."
         },
         {
             type: "text",
             body:
-                "Driver management gives operations teams one place to review availability, active-trip status, contact details, rating, onboarding information, verification state, and payroll-related data."
+                "Driver management software centralizes driver availability, active-trip tracking, contact records, ratings, onboarding, verification status, and driver payroll."
         },
         {
             type: "image",
@@ -72,7 +83,7 @@ export const fleetStreamERP = {
         {
             type: "text",
             body:
-                "CRM and vendor modules keep commercial relationships organised. Teams can monitor customer accounts, receivables, partner fleets, payout terms, compliance status, and operating coverage from structured directories."
+                "Fleet CRM and vendor management organize client accounts, receivables, partner fleets, payout terms, compliance status, and regional transport coverage."
         },
         {
             type: "image",
@@ -82,12 +93,12 @@ export const fleetStreamERP = {
         {
             type: "text",
             body:
-                "Fuel, repair, maintenance, and allowance entries are captured as operational logs. This gives finance and fleet teams a shared, current understanding of the cost behind every vehicle and trip."
+                "Fleet expense tracking logs fuel, repairs, maintenance, and driver allowances so finance and transport teams monitor exact per-vehicle and per-trip costs."
         },
         {
             type: "text",
             body:
-                "The finance workspace connects ledger activity, vendor payables, tax figures, operating revenue, expenses, and profit-and-loss visibility in a single fiscal control environment."
+                "The fleet accounting workspace unifies ledger entries, vendor payables, tax calculations, operating revenue, expenses, and profit-and-loss reporting."
         },
         {
             type: "image",
@@ -101,9 +112,9 @@ export const fleetStreamERP = {
         },
         {
             type: "results",
-            title: "One Operating System for Fleet Performance",
+            title: "All-in-One Fleet Management & Car Rental ERP Software",
             body:
-                "FleetStream creates a reliable digital backbone for day-to-day fleet operations. By unifying asset, workforce, financial, partner, and compliance workflows, it helps teams make faster decisions with clearer operational context."
+                "FleetStream ERP gives car rental and transport companies a unified digital operating system—connecting fleet assets, drivers, finance, vendors, and compliance analytics."
         }
     ]
 };
