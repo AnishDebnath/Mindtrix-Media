@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { sendPrototypeEmail } from '@/api';
 import { sanitizePhone, isContactValid } from '@/utils/validation';
 import { servicesList } from '@/data/services';
+import ActionButton from '@/components/ui/ActionButton';
 
 const projectTypes = servicesList.map(s => ({ label: s.title, value: s.title }));
 
@@ -239,19 +240,19 @@ const PrototypeForm: React.FC = () => {
                         </p>
                     )}
 
-                    <button
+                    <ActionButton
+                        type="submit"
                         disabled={status === 'sending'}
-                        className="w-full group bg-slate-950 dark:bg-white text-white dark:text-black h-10 sm:h-11 rounded-xl font-medium text-xs sm:text-sm hover:bg-slate-800 dark:hover:bg-neutral-200 shadow-sm hover:scale-[1.01] active:scale-[0.98] transition-all duration-300 flex items-center justify-center gap-2 disabled:opacity-70 disabled:cursor-not-allowed"
+                        icon="rocket_launch"
+                        className="w-full h-10 sm:h-11"
+                        rightSlot={
+                            status === 'sending' ? (
+                                <div className="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin" />
+                            ) : undefined
+                        }
                     >
-                        <span>{status === 'sending' ? 'Sending...' : 'Claim Free Prototype'}</span>
-                        {status === 'sending' ? (
-                            <div className="w-4 h-4 border-2 border-white dark:border-black border-t-transparent rounded-full animate-spin" />
-                        ) : (
-                            <span className="material-symbols-rounded text-base group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-200">
-                                rocket_launch
-                            </span>
-                        )}
-                    </button>
+                        {status === 'sending' ? 'Sending...' : 'Claim Free Prototype'}
+                    </ActionButton>
                 </div>
 
                 <p className="text-xs text-center text-slate-400 font-medium">

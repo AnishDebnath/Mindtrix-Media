@@ -10,6 +10,9 @@ interface ProductCardProps {
     index: number;
 }
 
+const primaryBtnClass =
+    'inline-flex items-center justify-center gap-2 bg-slate-950 hover:bg-primary text-white px-4 py-2 rounded-xl font-medium text-xs sm:text-sm shadow-sm hover:shadow-md hover:scale-[1.02] active:scale-95 transition-all duration-200 group/btn';
+
 const ProjectCard: React.FC<ProductCardProps> = ({ product, index }) => {
     const navigate = useNavigate();
     const isAlternate = index % 2 === 1;
@@ -115,7 +118,7 @@ const ProjectCard: React.FC<ProductCardProps> = ({ product, index }) => {
                                     <>
                                         <Link
                                             to={product.buyLink || "/contact"}
-                                            className="inline-flex items-center justify-center gap-2 bg-slate-950 hover:bg-slate-800 dark:bg-white dark:hover:bg-neutral-200 text-white dark:text-black px-4 py-2 rounded-xl font-medium text-xs sm:text-sm shadow-sm hover:scale-[1.02] active:scale-95 transition-all group/btn"
+                                            className={primaryBtnClass}
                                         >
                                             <span>{product.id === 'digital-invitation' ? 'Get Digital Invitation' : 'Get Digital Album'}</span>
                                             <span className="material-symbols-rounded text-sm group-hover/btn:translate-x-0.5 transition-transform">
@@ -136,7 +139,7 @@ const ProjectCard: React.FC<ProductCardProps> = ({ product, index }) => {
                                     <>
                                         <Link
                                             to={product.buyLink || "/contact"}
-                                            className="inline-flex items-center justify-center gap-2 bg-slate-950 hover:bg-slate-800 dark:bg-white dark:hover:bg-neutral-200 text-white dark:text-black px-4 py-2 rounded-xl font-medium text-xs sm:text-sm shadow-sm hover:scale-[1.02] active:scale-95 transition-all group/btn"
+                                            className={primaryBtnClass}
                                         >
                                             <span>Book a Demo</span>
                                             <span className="material-symbols-rounded text-sm group-hover/btn:translate-x-0.5 transition-transform">calendar_today</span>
@@ -156,7 +159,7 @@ const ProjectCard: React.FC<ProductCardProps> = ({ product, index }) => {
                                 <>
                                     <Link
                                         to={product.buyLink || "/contact"}
-                                        className="inline-flex items-center justify-center gap-2 bg-slate-950 hover:bg-slate-800 dark:bg-white dark:hover:bg-neutral-200 text-white dark:text-black px-4 py-2 rounded-xl font-medium text-xs sm:text-sm shadow-sm hover:scale-[1.02] active:scale-95 transition-all group/btn"
+                                        className={primaryBtnClass}
                                     >
                                         <span>Buy Now</span>
                                         <span className="material-symbols-rounded text-sm group-hover/btn:translate-x-0.5 transition-transform">shopping_cart</span>
@@ -173,7 +176,7 @@ const ProjectCard: React.FC<ProductCardProps> = ({ product, index }) => {
                                 <>
                                     <Link
                                         to={product.customiseLink || "/contact"}
-                                        className="inline-flex items-center justify-center gap-2 bg-slate-950 hover:bg-slate-800 dark:bg-white dark:hover:bg-neutral-200 text-white dark:text-black px-4 py-2 rounded-xl font-medium text-xs sm:text-sm shadow-sm hover:scale-[1.02] active:scale-95 transition-all group/btn"
+                                        className={primaryBtnClass}
                                     >
                                         <span>Customise</span>
                                         <span className="material-symbols-rounded text-sm group-hover/btn:translate-x-0.5 transition-transform">tune</span>

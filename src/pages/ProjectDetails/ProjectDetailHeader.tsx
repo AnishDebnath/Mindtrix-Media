@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import TitleIconCapsule from '../../components/ui/TitleIconCapsule';
+import ActionButton from '@/components/ui/ActionButton';
 
 const caseStudyIcons = [
     { icon: 'deployed_code', color: 'text-primary' },
@@ -22,6 +23,12 @@ interface ProjectDetailHeaderProps {
     isProduct?: boolean;
     logo?: string;
 }
+
+const primaryBtnClass =
+    'inline-flex items-center justify-center gap-2 bg-slate-950 hover:bg-primary text-white px-4 py-2 rounded-xl font-medium text-xs sm:text-sm shadow-sm hover:shadow-md hover:scale-[1.02] active:scale-95 transition-all duration-200 group/btn';
+
+const secondaryBtnClass =
+    'inline-flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 dark:bg-neutral-900/60 dark:hover:bg-neutral-800 text-slate-700 dark:text-neutral-300 px-4 py-2 rounded-xl border border-slate-200/80 dark:border-white/[0.1] font-medium text-xs sm:text-sm backdrop-blur-md hover:scale-[1.02] active:scale-95 transition-all group/btn';
 
 const ProjectDetailHeader: React.FC<ProjectDetailHeaderProps> = ({ productId, title, subtitle, liveLink, liveLabel, buyLink, customiseLink, isPrebuilt, isProduct, logo }) => {
     return (
@@ -78,10 +85,7 @@ const ProjectDetailHeader: React.FC<ProjectDetailHeaderProps> = ({ productId, ti
                         transition={{ delay: 0.2 }}
                         className="mt-8 flex flex-wrap items-center justify-center gap-3"
                     >
-                        <Link
-                            to={buyLink || "/contact"}
-                            className="inline-flex items-center gap-2 bg-slate-950 hover:bg-slate-800 dark:bg-white dark:hover:bg-neutral-200 text-white dark:text-black pl-4 pr-1.5 py-1.5 rounded-xl font-medium text-xs sm:text-sm shadow-sm hover:scale-[1.02] active:scale-95 transition-all group"
-                        >
+                        <Link to={buyLink || "/contact"} className={primaryBtnClass}>
                             <span>
                                 {productId === 'digital-album'
                                     ? 'Get Digital Album'
@@ -89,31 +93,27 @@ const ProjectDetailHeader: React.FC<ProjectDetailHeaderProps> = ({ productId, ti
                                         ? 'Get Digital Invitation'
                                         : 'Book a Demo'}
                             </span>
-                            <div className="w-7 h-7 rounded-lg bg-white dark:bg-black text-slate-950 dark:text-white flex items-center justify-center">
-                                <span className="material-symbols-rounded text-sm transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">
-                                    {productId === 'digital-album'
-                                        ? 'photo_album'
-                                        : productId === 'digital-invitation'
-                                            ? 'celebration'
-                                            : 'calendar_today'}
-                                </span>
-                            </div>
+                            <span className="material-symbols-rounded text-sm group-hover/btn:translate-x-0.5 transition-transform">
+                                {productId === 'digital-album'
+                                    ? 'photo_album'
+                                    : productId === 'digital-invitation'
+                                        ? 'celebration'
+                                        : 'calendar_today'}
+                            </span>
                         </Link>
                         {liveLink && (
                             <a
                                 href={liveLink}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="inline-flex items-center gap-2 bg-slate-100 hover:bg-slate-200 dark:bg-neutral-900/60 dark:hover:bg-neutral-800 text-slate-700 dark:text-neutral-300 pl-4 pr-1.5 py-1.5 rounded-xl border border-slate-200/80 dark:border-white/[0.1] font-medium text-xs sm:text-sm backdrop-blur-md hover:scale-[1.02] active:scale-95 transition-all group"
+                                className={secondaryBtnClass}
                             >
+                                <span className="material-symbols-rounded text-sm">
+                                    {productId === 'digital-album' || productId === 'digital-invitation' ? 'visibility' : 'open_in_new'}
+                                </span>
                                 <span>
                                     {liveLabel || (productId === 'digital-album' || productId === 'digital-invitation' ? 'Live Preview' : 'Visit Site')}
                                 </span>
-                                <div className="w-7 h-7 rounded-lg bg-white dark:bg-black text-slate-950 dark:text-white flex items-center justify-center">
-                                    <span className="material-symbols-rounded text-sm transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">
-                                        {productId === 'digital-album' || productId === 'digital-invitation' ? 'visibility' : 'open_in_new'}
-                                    </span>
-                                </div>
                             </a>
                         )}
                     </motion.div>
@@ -124,23 +124,16 @@ const ProjectDetailHeader: React.FC<ProjectDetailHeaderProps> = ({ productId, ti
                         transition={{ delay: 0.2 }}
                         className="mt-8 flex flex-wrap items-center justify-center gap-3"
                     >
-                        <Link
-                            to={buyLink || "/contact"}
-                            className="inline-flex items-center gap-2 bg-slate-950 hover:bg-slate-800 dark:bg-white dark:hover:bg-neutral-200 text-white dark:text-black pl-4 pr-1.5 py-1.5 rounded-xl font-medium text-xs sm:text-sm shadow-sm hover:scale-[1.02] active:scale-95 transition-all group"
-                        >
+                        <Link to={buyLink || "/contact"} className={primaryBtnClass}>
                             <span>Buy Now</span>
-                            <div className="w-7 h-7 rounded-lg bg-white dark:bg-black text-slate-950 dark:text-white flex items-center justify-center">
-                                <span className="material-symbols-rounded text-sm transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">shopping_cart</span>
-                            </div>
+                            <span className="material-symbols-rounded text-sm group-hover/btn:translate-x-0.5 transition-transform">shopping_cart</span>
                         </Link>
                         <Link
                             to={customiseLink || "/contact"}
-                            className="inline-flex items-center gap-2 bg-slate-100 hover:bg-slate-200 dark:bg-neutral-900/60 dark:hover:bg-neutral-800 text-slate-700 dark:text-neutral-300 pl-4 pr-1.5 py-1.5 rounded-xl border border-slate-200/80 dark:border-white/[0.1] font-medium text-xs sm:text-sm backdrop-blur-md hover:scale-[1.02] active:scale-95 transition-all group"
+                            className={secondaryBtnClass}
                         >
                             <span>Customise</span>
-                            <div className="w-7 h-7 rounded-lg bg-white dark:bg-black text-slate-950 dark:text-white flex items-center justify-center">
-                                <span className="material-symbols-rounded text-sm transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">tune</span>
-                            </div>
+                            <span className="material-symbols-rounded text-sm group-hover/btn:translate-x-0.5 transition-transform">tune</span>
                         </Link>
                     </motion.div>
                 ) : liveLink && (
@@ -150,17 +143,14 @@ const ProjectDetailHeader: React.FC<ProjectDetailHeaderProps> = ({ productId, ti
                         transition={{ delay: 0.2 }}
                         className="mt-8"
                     >
-                        <a
+                        <ActionButton
                             href={liveLink}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="inline-flex items-center gap-2 bg-slate-950 hover:bg-slate-800 dark:bg-white dark:hover:bg-neutral-200 text-white dark:text-black pl-4 pr-1.5 py-1.5 rounded-xl font-medium text-xs sm:text-sm shadow-sm hover:scale-[1.02] active:scale-95 transition-all group"
+                            iconSize="md"
                         >
-                            <span>Live Preview</span>
-                            <div className="w-7 h-7 rounded-lg bg-white dark:bg-black text-slate-950 dark:text-white flex items-center justify-center">
-                                <span className="material-symbols-rounded text-sm transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">arrow_outward</span>
-                            </div>
-                        </a>
+                            Live Preview
+                        </ActionButton>
                     </motion.div>
                 )}
             </div>

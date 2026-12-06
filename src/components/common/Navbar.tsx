@@ -4,6 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import whiteLogo from '@/assets/white-logo.png';
 import blackLogo from '@/assets/black-logo.png';
 import { Products, Clients, More } from './navbar dropdown';
+import ActionButton from '@/components/ui/ActionButton';
 
 interface NavItem {
     name: string;
@@ -195,15 +196,9 @@ const Navbar: React.FC<NavbarProps> = ({ darkMode = false }) => {
 
                     {/* Actions */}
                     <div className="flex items-center gap-2 mr-1">
-                        <Link
-                            to="/contact"
-                            className="flex bg-slate-950 hover:bg-slate-800 dark:bg-white dark:hover:bg-neutral-200 text-white dark:text-black pl-3.5 pr-1.5 py-1.5 rounded-xl font-medium text-xs sm:text-sm items-center gap-2 hover:scale-[1.02] active:scale-95 transition-all shadow-sm group"
-                        >
+                        <ActionButton to="/contact" className="pl-3.5">
                             Contact us
-                            <div className="w-6 h-6 bg-white dark:bg-black rounded-lg flex items-center justify-center text-black dark:text-white">
-                                <span className="material-symbols-rounded text-sm group-hover:rotate-45 transition-transform duration-300">arrow_outward</span>
-                            </div>
-                        </Link>
+                        </ActionButton>
                     </div>
 
                 </nav>

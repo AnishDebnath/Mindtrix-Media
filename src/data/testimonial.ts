@@ -1,3 +1,8 @@
+import tphCover from "@/assets/clients/the-photographer-house/cover.png";
+import charuCover from "@/assets/clients/charufence/applications.png";
+import gaurLinkCover from "@/assets/clients/gaurlink/cover.png";
+import bnaCover from "@/assets/clients/biswabangla-nordic-association/opening-invitation.png";
+
 export interface ImageTestimonial {
     name: string;
     title: string;
@@ -9,7 +14,6 @@ export interface ScrollTestimonial {
     handle: string;
     name: string;
     text: string;
-    avatar: string;
 }
 
 export interface ProductTestimonial {
@@ -21,57 +25,36 @@ export interface ProductTestimonial {
 
 export const imageTestimonials: ImageTestimonial[] = [
     {
-        name: "Sarah Jenkins",
-        title: "CEO, UrbanThreads",
-        text: "Mindtrix Media built our e-commerce store from scratch. Our conversion rate jumped by 40% in the first month. Highly recommended for scalable online stores.",
-        image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1600&auto=format&fit=crop"
+        name: "The Photographer House",
+        title: "Photography & Cinematography Studio, Kolkata",
+        text: "Mindtrix Media brought our wedding galleries, cinematic films, and online booking together into one cohesive portfolio—making it effortless for couples and brands to explore our work and enquire.",
+        image: tphCover
     },
     {
-        name: "David Chen",
-        title: "Operations Manager, LogiFlow",
-        text: "The custom CRM they developed saved our team 20+ hours of manual work every week. Their business automation systems are truly top-notch.",
-        image: "https://images.unsplash.com/photo-1551434678-e076c223a692?q=80&w=1600&auto=format&fit=crop"
+        name: "Charu Enterprises",
+        title: "Industrial Fence Fittings Manufacturer & Exporter",
+        text: "Mindtrix Media built our searchable B2B fence fittings catalogue with technical specs, global shipping details, and direct RFQ forms—giving international buyers a fast, reliable way to source from us.",
+        image: charuCover
     },
     {
-        name: "Elena Rodriguez",
-        title: "Founder, Bloom Digital",
-        text: "Fast, professional, and SEO-focused. Our new website now ranks on the first page for all our target keywords. They are the best in web development.",
-        image: "https://images.unsplash.com/photo-1551434678-e076c223a692?q=80&w=1600&auto=format&fit=crop"
+        name: "GaurLink",
+        title: "Factory-Direct Fence Hardware Supplier, USA",
+        text: "Mindtrix Media positioned our factory-direct fence hardware, ASTM-grade quality, and nationwide US duty-paid freight clearly—streamlining wholesale product discovery and RFQ enquiries.",
+        image: gaurLinkCover
+    },
+    {
+        name: "Biswabangla Nordic Association",
+        title: "Cultural Community & Events, Denmark",
+        text: "Mindtrix Media crafted a bilingual Durga Puja digital invitation and event hub that made 5-day schedules, venue travel info, and RSVP planning effortless for families across Scandinavia.",
+        image: bnaCover
     }
 ];
 
-export const scrollTestimonials: ScrollTestimonial[] = [
-    {
-        handle: "@tech_founder",
-        name: "Alex Rivera",
-        text: "The speed optimization on our site is insane. 99+ score on PageSpeed. Mindtrix lives up to the hype!",
-        avatar: "https://images.unsplash.com/photo-1599566150163-29194dcaad36?auto=format&fit=crop&w=100&q=80"
-    },
-    {
-        handle: "@ecommerce_king",
-        name: "Marcus Thorne",
-        text: "Finally found a partner who understands both design and business logic. The checkout flow is so smooth now.",
-        avatar: "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=100&q=80"
-    },
-    {
-        handle: "@biz_grower",
-        name: "Linda Wu",
-        text: "Scaling our operations was a mess until we got our custom business dashboard. Incredible ROI.",
-        avatar: "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=100&q=80"
-    },
-    {
-        handle: "@startup_guru",
-        name: "Jameson P.",
-        text: "The free prototype phase was a game-changer. We knew exactly what we were getting. Zero surprises.",
-        avatar: "https://images.unsplash.com/photo-1527980965255-d3b416303d12?auto=format&fit=crop&w=100&q=80"
-    },
-    {
-        handle: "@retail_pro",
-        name: "Sophia Lane",
-        text: "Inventory management used to be a nightmare. Now it's fully automated. Thank you Mindtrix!",
-        avatar: "https://images.unsplash.com/photo-1607746882042-944635dfe10e?auto=format&fit=crop&w=100&q=80"
-    }
-];
+export const scrollTestimonials: ScrollTestimonial[] = imageTestimonials.map(({ name, title, text }) => ({
+    name,
+    handle: title,
+    text,
+}));
 
 export const productTestimonials: ProductTestimonial[] = [
     {

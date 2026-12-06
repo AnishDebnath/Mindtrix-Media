@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
+import ActionButton from '@/components/ui/ActionButton';
 
 interface ServiceItemProps {
     service: {
@@ -133,17 +134,14 @@ const ServiceItem: React.FC<ServiceItemProps> = ({ service, index }) => {
                         <div className="flex flex-wrap items-center gap-3 w-full sm:w-auto">
                             {service.isCreative ? (
                                 <>
-                                    <a
+                                    <ActionButton
                                         href="https://creative.mindtrixmedia.com/contact"
                                         target="_blank"
                                         rel="noopener noreferrer"
-                                        className="inline-flex items-center justify-center gap-2 h-10 bg-slate-950 hover:bg-slate-800 dark:bg-white dark:hover:bg-neutral-200 text-white dark:text-black font-medium text-xs sm:text-sm pl-4 pr-1.5 rounded-xl shadow-sm hover:scale-[1.02] active:scale-95 transition-all group"
+                                        className="h-10"
                                     >
-                                        <span>Contact</span>
-                                        <div className="w-6 h-6 bg-white dark:bg-black rounded-lg flex items-center justify-center text-black dark:text-white">
-                                            <span className="material-symbols-rounded text-sm group-hover:rotate-45 transition-transform duration-300">arrow_outward</span>
-                                        </div>
-                                    </a>
+                                        Contact
+                                    </ActionButton>
 
                                     <a
                                         href="https://creative.mindtrixmedia.com/videos"
@@ -156,15 +154,9 @@ const ServiceItem: React.FC<ServiceItemProps> = ({ service, index }) => {
                                 </>
                             ) : (
                                 <>
-                                    <Link
-                                        to="/free-prototype"
-                                        className="inline-flex items-center justify-center gap-2 h-10 bg-slate-950 hover:bg-slate-800 dark:bg-white dark:hover:bg-neutral-200 text-white dark:text-black font-medium text-xs sm:text-sm pl-4 pr-1.5 rounded-xl shadow-sm hover:scale-[1.02] active:scale-95 transition-all group"
-                                    >
-                                        <span>Free Prototype</span>
-                                        <div className="w-6 h-6 bg-white dark:bg-black rounded-lg flex items-center justify-center text-black dark:text-white">
-                                            <span className="material-symbols-rounded text-sm group-hover:rotate-45 transition-transform duration-300">arrow_outward</span>
-                                        </div>
-                                    </Link>
+                                    <ActionButton to="/free-prototype" className="h-10">
+                                        Free Prototype
+                                    </ActionButton>
 
                                     <Link
                                         to="/clients"

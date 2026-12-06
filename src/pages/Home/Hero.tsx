@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import TitleIconCapsule from '@/components/ui/TitleIconCapsule';
+import ActionButton from '@/components/ui/ActionButton';
 import mindtrixLogo from '@/assets/mindtrix-media-logo.png';
 
 const webIcons = [
@@ -82,15 +83,9 @@ const Hero: React.FC = () => {
                     transition={{ delay: 0.7 }}
                     className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3.5"
                 >
-                    <Link
-                        to="/free-prototype"
-                        className="inline-flex items-center justify-center gap-2 h-10 bg-slate-950 hover:bg-slate-800 dark:bg-white dark:hover:bg-neutral-200 text-white dark:text-black font-medium text-xs sm:text-sm pl-4 pr-1.5 rounded-xl shadow-sm hover:scale-[1.02] active:scale-95 transition-all group"
-                    >
-                        <span>Get Your Free Prototype</span>
-                        <div className="w-6 h-6 bg-white dark:bg-black rounded-lg flex items-center justify-center text-black dark:text-white">
-                            <span className="material-symbols-rounded text-sm group-hover:rotate-45 transition-transform duration-300">arrow_outward</span>
-                        </div>
-                    </Link>
+                    <ActionButton to="/free-prototype" className="h-10">
+                        Get Your Free Prototype
+                    </ActionButton>
                     <Link
                         to="/product"
                         className="inline-flex items-center justify-center gap-2 h-10 px-5 rounded-xl text-xs sm:text-sm font-semibold text-slate-800 hover:text-slate-950 dark:text-neutral-200 dark:hover:text-white bg-white hover:bg-slate-50 dark:bg-neutral-900/60 dark:hover:bg-neutral-800 border border-slate-300 dark:border-white/[0.1] shadow-sm backdrop-blur-md transition-all active:scale-95"

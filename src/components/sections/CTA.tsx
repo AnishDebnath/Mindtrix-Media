@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Link } from 'react-router-dom';
 import TitleIconCapsule from '../ui/TitleIconCapsule';
+import ActionButton from '../ui/ActionButton';
 import logo from '@/assets/mindtrix-media-logo.png';
 
 const buildIcons = [
@@ -54,15 +54,9 @@ const CTA: React.FC = () => {
                             <TitleIconCapsule icons={partnerIcons} delay={700} initialIndex={1} />{' '}
                             <span className="text-secondary">with us?</span>
                         </h2>
-                        <Link
-                            to="/free-prototype"
-                            className="inline-flex items-center gap-2 bg-slate-950 hover:bg-slate-800 text-white font-medium text-xs sm:text-sm pl-4 pr-1.5 py-1.5 rounded-xl shadow-sm hover:scale-[1.02] active:scale-95 transition-all group"
-                        >
-                            <span>Get Started Today</span>
-                            <div className="w-6 h-6 bg-white rounded-lg flex items-center justify-center text-black">
-                                <span className="material-symbols-rounded text-sm group-hover:rotate-45 transition-transform duration-300">arrow_outward</span>
-                            </div>
-                        </Link>
+                        <ActionButton to="/free-prototype">
+                            Get Started Today
+                        </ActionButton>
                     </div>
 
                     {/* Right Side - The Card */}
@@ -94,15 +88,9 @@ const CTA: React.FC = () => {
                             <h3 className="text-lg md:text-xl font-bold text-slate-900 dark:text-white mb-1 tracking-tight">Free 15-Minute Strategy Call</h3>
                             <p className="text-slate-600 dark:text-neutral-400 text-xs md:text-sm mb-6 leading-relaxed">Tell us your vision. We'll show you how to engineer and scale it with zero friction.</p>
 
-                            <Link
-                                to="/contact"
-                                className="inline-flex items-center justify-between gap-2 w-full bg-slate-950 text-white hover:bg-slate-800 pl-4 pr-1.5 py-1.5 rounded-xl font-medium text-xs sm:text-sm shadow-sm transition-all hover:scale-[1.02] active:scale-95 group"
-                            >
-                                <span>Book a Free Call</span>
-                                <div className="w-6 h-6 bg-white rounded-lg flex items-center justify-center text-black">
-                                    <span className="material-symbols-rounded text-sm group-hover:rotate-45 transition-transform duration-300">arrow_outward</span>
-                                </div>
-                            </Link>
+                            <ActionButton to="/contact" fullWidth>
+                                Book a Free Call
+                            </ActionButton>
                         </motion.div>
                     </div>
                 </div>

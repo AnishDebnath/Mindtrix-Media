@@ -259,7 +259,7 @@ const ProductDetail: React.FC = () => {
                                         <h3 className="text-base sm:text-lg font-semibold text-slate-900 dark:text-white mb-0.5 leading-tight truncate">{p.title.split(':')[0]}</h3>
                                         <p className="text-slate-600 dark:text-slate-400 font-medium text-sm truncate">{p.client}</p>
                                     </div>
-                                    <motion.div className="w-10 h-10 rounded-xl border border-slate-300 dark:border-slate-800 bg-white dark:bg-neutral-900 flex items-center justify-center group-hover:bg-slate-950 group-hover:border-slate-950 group-hover:text-white dark:group-hover:bg-primary dark:group-hover:border-primary transition-all duration-300 overflow-hidden shadow-sm">
+                                    <motion.div className="w-10 h-10 rounded-xl border border-slate-300 dark:border-slate-800 bg-white dark:bg-neutral-900 flex items-center justify-center group-hover:bg-primary group-hover:border-primary group-hover:text-white transition-all duration-300 overflow-hidden shadow-sm">
                                         <motion.span
                                             variants={{
                                                 initial: { rotate: 0 },

@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import TitleIconCapsule from '../../components/ui/TitleIconCapsule';
-import { imageTestimonials, scrollTestimonials } from '@/data/testimonial';
+import { imageTestimonials } from '@/data/testimonial';
 
 const quoteIcons = [
     { icon: 'format_quote', color: 'text-primary' },
@@ -18,17 +18,34 @@ const worldIcons = [
     { icon: 'star', color: 'text-primary' },
 ];
 
+const slideVariants = {
+    enter: (direction: number) => ({
+        x: direction > 0 ? '100%' : '-100%',
+        opacity: 0.4,
+        scale: 1.04,
+    }),
+    center: {
+        x: 0,
+        opacity: 1,
+        scale: 1,
+    },
+    exit: (direction: number) => ({
+        x: direction > 0 ? '-35%' : '35%',
+        opacity: 0,
+        scale: 0.96,
+    }),
+};
+
 const Testimonials: React.FC = () => {
-    const [currentIndex, setCurrentIndex] = useState(0);
+    const [[currentIndex, direction], setSlide] = useState<[number, number]>([0, 1]);
     const featuredTestimonial = imageTestimonials[currentIndex];
-    const marqueeTestimonials = scrollTestimonials;
 
     const handleNext = () => {
-        setCurrentIndex((prev) => (prev + 1) % imageTestimonials.length);
+        setSlide(([prev]) => [(prev + 1) % imageTestimonials.length, 1]);
     };
 
     const handlePrev = () => {
-        setCurrentIndex((prev) => (prev - 1 + imageTestimonials.length) % imageTestimonials.length);
+        setSlide(([prev]) => [(prev - 1 + imageTestimonials.length) % imageTestimonials.length, -1]);
     };
 
     return (
@@ -72,133 +89,103 @@ const Testimonials: React.FC = () => {
                 {/* Two Column Layout */}
                 <div className="flex flex-col lg:flex-row gap-6 lg:gap-8 items-stretch">
 
-                    {/* Left Column - Featured Card + Marquee */}
-                    <div className="w-full lg:flex-1 flex flex-col gap-4 lg:gap-5 min-w-0">
+                    {/* Left Column - Featured Card */}
+                    <div className="w-full lg:flex-1 min-w-0">
 
                         {/* Featured Testimonial Card */}
                         <motion.div
                             initial={{ opacity: 0, y: 20 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
-                            className="relative w-full aspect-[4/3] md:aspect-[16/9] lg:aspect-auto lg:h-[300px] 2xl:h-[360px] rounded-2xl md:rounded-3xl border border-slate-200/90 dark:border-white/[0.08] shadow-[0_2px_12px_rgba(0,0,0,0.04)] overflow-hidden group"
+                            className="relative w-full aspect-[16/9] rounded-2xl md:rounded-3xl bg-neutral-950 border border-slate-200/90 dark:border-white/[0.08] shadow-[0_2px_12px_rgba(0,0,0,0.04)] overflow-hidden"
                         >
-                            <AnimatePresence mode="wait">
+                            <AnimatePresence initial={false} custom={direction} mode="popLayout">
                                 <motion.div
                                     key={currentIndex}
-                                    initial={{ opacity: 0 }}
-                                    animate={{ opacity: 1 }}
-                                    exit={{ opacity: 0 }}
-                                    transition={{ duration: 0.5 }}
+                                    custom={direction}
+                                    variants={slideVariants}
+                                    initial="enter"
+                                    animate="center"
+                                    exit="exit"
+                                    transition={{
+                                        x: { type: 'spring', stiffness: 260, damping: 28 },
+                                        opacity: { duration: 0.35 },
+                                        scale: { duration: 0.45, ease: [0.22, 1, 0.36, 1] },
+                                    }}
                                     className="absolute inset-0"
                                 >
                                     {/* Background Image */}
                                     <img
                                         src={featuredTestimonial.image}
-                                        alt="Workspace"
-                                        className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 hover:scale-105"
+                                        alt={featuredTestimonial.name}
+                                        className="absolute inset-0 w-full h-full object-cover blur-[3px] scale-[1.01]"
                                     />
                                     {/* Overlay */}
-                                    <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent" />
+                                    <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent" />
+
+                                    {/* Slide Quote + Author */}
+                                    <div className="absolute inset-0 p-6 md:p-8 2xl:p-10 flex flex-col justify-end">
+                                        <div className="space-y-6 md:space-y-8">
+                                            <motion.blockquote
+                                                initial={{ opacity: 0, y: 12 }}
+                                                animate={{ opacity: 1, y: 0 }}
+                                                transition={{ duration: 0.4, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
+                                                className="text-sm md:text-base font-normal text-white leading-relaxed min-h-[3em] md:min-h-[2.5em]"
+                                            >
+                                                {featuredTestimonial.text}
+                                            </motion.blockquote>
+
+                                            <div className="pr-20">
+                                                <motion.div
+                                                    initial={{ opacity: 0, y: 8 }}
+                                                    animate={{ opacity: 1, y: 0 }}
+                                                    transition={{ duration: 0.35, delay: 0.14, ease: [0.22, 1, 0.36, 1] }}
+                                                    className="text-white"
+                                                >
+                                                    <p className="font-semibold text-sm md:text-base">{featuredTestimonial.name}</p>
+                                                    <p className="text-white/75 text-xs">
+                                                        {featuredTestimonial.title}
+                                                    </p>
+                                                </motion.div>
+                                            </div>
+                                        </div>
+                                    </div>
                                 </motion.div>
                             </AnimatePresence>
 
-                            {/* Content */}
-                            <div className="absolute inset-0 p-6 md:p-8 2xl:p-10 flex flex-col justify-between">
+                            {/* Fixed Controls & Counter Overlay */}
+                            <div className="absolute inset-0 p-6 md:p-8 2xl:p-10 flex flex-col justify-between pointer-events-none z-20">
                                 {/* Top: Counter */}
                                 <div>
-                                    <span className="text-white/60 font-bold mb-1.5 text-[10px] md:text-xs block">
+                                    <span className="text-white/75 font-bold mb-1.5 text-[10px] md:text-xs block">
                                         {(currentIndex + 1).toString().padStart(2, '0')} / {imageTestimonials.length.toString().padStart(2, '0')}
                                     </span>
                                     <div className="h-0.5 w-10 bg-white/30" />
                                 </div>
 
-                                {/* Bottom: Quote + Author */}
-                                <div className="space-y-8">
-                                    <AnimatePresence mode="wait">
-                                        <motion.div
-                                            key={currentIndex}
-                                            initial={{ opacity: 0, x: 20 }}
-                                            animate={{ opacity: 1, x: 0 }}
-                                            exit={{ opacity: 0, x: -20 }}
-                                            transition={{ duration: 0.4, ease: "easeOut" }}
+                                {/* Bottom Right: Navigation Buttons */}
+                                <div className="flex justify-end">
+                                    <div className="flex gap-2 pointer-events-auto">
+                                        <button
+                                            type="button"
+                                            onClick={handlePrev}
+                                            aria-label="Previous testimonial"
+                                            className="w-8 h-8 rounded-full bg-white/10 backdrop-blur-md border border-white/20 flex items-center justify-center text-white hover:bg-white/30 transition-all active:scale-95"
                                         >
-                                            <blockquote className="text-sm md:text-base font-normal text-white/90 leading-relaxed min-h-[3em] md:min-h-[2.5em]">
-                                                {featuredTestimonial.text}
-                                            </blockquote>
-                                        </motion.div>
-                                    </AnimatePresence>
-
-                                    <div className="flex items-end justify-between gap-4">
-                                        <AnimatePresence mode="wait">
-                                            <motion.div
-                                                key={currentIndex}
-                                                initial={{ opacity: 0 }}
-                                                animate={{ opacity: 1 }}
-                                                exit={{ opacity: 0 }}
-                                                className="text-white"
-                                            >
-                                                <p className="font-semibold text-sm md:text-base">{featuredTestimonial.name}</p>
-                                                <p className="text-white/60 text-xs">
-                                                    {featuredTestimonial.title}
-                                                </p>
-                                            </motion.div>
-                                        </AnimatePresence>
-
-                                        <div className="flex gap-2 relative z-20">
-                                            <button
-                                                onClick={handlePrev}
-                                                className="w-8 h-8 rounded-full bg-white/10 backdrop-blur-md border border-white/20 flex items-center justify-center text-white hover:bg-white/30 transition-all active:scale-95"
-                                            >
-                                                <span className="material-symbols-rounded text-base">arrow_back</span>
-                                            </button>
-                                            <button
-                                                onClick={handleNext}
-                                                className="w-8 h-8 rounded-full bg-white/10 backdrop-blur-md border border-white/20 flex items-center justify-center text-white hover:bg-white/30 transition-all active:scale-95"
-                                            >
-                                                <span className="material-symbols-rounded text-base">arrow_forward</span>
-                                            </button>
-                                        </div>
+                                            <span className="material-symbols-rounded text-base">arrow_back</span>
+                                        </button>
+                                        <button
+                                            type="button"
+                                            onClick={handleNext}
+                                            aria-label="Next testimonial"
+                                            className="w-8 h-8 rounded-full bg-white/10 backdrop-blur-md border border-white/20 flex items-center justify-center text-white hover:bg-white/30 transition-all active:scale-95"
+                                        >
+                                            <span className="material-symbols-rounded text-base">arrow_forward</span>
+                                        </button>
                                     </div>
                                 </div>
                             </div>
                         </motion.div>
-
-                        {/* Marquee Testimonials */}
-                        <div className="w-full relative overflow-hidden mask-linear-fade flex-1 flex flex-col justify-center">
-                            <motion.div
-                                animate={{ x: ["0%", "-50%"] }}
-                                transition={{ duration: 20, ease: "linear", repeat: Infinity }}
-                                className="flex gap-5 w-max"
-                            >
-                                {[...marqueeTestimonials, ...marqueeTestimonials, ...marqueeTestimonials].map((item, i) => (
-                                    <div key={i} className="flex-shrink-0 w-[260px] md:w-[300px] 2xl:w-[340px] bg-white dark:bg-neutral-950/70 backdrop-blur-xl border border-slate-200/90 dark:border-white/[0.08] rounded-xl md:rounded-2xl p-3 md:p-3.5 mr-3 shadow-sm">
-                                        <div className="flex flex-col gap-1.5 md:gap-2">
-                                            <div className="flex items-center gap-3">
-                                                <div className="flex-shrink-0 relative">
-                                                    <img src={item.avatar} alt={item.handle} className="w-8 h-8 md:w-9 md:h-9 rounded-full bg-slate-100 dark:bg-neutral-800 object-cover border border-slate-200 dark:border-white/[0.1]" />
-                                                    <div className="absolute -bottom-1 -right-1 w-3.5 h-3.5 bg-primary rounded-full flex items-center justify-center border-2 border-white dark:border-neutral-900">
-                                                        <span className="material-symbols-rounded text-[6px] md:text-[8px] text-white">verified</span>
-                                                    </div>
-                                                </div>
-                                                <div>
-                                                    <div className="flex items-center gap-1">
-                                                        <p className="font-bold text-slate-900 dark:text-white text-xs md:text-sm leading-tight">{item.name || item.handle}</p>
-                                                        <span className="text-secondary text-[10px]">★</span>
-                                                    </div>
-                                                    <p className="text-muted-slate font-bold text-[9px] md:text-[10px] tracking-wider uppercase">{item.handle}</p>
-                                                </div>
-                                            </div>
-                                            <p className="text-slate-600 dark:text-neutral-400 text-[11px] md:text-xs leading-relaxed font-normal line-clamp-2">
-                                                "{item.text}"
-                                            </p>
-                                        </div>
-                                    </div>
-                                ))}
-                            </motion.div>
-                            {/* Gradient Fade Edges */}
-                            <div className="absolute left-0 top-0 bottom-0 w-20 bg-gradient-to-r from-canvas dark:from-black to-transparent z-10 pointer-events-none" />
-                            <div className="absolute right-0 top-0 bottom-0 w-20 bg-gradient-to-l from-canvas dark:from-black to-transparent z-10 pointer-events-none" />
-                        </div>
                     </div>
 
                     {/* Right Column - Sticky CTA Card */}
@@ -208,7 +195,7 @@ const Testimonials: React.FC = () => {
                                 initial={{ opacity: 0, y: 20 }}
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: true }}
-                                className="bg-white dark:bg-neutral-950 rounded-2xl md:rounded-3xl p-6 md:p-8 text-center relative overflow-hidden border border-slate-200/90 dark:border-white/[0.1] shadow-[0_2px_12px_rgba(0,0,0,0.04)] h-full lg:min-h-[300px] 2xl:min-h-[360px] flex flex-col items-center justify-center gap-6"
+                                className="bg-white dark:bg-neutral-950 rounded-2xl md:rounded-3xl p-6 md:p-7 text-center relative overflow-hidden border border-slate-200/90 dark:border-white/[0.1] shadow-[0_2px_12px_rgba(0,0,0,0.04)] h-full flex flex-col items-center justify-center gap-5"
                             >
                                 <div className="flex flex-col items-center gap-3 relative z-10 w-full">
                                     <div className="w-12 h-12 md:w-14 md:h-14 rounded-full overflow-hidden border-2 border-slate-200 bg-slate-50 shadow-inner">

@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import TitleIconCapsule from '../ui/TitleIconCapsule';
+import ActionButton from '../ui/ActionButton';
 
 const pricingIcons = [
     { icon: 'payments', color: 'text-primary' },
@@ -129,15 +130,9 @@ const Pricing: React.FC = () => {
                             </div>
 
                             {/* Button matching site Hero/Services canonical style */}
-                            <Link
-                                to="/contact"
-                                className="w-full inline-flex items-center justify-between gap-2 bg-slate-950 hover:bg-slate-800 dark:bg-white dark:hover:bg-neutral-200 text-white dark:text-black font-medium text-xs sm:text-sm pl-4 pr-1.5 py-1.5 rounded-xl shadow-sm hover:scale-[1.01] active:scale-95 transition-all group/btn mt-1"
-                            >
-                                <span>Book a call</span>
-                                <div className="w-6 h-6 bg-white dark:bg-black rounded-lg flex items-center justify-center text-black dark:text-white group-hover/btn:rotate-45 transition-transform duration-300">
-                                    <span className="material-symbols-rounded text-sm">arrow_outward</span>
-                                </div>
-                            </Link>
+                            <ActionButton to="/contact" fullWidth className="mt-1">
+                                Book a call
+                            </ActionButton>
                         </div>
 
                         {/* Plan 2: Company Site */}
@@ -200,15 +195,9 @@ const Pricing: React.FC = () => {
 
                             {/* Button matching site Hero/Services canonical style */}
                             <div className="relative z-10 mt-1">
-                                <Link
-                                    to="/contact"
-                                    className="w-full inline-flex items-center justify-between gap-2 bg-slate-950 hover:bg-slate-800 dark:bg-white dark:hover:bg-neutral-200 text-white dark:text-black font-medium text-xs sm:text-sm pl-4 pr-1.5 py-1.5 rounded-xl shadow-sm hover:scale-[1.01] active:scale-95 transition-all group/btn"
-                                >
-                                    <span>Book a call</span>
-                                    <div className="w-6 h-6 bg-white dark:bg-black rounded-lg flex items-center justify-center text-black dark:text-white group-hover/btn:rotate-45 transition-transform duration-300">
-                                        <span className="material-symbols-rounded text-sm">arrow_outward</span>
-                                    </div>
-                                </Link>
+                                <ActionButton to="/contact" fullWidth>
+                                    Book a call
+                                </ActionButton>
                             </div>
                         </div>
                     </div>
@@ -250,15 +239,9 @@ const Pricing: React.FC = () => {
                         </p>
                     </div>
 
-                    <Link
-                        to="/contact"
-                        className="inline-flex items-center gap-2 bg-slate-950 hover:bg-slate-800 dark:bg-white dark:hover:bg-neutral-200 text-white dark:text-black font-medium text-xs sm:text-sm pl-4 pr-1.5 py-1.5 rounded-xl shadow-sm hover:scale-[1.02] active:scale-95 transition-all shrink-0 self-start md:self-center group"
-                    >
-                        <span>Talk to us</span>
-                        <div className="w-6 h-6 bg-white dark:bg-black rounded-lg flex items-center justify-center text-black dark:text-white group-hover:rotate-45 transition-transform duration-300">
-                            <span className="material-symbols-rounded text-xs">arrow_outward</span>
-                        </div>
-                    </Link>
+                    <ActionButton to="/contact" className="shrink-0 self-start md:self-center">
+                        Talk to us
+                    </ActionButton>
                 </motion.div>
             </div>
         </section>

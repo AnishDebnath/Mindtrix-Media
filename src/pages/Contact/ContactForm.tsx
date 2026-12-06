@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { sendContactEmail } from '@/api';
 import { sanitizePhone, isContactValid } from '@/utils/validation';
+import ActionButton from '@/components/ui/ActionButton';
 
 const ContactForm: React.FC = () => {
     const [formData, setFormData] = useState({
@@ -130,19 +131,18 @@ const ContactForm: React.FC = () => {
                 </div>
 
                 <div className="flex flex-col items-center pt-2 gap-4">
-                    <button
+                    <ActionButton
+                        type="submit"
                         disabled={status === 'sending'}
-                        className="w-full group bg-slate-950 dark:bg-white text-white dark:text-black pl-4 pr-1.5 py-1.5 h-10 sm:h-11 rounded-xl font-medium text-xs sm:text-sm hover:bg-slate-800 dark:hover:bg-neutral-200 shadow-sm hover:scale-[1.01] active:scale-[0.98] transition-all duration-300 flex items-center justify-center gap-2 disabled:opacity-70 disabled:cursor-not-allowed whitespace-nowrap"
+                        className="w-full h-10 sm:h-11"
+                        rightSlot={
+                            status === 'sending' ? (
+                                <div className="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin" />
+                            ) : undefined
+                        }
                     >
-                        <span>{status === 'sending' ? 'Sending...' : 'Send Message'}</span>
-                        {status === 'sending' ? (
-                            <div className="w-4 h-4 border-2 border-white dark:border-black border-t-transparent rounded-full animate-spin" />
-                        ) : (
-                            <div className="w-6 h-6 bg-white dark:bg-black rounded-lg flex items-center justify-center text-black dark:text-white">
-                                <span className="material-symbols-rounded text-sm group-hover:rotate-45 transition-transform duration-300">arrow_outward</span>
-                            </div>
-                        )}
-                    </button>
+                        {status === 'sending' ? 'Sending...' : 'Send Message'}
+                    </ActionButton>
 
                     <div className="flex items-center justify-center min-h-[24px] w-full px-2">
                         {status === 'success' ? (

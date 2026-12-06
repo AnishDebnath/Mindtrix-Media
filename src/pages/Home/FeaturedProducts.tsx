@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import TitleIconCapsule from '../../components/ui/TitleIconCapsule';
+import ActionButton from '@/components/ui/ActionButton';
 import { products } from '../../data/products';
 
 const productIcons = [
@@ -132,15 +133,9 @@ const FeaturedProducts: React.FC<FeaturedProductsProps> = ({ projectIds }) => {
                         viewport={{ once: true }}
                         transition={{ delay: 0.5 }}
                     >
-                        <Link
-                            to="/clients"
-                            className="inline-flex items-center gap-2 bg-slate-950 hover:bg-slate-800 dark:bg-white dark:hover:bg-neutral-200 text-white dark:text-black font-medium text-xs sm:text-sm pl-4 pr-1.5 py-1.5 rounded-xl shadow-sm hover:scale-[1.02] active:scale-95 transition-all group"
-                        >
-                            <span>Explore All Projects</span>
-                            <div className="w-6 h-6 bg-white dark:bg-black rounded-lg flex items-center justify-center text-black dark:text-white">
-                                <span className="material-symbols-rounded text-sm group-hover:rotate-45 transition-transform duration-300">arrow_outward</span>
-                            </div>
-                        </Link>
+                        <ActionButton to="/clients">
+                            Explore All Projects
+                        </ActionButton>
                     </motion.div>
                 </div>
             </div>
