@@ -49,7 +49,7 @@ const ServicesHeader: React.FC = () => {
                 transition={{ delay: 0.3, duration: 0.8 }}
                 className="text-xs sm:text-sm text-slate-600 dark:text-neutral-400 max-w-xl mx-auto leading-relaxed font-normal px-4"
             >
-                Mindtrix Media builds custom CRM systems, ERP platforms, business websites, and e-commerce solutions to help companies grow and operate efficiently worldwide.
+                From custom websites, e-commerce, CRM & ERP systems to SEO, maintenance, and creative branding—everything your business needs to grow and stand out.
             </motion.p>
         </div>
     );

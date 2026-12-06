@@ -35,12 +35,13 @@ const ProductHeader: React.FC = () => {
                 transition={{ duration: 0.8 }}
                 className="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight leading-tight text-slate-900 dark:text-white max-w-3xl mx-auto mb-3"
             >
-                Client Transformations{' '}
+                Work Built{' '}
                 <TitleIconCapsule icons={transformIcons} delay={0} />{' '}
+                for{' '}
                 <br className="hidden sm:inline" />
-                <span className="text-primary">&amp; Engineered</span>{' '}
+                <span className="text-primary">Clients</span>{' '}
                 <TitleIconCapsule icons={deployIcons} delay={700} initialIndex={1} />{' '}
-                <span className="text-secondary">Deployments</span>
+                <span className="text-secondary">Worldwide</span>
             </motion.h1>
 
             <motion.p

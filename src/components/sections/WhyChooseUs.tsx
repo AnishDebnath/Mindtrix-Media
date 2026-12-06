@@ -65,7 +65,7 @@ const WhyChooseUs: React.FC = () => {
                         transition={{ delay: 0.2 }}
                         className="text-xs sm:text-sm text-slate-600 dark:text-neutral-400 max-w-xl mx-auto leading-relaxed font-normal"
                     >
-                        We are a website and software development agency based in Kolkata, India, building digital solutions for businesses worldwide. We keep things simple, fast, and built to last.
+                        We are a website and software development creative agency based in Kolkata, India, building digital solutions for businesses worldwide. We keep things simple, fast, and built to last.
                     </motion.p>
                 </div>
 

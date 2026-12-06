@@ -10,18 +10,20 @@ const footerLinks = [
     {
         title: "Useful Links",
         links: [
-            { name: "Our Products", path: "/product" },
-            { name: "About Us", path: "/#about" },
-            { name: "News & Blogs", path: "/blog" },
-            { name: "Our Team", path: "/about" }
+            { name: "Home", path: "/" },
+            { name: "Products", path: "/products" },
+            { name: "Services", path: "/services" },
+            { name: "Clients", path: "/clients" }
         ]
     },
     {
         title: "Information",
         links: [
-            { name: "Contact Us", path: "/contact" },
-            { name: "Privacy Policy", path: "#" },
-            { name: "Error 404", path: "#" }
+            { name: "About Us", path: "/about" },
+            { name: "Blog", path: "/blog" },
+            { name: "Careers", path: "/careers" },
+            { name: "Free Prototype", path: "/free-prototype" },
+            { name: "Contact Us", path: "/contact" }
         ]
     }
 ];
@@ -43,8 +45,8 @@ const Footer: React.FC = () => {
                                 <img src={blackLogo} alt="Mindtrix Media" loading="lazy" className="h-7 md:h-8 2xl:h-9 w-auto object-contain block dark:hidden" />
                                 <img src={whiteLogo} alt="Mindtrix Media" loading="lazy" className="h-7 md:h-8 2xl:h-9 w-auto object-contain hidden dark:block" />
                             </Link>
-                            <h3 className="text-lg md:text-xl font-semibold text-slate-900 dark:text-white mb-4 md:mb-5 leading-tight tracking-tight">Ready to build <br />your custom software system?</h3>
-                            <p className="text-slate-600 dark:text-slate-400 text-sm md:text-base max-w-sm mb-5 md:mb-6 leading-relaxed">From CRM and ERP platforms to SaaS products and business websites — we build systems that scale with you.</p>
+                            <h3 className="text-lg md:text-xl font-semibold text-slate-900 dark:text-white mb-4 md:mb-5 leading-tight tracking-tight">Websites, Software & Creative <br />Built to Scale Your Business.</h3>
+                            <p className="text-slate-600 dark:text-slate-400 text-sm md:text-base max-w-sm mb-5 md:mb-6 leading-relaxed">A software and creative studio building custom websites, CRM & ERP systems, brand identity, and digital products that turn ideas into measurable growth.</p>
                             <Link to="/contact" className="inline-flex items-center gap-2 text-slate-900 dark:text-white font-bold hover:text-primary transition-colors group text-sm md:text-base">
                                 Start Your Project
                                 <span className="material-symbols-rounded scale-75 group-hover:translate-x-1 transition-transform">arrow_forward</span>

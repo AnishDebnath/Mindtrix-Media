@@ -90,9 +90,9 @@ export const ProductsPage: React.FC = () => {
     const [selectedCategory, setSelectedCategory] = useState<string>('all');
 
     useSEO({
-        title: 'Mindtrix Media Products — Proprietary Software & ERP Platforms',
-        description: 'Explore Mindtrix Media\'s suite of proprietary ERP platforms, media studio ecosystems, and intelligent SaaS solutions built for business growth.',
-        keywords: 'Mindtrix products, ERP software, fleet rental software, digital album, digital invitation, jewellery CRM, wholesale ERP',
+        title: 'Mindtrix Media Products — RentalOne, Digital Album & Digital Invitation',
+        description: 'Explore Mindtrix Media digital products: RentalOne rental management software, Digital Album interactive photo keepsakes, and mobile-first Digital Invitations.',
+        keywords: 'RentalOne, rental management software, digital album, online photo album, digital invitation, mobile event invitation',
         canonicalPath: '/products'
     });
 
@@ -120,7 +120,7 @@ export const ProductsPage: React.FC = () => {
                         className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl border border-slate-300 dark:border-white/[0.12] bg-white dark:bg-neutral-900/60 backdrop-blur-md shadow-sm mb-4"
                     >
                         <span className="text-primary font-semibold uppercase text-xs tracking-wider flex items-center gap-1.5">
-                            <span className="material-symbols-rounded text-sm">widgets</span> Mindtrix Product Ecosystem
+                            <span className="material-symbols-rounded text-sm">widgets</span> Our Products
                         </span>
                     </motion.div>
 
@@ -130,11 +130,13 @@ export const ProductsPage: React.FC = () => {
                         transition={{ duration: 0.8 }}
                         className="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight leading-tight text-slate-900 dark:text-white max-w-3xl mx-auto mb-3"
                     >
-                        Engineered for <span className="text-primary">Scale</span>{' '}
+                        Software{' '}
                         <TitleIconCapsule icons={scaleIcons} delay={0} />{' '}
+                        <span className="text-primary">&</span>{' '}
                         <br className="hidden sm:inline" />
-                        Built to <span className="text-secondary">Lead</span>{' '}
-                        <TitleIconCapsule icons={leadIcons} delay={700} initialIndex={1} />
+                        <span className="text-primary">Digital</span>{' '}
+                        <TitleIconCapsule icons={leadIcons} delay={700} initialIndex={1} />{' '}
+                        <span className="text-secondary">Products</span>
                     </motion.h1>
 
                     <motion.p
@@ -143,7 +145,7 @@ export const ProductsPage: React.FC = () => {
                         transition={{ delay: 0.3, duration: 0.8 }}
                         className="text-xs sm:text-sm text-slate-600 dark:text-neutral-400 max-w-xl mx-auto leading-relaxed font-normal px-4"
                     >
-                        Explore Mindtrix Media's suite of proprietary ERP platforms, media studio software, and specialized business solutions engineered for maximum operational throughput.
+                        Digital products engineered by Mindtrix Media—from RentalOne rental management software to interactive Digital Albums and Digital Invitations.
                     </motion.p>
                 </div>
 

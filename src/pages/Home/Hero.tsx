@@ -51,17 +51,17 @@ const Hero: React.FC = () => {
                 >
                     <span className="sm:block sm:whitespace-nowrap">
                         <span className="inline-block">
-                            Websites
+                            Websites, Systems
                             <TitleIconCapsule icons={webIcons} delay={0} />
                         </span>{' '}
-                        <span className="inline-block">& Business Software</span>
+                        <span className="inline-block">& Creative</span>
                     </span>
                     <span className="block mt-1 sm:mt-2.5 sm:whitespace-nowrap">
                         <span className="text-primary inline-block">
                             Built to Scale{' '}
                             <TitleIconCapsule icons={scaleIcons} delay={700} initialIndex={1} />
                         </span>{' '}
-                        <span className="text-secondary inline-block">Worldwide.</span>
+                        <span className="text-secondary inline-block">Your Business.</span>
                     </span>
                 </motion.h1>
 
@@ -70,9 +70,9 @@ const Hero: React.FC = () => {
                     initial={{ opacity: 0 }}
                     animate={{ opacity: 1 }}
                     transition={{ delay: 0.5, duration: 0.8 }}
-                    className="text-sm md:text-base text-slate-600 dark:text-neutral-400 max-w-lg mx-auto mt-3.5 sm:mt-4 leading-relaxed font-normal"
+                    className="text-sm md:text-base text-slate-600 dark:text-neutral-400 max-w-2xl mx-auto mt-3.5 sm:mt-4 leading-relaxed font-normal"
                 >
-                    Custom websites, e-commerce stores, and software systems built to scale with your business.
+                    A software and creative studio building custom websites, CRM & ERP systems, brand identity, and digital products that turn ideas into measurable growth.
                 </motion.p>
 
                 {/* CTA */}

@@ -49,7 +49,7 @@ const AboutHeader: React.FC = () => {
                 transition={{ delay: 0.3, duration: 0.8 }}
                 className="text-xs sm:text-sm text-slate-600 dark:text-neutral-400 max-w-xl mx-auto leading-relaxed font-normal px-4"
             >
-                Mindtrix Media is a website and software development agency based in Kolkata, India. We build professional business websites, e-commerce stores, CRM systems, and ERP platforms for businesses worldwide.
+                Mindtrix Media is a website and software development creative agency based in Kolkata, India. We build professional business websites, e-commerce stores, CRM systems, and ERP platforms for businesses worldwide.
             </motion.p>
         </div>
     );
