@@ -16,9 +16,11 @@ export interface AdvertisementSlide {
     description: string;
     highlights: string[];
     primaryLabel: string;
+    primaryIcon: string;
     primaryTo: string;
     primaryExternal?: boolean;
     secondaryLabel: string;
+    secondaryIcon: string;
     secondaryTo: string;
     secondaryExternal?: boolean;
     image: string;
@@ -38,8 +40,10 @@ export const advertisementSlides: AdvertisementSlide[] = [
             "Most agencies ask you to pay first. We don't. Before development starts, we build a free, working prototype of your website or system. You see how it works, share feedback, then we build.",
         highlights: ['Zero upfront risk', 'Interactive UI preview', 'Fast turnaround'],
         primaryLabel: 'Get Your Free Prototype',
+        primaryIcon: 'rocket_launch',
         primaryTo: '/free-prototype',
         secondaryLabel: 'Explore Services',
+        secondaryIcon: 'design_services',
         secondaryTo: '/services',
         image: freePrototypeImg,
         tagLabel: 'Free Working Prototype',
@@ -55,8 +59,10 @@ export const advertisementSlides: AdvertisementSlide[] = [
             'We build custom websites, e-commerce platforms, CRM portals, and ERP systems tailored to your business—fast, SEO-ready, and engineered to scale.',
         highlights: ['Custom Web Apps', 'CRM & ERP Systems', 'SEO-First Architecture'],
         primaryLabel: 'Explore Services',
+        primaryIcon: 'code_blocks',
         primaryTo: '/services',
         secondaryLabel: 'View Our Works',
+        secondaryIcon: 'visibility',
         secondaryTo: '/clients',
         image: customWebsiteImg,
         tagLabel: 'Tailored Development',
@@ -72,9 +78,11 @@ export const advertisementSlides: AdvertisementSlide[] = [
             'We handle the complete creative side of your business—brand identity, visual storytelling, social campaigns, and high-converting design assets that make your brand stand out.',
         highlights: ['Brand Identity', 'Visual Campaigns', 'Creative Direction'],
         primaryLabel: 'Visit Creative Studio',
+        primaryIcon: 'palette',
         primaryTo: 'https://creative.mindtrixmedia.com/',
         primaryExternal: true,
         secondaryLabel: 'Talk to Us',
+        secondaryIcon: 'chat',
         secondaryTo: '/contact',
         image: brandingImg,
         tagLabel: 'Mindtrix Creative',
@@ -90,8 +98,10 @@ export const advertisementSlides: AdvertisementSlide[] = [
             'Turn milestone moments into an elegant, shareable digital keepsake. Built for photographers, studios, and families with full-screen cinematic spreads and private sharing.',
         highlights: ['Page-Turning Viewer', 'Multi-Album Collections', 'Private Link Sharing'],
         primaryLabel: 'Explore Digital Album',
+        primaryIcon: 'photo_album',
         primaryTo: '/product/digital-album',
         secondaryLabel: 'Get Digital Album',
+        secondaryIcon: 'auto_awesome',
         secondaryTo: '/contact?product=digital-album',
         image: digitalAlbumImg,
         tagLabel: 'Interactive Keepsake',
@@ -107,8 +117,10 @@ export const advertisementSlides: AdvertisementSlide[] = [
             'Turn an event invitation into an immersive, shareable digital story—complete with personal photos, live countdowns, event schedules, one-tap calendar save, and venue directions.',
         highlights: ['Mobile-First Story', 'Live Countdown & Schedule', 'Maps & Calendar Save'],
         primaryLabel: 'Explore Digital Invitation',
+        primaryIcon: 'celebration',
         primaryTo: '/product/digital-invitation',
         secondaryLabel: 'Get Digital Invitation',
+        secondaryIcon: 'mail',
         secondaryTo: '/contact?product=digital-invitation',
         image: digitalInvitationImg,
         tagLabel: 'Events & Celebrations',
@@ -124,8 +136,10 @@ export const advertisementSlides: AdvertisementSlide[] = [
             'All-in-one rental management software for equipment and vehicle rental businesses. Manage online bookings, real-time inventory, QR code verification, and checkouts in one platform.',
         highlights: ['Online Rental Bookings', 'QR Asset Tracking', 'Checkout & Returns'],
         primaryLabel: 'Explore RentalOne',
+        primaryIcon: 'directions_car',
         primaryTo: '/product/rentalone-rental-management-software',
         secondaryLabel: 'Visit Site',
+        secondaryIcon: 'open_in_new',
         secondaryTo: 'https://rentalone.in/',
         secondaryExternal: true,
         image: rentalOneImg,

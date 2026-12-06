@@ -4,6 +4,15 @@ import { Link } from 'react-router-dom';
 import TitleIconCapsule from '../ui/TitleIconCapsule';
 import { advertisementSlides as slides } from '../../data/advertisement';
 
+const primaryBtnClass =
+    'inline-flex items-center justify-center gap-2 bg-slate-950 hover:bg-primary text-white px-4 py-2 rounded-xl font-medium text-xs sm:text-sm shadow-sm hover:shadow-md hover:scale-[1.02] active:scale-95 transition-all duration-200 group/btn whitespace-nowrap w-fit';
+
+const secondaryBtnClass =
+    'inline-flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 dark:bg-neutral-900/60 dark:hover:bg-neutral-800 text-slate-700 dark:text-neutral-300 px-4 py-2 rounded-xl border border-slate-200/80 dark:border-white/[0.1] font-medium text-xs sm:text-sm backdrop-blur-md hover:scale-[1.02] active:scale-95 transition-all group/btn whitespace-nowrap w-fit';
+
+const navBtnClass =
+    'w-8 h-8 md:w-9 md:h-9 rounded-xl border border-slate-200 dark:border-white/15 bg-slate-100 dark:bg-neutral-900/80 backdrop-blur-md flex items-center justify-center text-slate-800 dark:text-white hover:bg-primary hover:border-primary hover:text-white transition-all duration-200 hover:scale-105 active:scale-95 shadow-sm cursor-pointer';
+
 const seeIcons = [
     { icon: 'visibility', color: 'text-primary' },
     { icon: 'preview', color: 'text-secondary' },
@@ -112,16 +121,18 @@ const Advertisement: React.FC = () => {
                                                 href={current.primaryTo}
                                                 target="_blank"
                                                 rel="noopener noreferrer"
-                                                className="w-fit whitespace-nowrap px-5 py-2.5 rounded-xl bg-slate-950 dark:bg-white text-white dark:text-black font-medium text-xs sm:text-sm shadow-sm hover:scale-[1.02] active:scale-95 transition-all"
+                                                className={primaryBtnClass}
                                             >
-                                                {current.primaryLabel}
+                                                <span>{current.primaryLabel}</span>
+                                                <span className="material-symbols-rounded text-sm group-hover/btn:translate-x-0.5 transition-transform">{current.primaryIcon}</span>
                                             </a>
                                         ) : (
                                             <Link
                                                 to={current.primaryTo}
-                                                className="w-fit whitespace-nowrap px-5 py-2.5 rounded-xl bg-slate-950 dark:bg-white text-white dark:text-black font-medium text-xs sm:text-sm shadow-sm hover:scale-[1.02] active:scale-95 transition-all"
+                                                className={primaryBtnClass}
                                             >
-                                                {current.primaryLabel}
+                                                <span>{current.primaryLabel}</span>
+                                                <span className="material-symbols-rounded text-sm group-hover/btn:translate-x-0.5 transition-transform">{current.primaryIcon}</span>
                                             </Link>
                                         )}
 
@@ -130,16 +141,18 @@ const Advertisement: React.FC = () => {
                                                 href={current.secondaryTo}
                                                 target="_blank"
                                                 rel="noopener noreferrer"
-                                                className="w-fit whitespace-nowrap px-5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-neutral-900/60 dark:hover:bg-neutral-800 text-slate-700 dark:text-neutral-300 border border-slate-200/80 dark:border-white/[0.1] font-medium text-xs sm:text-sm backdrop-blur-md transition-all active:scale-95"
+                                                className={secondaryBtnClass}
                                             >
-                                                {current.secondaryLabel}
+                                                <span className="material-symbols-rounded text-sm">{current.secondaryIcon}</span>
+                                                <span>{current.secondaryLabel}</span>
                                             </a>
                                         ) : (
                                             <Link
                                                 to={current.secondaryTo}
-                                                className="w-fit whitespace-nowrap px-5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-neutral-900/60 dark:hover:bg-neutral-800 text-slate-700 dark:text-neutral-300 border border-slate-200/80 dark:border-white/[0.1] font-medium text-xs sm:text-sm backdrop-blur-md transition-all active:scale-95"
+                                                className={secondaryBtnClass}
                                             >
-                                                {current.secondaryLabel}
+                                                <span className="material-symbols-rounded text-sm">{current.secondaryIcon}</span>
+                                                <span>{current.secondaryLabel}</span>
                                             </Link>
                                         )}
                                     </motion.div>
@@ -170,17 +183,17 @@ const Advertisement: React.FC = () => {
                                             type="button"
                                             onClick={() => setActiveIndex((prev) => (prev - 1 + slides.length) % slides.length)}
                                             aria-label="Previous slide"
-                                            className="w-8 h-8 rounded-xl border border-slate-200 dark:border-white/10 bg-slate-50 dark:bg-neutral-900 flex items-center justify-center text-slate-700 dark:text-neutral-300 hover:border-primary/50 hover:text-primary transition-colors cursor-pointer"
+                                            className={navBtnClass}
                                         >
-                                            <span className="material-symbols-rounded text-base">chevron_left</span>
+                                            <span className="material-symbols-rounded text-base">arrow_back</span>
                                         </button>
                                         <button
                                             type="button"
                                             onClick={() => setActiveIndex((prev) => (prev + 1) % slides.length)}
                                             aria-label="Next slide"
-                                            className="w-8 h-8 rounded-xl border border-slate-200 dark:border-white/10 bg-slate-50 dark:bg-neutral-900 flex items-center justify-center text-slate-700 dark:text-neutral-300 hover:border-primary/50 hover:text-primary transition-colors cursor-pointer"
+                                            className={navBtnClass}
                                         >
-                                            <span className="material-symbols-rounded text-base">chevron_right</span>
+                                            <span className="material-symbols-rounded text-base">arrow_forward</span>
                                         </button>
                                     </div>
                                 </div>
