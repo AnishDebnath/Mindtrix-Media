@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Opening } from '../../data/CareerData';
+import { Opening } from '../../data/career';
 
 interface CareerCardProps {
     opening: Opening;

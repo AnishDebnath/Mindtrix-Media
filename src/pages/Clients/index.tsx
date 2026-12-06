@@ -10,8 +10,6 @@ import { prebuiltProjects } from '../../data/pre-built-projects';
 import useSEO from '../../utils/useSEO';
 
 // Lazy Components
-const FreePrototype = lazy(() => import('../../components/sections/FreePrototype'));
-const Process = lazy(() => import('../../components/sections/Process'));
 const ProductTestimonials = lazy(() => import('../../components/sections/ProductTestimonials'));
 const CTA = lazy(() => import('../../components/sections/CTA'));
 

@@ -1,5 +1,5 @@
 import React, { useState, lazy, Suspense } from 'react';
-import { servicesList, creativeServices } from '../../data/servicesData';
+import { servicesList, creativeServices } from '../../data/services';
 import ServiceItem from './ServiceItem';
 import ServicesHeader from './ServicesHeader';
 import ServiceFilter from './ServiceFilter';

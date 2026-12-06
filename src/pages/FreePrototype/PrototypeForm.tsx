@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { sendPrototypeEmail } from '@/api';
 import { sanitizePhone, isContactValid } from '@/utils/validation';
-import { servicesList } from '@/data/servicesData';
+import { servicesList } from '@/data/services';
 
 const projectTypes = servicesList.map(s => ({ label: s.title, value: s.title }));
 

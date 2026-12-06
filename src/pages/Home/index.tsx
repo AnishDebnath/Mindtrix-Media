@@ -6,7 +6,7 @@ import About from './About';
 import useSEO from '../../utils/useSEO';
 
 // Lazy Components
-const FreePrototype = lazy(() => import('../../components/sections/FreePrototype'));
+const Advertisement = lazy(() => import('../../components/sections/Advertisement'));
 const WhyChooseUs = lazy(() => import('../../components/sections/WhyChooseUs'));
 const Process = lazy(() => import('../../components/sections/Process'));
 const Pricing = lazy(() => import('../../components/sections/Pricing'));
@@ -81,7 +81,7 @@ const Home: React.FC = () => {
                 <BrandShowcase />
             </div>
             <Suspense fallback={null}>
-                <FreePrototype />
+                <Advertisement />
             </Suspense>
             <Suspense fallback={null}>
                 <WhyChooseUs />

@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import TitleIconCapsule from '../ui/TitleIconCapsule';
-import { homeFaqs } from '@/data/faqData';
+import { homeFaqs } from '@/data/faq';
 
 const askIcons = [
     { icon: 'live_help', color: 'text-primary' },

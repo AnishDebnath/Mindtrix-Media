@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { productTestimonials as testimonials, ProductTestimonial } from '@/data/testimonialData';
+import { productTestimonials as testimonials, ProductTestimonial } from '@/data/testimonial';
 import TitleIconCapsule from '../ui/TitleIconCapsule';
 
 const trustIcons = [

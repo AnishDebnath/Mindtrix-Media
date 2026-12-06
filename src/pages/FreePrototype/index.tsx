@@ -13,7 +13,6 @@ const prototypeIcons = [
 
 // Lazy Components
 const Process = lazy(() => import('../../components/sections/Process'));
-const OurSolution = lazy(() => import('../../components/sections/OurSolution'));
 const FAQ = lazy(() => import('../../components/sections/FAQ'));
 const CTA = lazy(() => import('../../components/sections/CTA'));
 

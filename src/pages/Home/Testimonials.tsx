@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import TitleIconCapsule from '../../components/ui/TitleIconCapsule';
-import { imageTestimonials, scrollTestimonials } from '@/data/testimonialData';
+import { imageTestimonials, scrollTestimonials } from '@/data/testimonial';
 
 const quoteIcons = [
     { icon: 'format_quote', color: 'text-primary' },
