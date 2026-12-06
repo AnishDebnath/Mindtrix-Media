@@ -1,8 +1,9 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Link } from 'react-router-dom';
 import TitleIconCapsule from '../../components/ui/TitleIconCapsule';
+import ActionButton from '@/components/ui/ActionButton';
 import { imageTestimonials } from '@/data/testimonial';
+import mindtrixLogo from '@/assets/mindtrix-media-logo.png';
 
 const quoteIcons = [
     { icon: 'format_quote', color: 'text-primary' },
@@ -90,165 +91,144 @@ const Testimonials: React.FC = () => {
                 <div className="flex flex-col lg:flex-row gap-6 lg:gap-8 items-stretch">
 
                     {/* Left Column - Featured Card */}
-                    <div className="w-full lg:flex-1 min-w-0">
+                    <motion.div
+                        initial={{ opacity: 0, y: 20 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: true }}
+                        className="relative w-full lg:flex-1 min-w-0 aspect-[16/9] rounded-2xl md:rounded-3xl bg-neutral-950 border border-slate-200/90 dark:border-white/[0.08] shadow-[0_2px_12px_rgba(0,0,0,0.04)] overflow-hidden"
+                    >
+                        <AnimatePresence initial={false} custom={direction} mode="popLayout">
+                            <motion.div
+                                key={currentIndex}
+                                custom={direction}
+                                variants={slideVariants}
+                                initial="enter"
+                                animate="center"
+                                exit="exit"
+                                transition={{
+                                    x: { type: 'spring', stiffness: 260, damping: 28 },
+                                    opacity: { duration: 0.35 },
+                                    scale: { duration: 0.45, ease: [0.22, 1, 0.36, 1] },
+                                }}
+                                className="absolute inset-0"
+                            >
+                                <img
+                                    src={featuredTestimonial.image}
+                                    alt={featuredTestimonial.name}
+                                    className="absolute inset-0 w-full h-full object-cover blur-[1.5px] scale-[1.01]"
+                                />
+                                <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-transparent" />
 
-                        {/* Featured Testimonial Card */}
-                        <motion.div
-                            initial={{ opacity: 0, y: 20 }}
-                            whileInView={{ opacity: 1, y: 0 }}
-                            viewport={{ once: true }}
-                            className="relative w-full aspect-[16/9] rounded-2xl md:rounded-3xl bg-neutral-950 border border-slate-200/90 dark:border-white/[0.08] shadow-[0_2px_12px_rgba(0,0,0,0.04)] overflow-hidden"
-                        >
-                            <AnimatePresence initial={false} custom={direction} mode="popLayout">
-                                <motion.div
+                                <div className="absolute inset-x-6 bottom-6 md:inset-x-8 md:bottom-8 flex flex-col gap-6 md:gap-8">
+                                    <motion.blockquote
+                                        initial={{ opacity: 0, y: 14 }}
+                                        animate={{ opacity: 1, y: 0 }}
+                                        transition={{ duration: 0.4, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
+                                        className="text-sm md:text-base font-normal text-white leading-relaxed"
+                                    >
+                                        “{featuredTestimonial.text}”
+                                    </motion.blockquote>
+                                    <motion.div
+                                        initial={{ opacity: 0, y: 10 }}
+                                        animate={{ opacity: 1, y: 0 }}
+                                        transition={{ duration: 0.35, delay: 0.18, ease: [0.22, 1, 0.36, 1] }}
+                                        className="pr-24 flex flex-col gap-0.5 border-l-2 border-primary pl-3"
+                                    >
+                                        <p className="font-bold text-base md:text-lg text-white tracking-tight truncate">
+                                            {featuredTestimonial.name}
+                                        </p>
+                                        <p className="text-secondary font-medium text-xs sm:text-sm truncate">
+                                            {featuredTestimonial.title}
+                                        </p>
+                                    </motion.div>
+                                </div>
+                            </motion.div>
+                        </AnimatePresence>
+
+                        <span className="absolute top-6 left-6 md:top-8 md:left-8 z-20 text-xs font-mono font-bold text-primary bg-white/95 dark:bg-neutral-900/90 backdrop-blur-md px-2.5 py-1 rounded-lg border border-muted-slate/40 shadow-sm pointer-events-none overflow-hidden">
+                            <AnimatePresence mode="wait">
+                                <motion.span
                                     key={currentIndex}
-                                    custom={direction}
-                                    variants={slideVariants}
-                                    initial="enter"
-                                    animate="center"
-                                    exit="exit"
-                                    transition={{
-                                        x: { type: 'spring', stiffness: 260, damping: 28 },
-                                        opacity: { duration: 0.35 },
-                                        scale: { duration: 0.45, ease: [0.22, 1, 0.36, 1] },
-                                    }}
-                                    className="absolute inset-0"
+                                    initial={{ opacity: 0, y: 6 }}
+                                    animate={{ opacity: 1, y: 0 }}
+                                    exit={{ opacity: 0, y: -6 }}
+                                    transition={{ duration: 0.2 }}
+                                    className="inline-block"
                                 >
-                                    {/* Background Image */}
-                                    <img
-                                        src={featuredTestimonial.image}
-                                        alt={featuredTestimonial.name}
-                                        className="absolute inset-0 w-full h-full object-cover blur-[3px] scale-[1.01]"
-                                    />
-                                    {/* Overlay */}
-                                    <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent" />
-
-                                    {/* Slide Quote + Author */}
-                                    <div className="absolute inset-0 p-6 md:p-8 2xl:p-10 flex flex-col justify-end">
-                                        <div className="space-y-6 md:space-y-8">
-                                            <motion.blockquote
-                                                initial={{ opacity: 0, y: 12 }}
-                                                animate={{ opacity: 1, y: 0 }}
-                                                transition={{ duration: 0.4, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
-                                                className="text-sm md:text-base font-normal text-white leading-relaxed min-h-[3em] md:min-h-[2.5em]"
-                                            >
-                                                {featuredTestimonial.text}
-                                            </motion.blockquote>
-
-                                            <div className="pr-20">
-                                                <motion.div
-                                                    initial={{ opacity: 0, y: 8 }}
-                                                    animate={{ opacity: 1, y: 0 }}
-                                                    transition={{ duration: 0.35, delay: 0.14, ease: [0.22, 1, 0.36, 1] }}
-                                                    className="text-white"
-                                                >
-                                                    <p className="font-semibold text-sm md:text-base">{featuredTestimonial.name}</p>
-                                                    <p className="text-white/75 text-xs">
-                                                        {featuredTestimonial.title}
-                                                    </p>
-                                                </motion.div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </motion.div>
+                                    {(currentIndex + 1).toString().padStart(2, '0')}
+                                </motion.span>
                             </AnimatePresence>
+                        </span>
 
-                            {/* Fixed Controls & Counter Overlay */}
-                            <div className="absolute inset-0 p-6 md:p-8 2xl:p-10 flex flex-col justify-between pointer-events-none z-20">
-                                {/* Top: Counter */}
-                                <div>
-                                    <span className="text-white/75 font-bold mb-1.5 text-[10px] md:text-xs block">
-                                        {(currentIndex + 1).toString().padStart(2, '0')} / {imageTestimonials.length.toString().padStart(2, '0')}
-                                    </span>
-                                    <div className="h-0.5 w-10 bg-white/30" />
-                                </div>
-
-                                {/* Bottom Right: Navigation Buttons */}
-                                <div className="flex justify-end">
-                                    <div className="flex gap-2 pointer-events-auto">
-                                        <button
-                                            type="button"
-                                            onClick={handlePrev}
-                                            aria-label="Previous testimonial"
-                                            className="w-8 h-8 rounded-full bg-white/10 backdrop-blur-md border border-white/20 flex items-center justify-center text-white hover:bg-white/30 transition-all active:scale-95"
-                                        >
-                                            <span className="material-symbols-rounded text-base">arrow_back</span>
-                                        </button>
-                                        <button
-                                            type="button"
-                                            onClick={handleNext}
-                                            aria-label="Next testimonial"
-                                            className="w-8 h-8 rounded-full bg-white/10 backdrop-blur-md border border-white/20 flex items-center justify-center text-white hover:bg-white/30 transition-all active:scale-95"
-                                        >
-                                            <span className="material-symbols-rounded text-base">arrow_forward</span>
-                                        </button>
-                                    </div>
-                                </div>
-                            </div>
-                        </motion.div>
-                    </div>
+                        <div className="absolute bottom-6 right-6 md:bottom-8 md:right-8 z-20 flex gap-2">
+                            <button
+                                type="button"
+                                onClick={handlePrev}
+                                aria-label="Previous testimonial"
+                                className="w-8 h-8 md:w-9 md:h-9 rounded-xl bg-black/40 backdrop-blur-md border border-white/25 flex items-center justify-center text-white hover:bg-primary hover:border-primary transition-all duration-200 hover:scale-105 active:scale-95 shadow-sm"
+                            >
+                                <span className="material-symbols-rounded text-base">arrow_back</span>
+                            </button>
+                            <button
+                                type="button"
+                                onClick={handleNext}
+                                aria-label="Next testimonial"
+                                className="w-8 h-8 md:w-9 md:h-9 rounded-xl bg-black/40 backdrop-blur-md border border-white/25 flex items-center justify-center text-white hover:bg-primary hover:border-primary transition-all duration-200 hover:scale-105 active:scale-95 shadow-sm"
+                            >
+                                <span className="material-symbols-rounded text-base">arrow_forward</span>
+                            </button>
+                        </div>
+                    </motion.div>
 
                     {/* Right Column - Sticky CTA Card */}
-                    <div className="w-full lg:w-[280px] 2xl:w-[340px] flex-shrink-0 flex flex-col">
-                        <div className="h-full">
-                            <motion.div
-                                initial={{ opacity: 0, y: 20 }}
-                                whileInView={{ opacity: 1, y: 0 }}
-                                viewport={{ once: true }}
-                                className="bg-white dark:bg-neutral-950 rounded-2xl md:rounded-3xl p-6 md:p-7 text-center relative overflow-hidden border border-slate-200/90 dark:border-white/[0.1] shadow-[0_2px_12px_rgba(0,0,0,0.04)] h-full flex flex-col items-center justify-center gap-5"
-                            >
-                                <div className="flex flex-col items-center gap-3 relative z-10 w-full">
-                                    <div className="w-12 h-12 md:w-14 md:h-14 rounded-full overflow-hidden border-2 border-slate-200 bg-slate-50 shadow-inner">
-                                        <img
-                                            src="https://api.dicebear.com/7.x/avataaars/svg?seed=Felix"
-                                            alt="Avatar"
-                                            className="w-full h-full object-cover"
-                                        />
-                                    </div>
-                                    <h3 className="text-lg md:text-xl font-display font-bold leading-tight text-slate-900 dark:text-white">
-                                        Book a 15-min call
-                                    </h3>
-                                </div>
-
-                                <div className="w-full flex flex-col items-center gap-4 relative z-10">
-                                    <Link
-                                        to="/contact"
-                                        className="inline-flex items-center justify-between gap-2 bg-slate-950 text-white hover:bg-slate-800 font-medium text-xs sm:text-sm pl-4 pr-1.5 py-1.5 rounded-xl transition-all group w-full shadow-sm active:scale-95"
-                                    >
-                                        <span>Book a Call</span>
-                                        <div className="w-6 h-6 bg-white rounded-lg flex items-center justify-center text-black">
-                                            <span className="material-symbols-rounded text-sm group-hover:rotate-45 transition-transform duration-300">arrow_outward</span>
-                                        </div>
-                                    </Link>
-
-                                    <div className="flex flex-col items-center gap-0.5">
-                                        <p className="text-slate-500 text-xs font-semibold uppercase tracking-wider">Prefer to Email?</p>
-                                        <a
-                                            href="mailto:mindtrixmediaindia@gmail.com"
-                                            className="text-slate-800 hover:text-primary transition-colors text-sm font-semibold border-b border-slate-200"
-                                        >
-                                            mindtrixmediaindia@gmail.com
-                                        </a>
-                                    </div>
-                                </div>
-
-                                <div className="flex flex-wrap justify-center gap-1.5 relative z-10 w-full">
-                                    {['Web Development', 'E-commerce', 'CRM Systems', 'Business Automation'].map((tag, i) => (
-                                        <span
-                                            key={i}
-                                            className="px-2.5 py-1 rounded-lg bg-slate-50 border border-slate-200 text-xs font-semibold text-slate-700 hover:bg-slate-100 transition-colors cursor-default whitespace-nowrap"
-                                        >
-                                            {tag}
-                                        </span>
-                                    ))}
-                                </div>
-
-                                {/* Background Effects */}
-                                <div className="absolute top-0 right-0 w-80 h-80 bg-primary/5 blur-[100px] rounded-full pointer-events-none"></div>
-                                <div className="absolute bottom-0 left-0 w-80 h-80 bg-primary/5 blur-[100px] rounded-full pointer-events-none"></div>
-                            </motion.div>
+                    <motion.div
+                        initial={{ opacity: 0, y: 20 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: true }}
+                        className="w-full lg:w-[280px] 2xl:w-[340px] flex-shrink-0 bg-white dark:bg-neutral-950 rounded-2xl md:rounded-3xl p-6 md:p-7 text-center relative overflow-hidden border border-slate-200/90 dark:border-white/[0.1] shadow-[0_2px_12px_rgba(0,0,0,0.04)] flex flex-col items-center justify-center gap-5"
+                    >
+                        <div className="w-12 h-12 md:w-14 md:h-14 rounded-full overflow-hidden border-2 border-slate-200 bg-white p-1.5 shadow-inner flex items-center justify-center relative z-10">
+                            <img
+                                src={mindtrixLogo}
+                                alt="Mindtrix Media"
+                                className="w-full h-full object-contain"
+                            />
                         </div>
-                    </div>
+                        <h3 className="text-lg md:text-xl font-display font-bold leading-tight text-slate-900 dark:text-white relative z-10 -mt-2">
+                            Book a 15-min call
+                        </h3>
+
+                        <div className="w-full relative z-10">
+                            <ActionButton to="/contact" fullWidth>
+                                Book a Call
+                            </ActionButton>
+                        </div>
+
+                        <div className="flex flex-col items-center gap-0.5 relative z-10">
+                            <p className="text-slate-500 text-xs font-semibold uppercase tracking-wider">Prefer to Email?</p>
+                            <a
+                                href="mailto:mindtrixmediaindia@gmail.com"
+                                className="text-slate-800 hover:text-primary transition-colors text-sm font-semibold border-b border-slate-200"
+                            >
+                                mindtrixmediaindia@gmail.com
+                            </a>
+                        </div>
+
+                        <div className="flex flex-wrap justify-center gap-1.5 relative z-10 w-full">
+                            {['Web Development', 'E-commerce', 'CRM Systems', 'Business Automation'].map((tag, i) => (
+                                <span
+                                    key={i}
+                                    className="px-2.5 py-1 rounded-lg bg-slate-50 border border-slate-200 text-xs font-semibold text-slate-700 hover:bg-slate-100 transition-colors cursor-default whitespace-nowrap"
+                                >
+                                    {tag}
+                                </span>
+                            ))}
+                        </div>
+
+                        {/* Background Effects */}
+                        <div className="absolute top-0 right-0 w-80 h-80 bg-primary/5 blur-[100px] rounded-full pointer-events-none" />
+                        <div className="absolute bottom-0 left-0 w-80 h-80 bg-primary/5 blur-[100px] rounded-full pointer-events-none" />
+                    </motion.div>
                 </div>
             </div>
         </section >
