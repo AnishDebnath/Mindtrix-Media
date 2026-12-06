@@ -234,12 +234,24 @@ const ProductDetail: React.FC = () => {
                                     onClick={() => navigate(`/clients/${p.id}`)}
                                     className="relative aspect-video rounded-xl md:rounded-2xl overflow-hidden bg-slate-100 mb-3 border border-slate-100 dark:border-slate-800 cursor-pointer"
                                 >
-                                    <img
-                                        src={p.image}
-                                        alt={p.title}
-                                        loading="lazy"
-                                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-90 group-hover:opacity-100"
-                                    />
+                                    {/\.mp4(\?.*)?$/i.test(p.image || '') ? (
+                                        <video
+                                            src={p.image}
+                                            autoPlay
+                                            loop
+                                            muted
+                                            playsInline
+                                            preload="auto"
+                                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-90 group-hover:opacity-100"
+                                        />
+                                    ) : (
+                                        <img
+                                            src={p.image}
+                                            alt={p.title}
+                                            loading="lazy"
+                                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-90 group-hover:opacity-100"
+                                        />
+                                    )}
                                 </div>
 
                                 <div className="px-2 flex justify-between items-end gap-3">
