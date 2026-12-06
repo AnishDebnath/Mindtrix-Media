@@ -77,12 +77,24 @@ const FeaturedProducts: React.FC<FeaturedProductsProps> = ({ projectIds }) => {
                             >
                                 {/* Image Frame */}
                                 <div className="relative aspect-video rounded-xl md:rounded-2xl overflow-hidden bg-slate-100 mb-2.5 md:mb-3 border border-slate-100 dark:border-white/[0.06]">
-                                    <img
-                                        src={product.image}
-                                        alt={product.title}
-                                        loading="lazy"
-                                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-90 group-hover:opacity-100"
-                                    />
+                                    {/\.mp4(\?.*)?$/i.test(product.image || '') ? (
+                                        <video
+                                            src={product.image}
+                                            autoPlay
+                                            loop
+                                            muted
+                                            playsInline
+                                            preload="auto"
+                                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-90 group-hover:opacity-100"
+                                        />
+                                    ) : (
+                                        <img
+                                            src={product.image}
+                                            alt={product.title}
+                                            loading="lazy"
+                                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-90 group-hover:opacity-100"
+                                        />
+                                    )}
                                 </div>
 
                                 {/* Info Area */}

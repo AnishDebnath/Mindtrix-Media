@@ -23,7 +23,7 @@ export interface ProductsProps {
 const featuredProducts: ProductCardItem[] = [
     {
         id: 'rentalone',
-        title: 'RentAlone',
+        title: 'RentalOne',
         category: 'erp',
         logo: rentaloneLogo,
         path: '/product/rentalone-rental-management-software'
