@@ -1,4 +1,4 @@
-import { THEME } from '../theme';
+import { THEME } from '../theme.js';
 
 export interface ContactConfirmationData {
     fullName: string;
