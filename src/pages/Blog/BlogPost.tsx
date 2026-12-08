@@ -120,7 +120,7 @@ const BlogPost: React.FC = () => {
                     style={{ scale: heroScale, opacity: heroOpacity }}
                     className="aspect-video w-full rounded-[1.5rem] overflow-hidden shadow-2xl mb-16 md:mb-24 ring-1 ring-slate-900/5 dark:ring-white/10"
                 >
-                    <img src={article.img} alt={article.title} className="w-full h-full object-cover will-change-transform" />
+                    <img src={article.img} alt={article.title} loading="lazy" className="w-full h-full object-cover will-change-transform" />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent pointer-events-none" />
                 </motion.div>
 
@@ -136,7 +136,7 @@ const BlogPost: React.FC = () => {
                                     viewport={{ once: true, margin: '-100px' }}
                                     className="w-full rounded-[1.2rem] overflow-hidden shadow-2xl ring-1 ring-slate-900/5 dark:ring-white/10"
                                 >
-                                    <img src={block.src} alt={block.alt} className="w-full h-auto" />
+                                    <img src={block.src} alt={block.alt} loading="lazy" className="w-full h-auto" />
                                 </motion.div>
                             );
                         }

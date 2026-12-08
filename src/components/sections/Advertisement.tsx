@@ -223,6 +223,7 @@ const Advertisement: React.FC = () => {
                                                 <img
                                                     src={slide.image}
                                                     alt={slide.tagLabel}
+                                                    loading="lazy"
                                                     className={`w-full h-full object-cover object-top brightness-95 dark:brightness-85 transition-transform duration-700 ease-out ${
                                                         isFront ? 'group-hover/card:scale-105' : ''
                                                     }`}

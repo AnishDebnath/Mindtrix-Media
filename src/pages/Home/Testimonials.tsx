@@ -99,6 +99,7 @@ const Testimonials: React.FC = () => {
                                 <img
                                     src={featuredTestimonial.image}
                                     alt={featuredTestimonial.name}
+                                    loading="lazy"
                                     className="absolute inset-0 w-full h-full object-cover blur-[1.5px] scale-[1.01]"
                                 />
                                 <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-transparent" />
@@ -175,6 +176,7 @@ const Testimonials: React.FC = () => {
                             <img
                                 src={mindtrixLogo}
                                 alt="Mindtrix Media"
+                                loading="lazy"
                                 className="w-full h-full object-contain"
                             />
                         </div>

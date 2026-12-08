@@ -79,7 +79,7 @@ const CTA: React.FC = () => {
 
                             <div className="flex items-center gap-3 mb-5 relative">
                                 <div className="flex items-center gap-2">
-                                    <img src={logo} className="w-8 h-8 rounded-full border border-slate-200 object-cover bg-white p-1 shadow-sm" alt="Mindtrix Media" />
+                                    <img src={logo} loading="lazy" className="w-8 h-8 rounded-full border border-slate-200 object-cover bg-white p-1 shadow-sm" alt="Mindtrix Media" />
                                     <span className="text-slate-400 font-bold">+</span>
                                     <div className="w-8 h-8 rounded-full border border-slate-200 bg-slate-100 flex items-center justify-center text-slate-800 text-[10px] font-bold shadow-sm">You</div>
                                 </div>

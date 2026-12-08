@@ -135,6 +135,7 @@ const AboutValues: React.FC = () => {
                             <img
                                 src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=800&q=80"
                                 alt="Strategy"
+                                loading="lazy"
                                 className="w-full h-full object-cover opacity-70 group-hover:scale-105 group-hover:opacity-80 transition-all duration-700"
                             />
                             <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />

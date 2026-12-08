@@ -148,7 +148,7 @@ const ContactInfo: React.FC = () => {
                             }}
                             className="relative rounded-full border-2 border-[#FAFAFA] dark:border-slate-900 overflow-hidden w-8 h-8 shadow-sm"
                         >
-                            <img className="w-full h-full object-cover" src={src} alt="Client" />
+                            <img loading="lazy" className="w-full h-full object-cover" src={src} alt="Client" />
                         </motion.div>
                     ))}
                 </div>

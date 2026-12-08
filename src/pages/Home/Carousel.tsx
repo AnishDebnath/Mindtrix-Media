@@ -579,7 +579,6 @@ const Carousel: React.FC<CarouselProps> = ({ windowWidth }) => {
                                             <MediaPreview
                                                 src={item.img}
                                                 alt={item.title}
-                                                loading="eager"
                                                 className="w-full h-full object-cover transform group-hover/image:scale-105 transition-transform duration-700 ease-out pointer-events-none"
                                             />
                                         </div>

@@ -15,7 +15,7 @@ const MediaPreview: React.FC<MediaPreviewProps> = ({
     src,
     alt,
     className = 'w-full h-full object-cover',
-    preload = 'auto',
+    preload = 'none',
     loading = 'lazy',
 }) => {
     if (isVideoAsset(src)) {

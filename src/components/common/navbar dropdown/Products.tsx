@@ -224,7 +224,6 @@ export const Products: React.FC<ProductsProps> = ({ onClose, isMobile = false })
                                         <MediaPreview
                                             src={product.logo}
                                             alt={product.title}
-                                            loading="eager"
                                             className={
                                                 isVideoAsset(product.logo)
                                                     ? 'w-full h-full object-cover group-hover:scale-105 transition-transform duration-300'

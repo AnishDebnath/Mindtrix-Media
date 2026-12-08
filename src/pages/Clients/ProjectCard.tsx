@@ -60,7 +60,7 @@ const ProjectCard: React.FC<ProductCardProps> = ({ product, index }) => {
                         {/* Category/Client Label */}
                         <div className="flex items-center gap-2.5 mb-2">
                             {(product as any).logo && (
-                                <img src={(product as any).logo} alt={product.client} className="h-6 w-auto object-contain" />
+                                <img src={(product as any).logo} alt={product.client} loading="lazy" className="h-6 w-auto object-contain" />
                             )}
                             <span className="text-xs font-bold text-primary uppercase tracking-wider">
                                 {product.client}

@@ -70,6 +70,7 @@ const BrandShowcase: React.FC = () => {
                             <img
                                 src={brand.image}
                                 alt={brand.name}
+                                loading="lazy"
                                 draggable={false}
                                 className="h-7 md:h-9 2xl:h-10 max-w-[110px] md:max-w-[130px] 2xl:max-w-[150px] w-auto object-contain opacity-75 hover:opacity-100 transition-all duration-200 pointer-events-none"
                             />
