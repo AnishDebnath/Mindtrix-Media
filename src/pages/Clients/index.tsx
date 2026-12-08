@@ -32,16 +32,16 @@ const ProductPage: React.FC = () => {
     };
 
     useSEO({
-        title: 'Clients & Case Studies | Engineered Projects â€” Mindtrix Media',
-        description: 'Explore Mindtrix Media\'s portfolio of real client case studies and custom-built digital solutions â€” from e-commerce stores to ERP and CRM systems.',
+        title: 'Clients & Case Studies | Engineered Projects — Mindtrix Media',
+        description: 'Explore Mindtrix Media\'s portfolio of real client case studies and custom-built digital solutions — from e-commerce stores to ERP and CRM systems.',
         keywords: 'Mindtrix clients, client case studies, custom website portfolio, web design portfolio, e-commerce templates, corporate website design',
         canonicalPath: '/clients',
         ogTitle: 'Clients & Case Studies | Mindtrix Media',
-        ogDescription: 'Real-world digital platforms and systems weâ€™ve engineered for industry leaders worldwide.',
+        ogDescription: 'Real-world digital platforms and systems we’ve engineered for industry leaders worldwide.',
         structuredData: {
             '@context': 'https://schema.org',
             '@type': 'CollectionPage',
-            name: 'Clients & Case Studies â€” Mindtrix Media',
+            name: 'Clients & Case Studies — Mindtrix Media',
             url: 'https://mindtrixmedia.com/clients',
             description: 'A showcase of client transformations and custom digital solutions built by Mindtrix Media.',
             publisher: { '@type': 'Organization', name: 'Mindtrix Media', url: 'https://mindtrixmedia.com' },

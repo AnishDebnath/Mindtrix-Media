@@ -57,7 +57,7 @@ const ServiceCard: React.FC<ServiceCardProps> = ({ service, index }) => {
                                                 <div className="w-1 h-1 rounded-full bg-[#0d0d18] border border-neutral-800" />
                                             </div>
                                             <div className="flex items-center gap-0.5 text-[8px]">
-                                                <span>ðŸ“¶</span>
+                                                <span>📶</span>
                                                 <div className="w-3 h-1.5 border border-neutral-800 rounded-[2px] p-[1px] flex items-center">
                                                     <div className="h-full w-full bg-neutral-900 rounded-[1px]" />
                                                 </div>

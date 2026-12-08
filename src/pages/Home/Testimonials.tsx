@@ -109,7 +109,7 @@ const Testimonials: React.FC = () => {
                                         transition={{ duration: 0.4, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
                                         className="text-sm md:text-base font-normal text-white leading-relaxed"
                                     >
-                                        â€œ{featuredTestimonial.text}â€
+                                        “{featuredTestimonial.text}”
                                     </motion.blockquote>
                                     <motion.div
                                         initial={{ opacity: 0, y: 10 }}

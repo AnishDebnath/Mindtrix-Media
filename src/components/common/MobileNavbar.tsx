@@ -210,7 +210,7 @@ const MobileNavbar: React.FC<MobileNavbarProps> = ({ darkMode = false }) => {
                             animate={{ opacity: 1, y: 0, scale: 1 }}
                             exit={{ opacity: 0, y: 10, scale: 0.98 }}
                             transition={{ duration: 0.2, ease: [0.16, 1, 0.3, 1] }}
-                            className="fixed bottom-[5.5rem] inset-x-3 sm:inset-x-8 max-w-md mx-auto z-[985] bg-white dark:bg-[#0A0A0A] rounded-2xl border border-slate-200 dark:border-white/10 shadow-[0_16px_45px_rgba(0,0,0,0.2)] dark:shadow-[0_16px_45px_rgba(0,0,0,0.85)] max-h-[calc(100vh-9.5rem)] overflow-y-auto p-3.5"
+                            className="fixed bottom-[5.5rem] inset-x-3 sm:inset-x-8 max-w-md mx-auto z-[985] bg-white dark:bg-[#0A0A0A] rounded-2xl border border-slate-200 dark:border-white/10 shadow-[0_16px_45px_rgba(0,0,0,0.2)] dark:shadow-[0_16px_45px_rgba(0,0,0,0.85)] max-h-[68vh] flex flex-col overflow-hidden p-3.5"
                         >
                             <div className="flex items-center justify-between pb-2.5 mb-2.5 border-b border-slate-100 dark:border-white/10 px-0.5">
                                 <div className="flex items-center gap-2 min-w-0">
@@ -241,7 +241,7 @@ const MobileNavbar: React.FC<MobileNavbarProps> = ({ darkMode = false }) => {
                                 </button>
                             </div>
 
-                            <div className="w-full">
+                            <div className="w-full min-h-0 flex-1 overflow-y-auto">
                                 {activeDropdown === 'Products' && (
                                     <Products onClose={() => setActiveDropdown(null)} isMobile={true} />
                                 )}

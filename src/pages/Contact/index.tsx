@@ -13,7 +13,7 @@ const ContactPage: React.FC = () => {
         description: 'Get in touch with Mindtrix Media. Tell us about your project and we\'ll get back to you within 24 hours. Website development, CRM, ERP & e-commerce enquiries welcome.',
         keywords: 'contact Mindtrix Media, hire web developer, web development enquiry, software development contact, get a website quote, start a project',
         canonicalPath: '/contact',
-        ogTitle: 'Contact Us â€” Start Your Project | Mindtrix Media',
+        ogTitle: 'Contact Us — Start Your Project | Mindtrix Media',
         ogDescription: 'Ready to build something great? Tell us about your project and get a response within 24 hours. Website, CRM, ERP & e-commerce development.',
         structuredData: {
             '@context': 'https://schema.org',

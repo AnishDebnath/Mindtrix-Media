@@ -91,7 +91,7 @@ const ProjectDetailContent: React.FC<ProjectDetailContentProps> = ({
                                 viewport={{ once: true, margin: "-100px" }}
                                 className={`aspect-video w-full rounded-[1.2rem] overflow-hidden shadow-2xl ring-1 ring-slate-900/5 dark:ring-white/10 ${block.className}`}
                             >
-                                <img src={block.src} alt={block.alt} loading="lazy" className="w-full h-full object-cover" />
+                                <img src={block.src} alt={block.alt || `${client} project preview`} loading="lazy" className="w-full h-full object-cover" />
                             </motion.div>
                         );
                     } else if (block.type === 'grid') {
@@ -99,7 +99,7 @@ const ProjectDetailContent: React.FC<ProjectDetailContentProps> = ({
                             <div key={index} className="grid md:grid-cols-2 gap-6 md:gap-8">
                                 {block.images.map((img: any, i: number) => {
                                     const imgSrc = typeof img === 'string' ? img : img.src;
-                                    const imgAlt = typeof img === 'string' ? '' : (img.alt || '');
+                                    const imgAlt = typeof img === 'string' ? `${client} project showcase ${i + 1}` : (img.alt || `${client} project showcase ${i + 1}`);
                                     return (
                                         <motion.div
                                             key={i}

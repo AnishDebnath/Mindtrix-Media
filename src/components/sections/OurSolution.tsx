@@ -32,7 +32,7 @@ const OurSolution: React.FC = () => {
         "A trusted agency with a clear, proven process.",
         "A custom CRM that organizes your clients and sales.",
         "An ERP system that connects all your operations.",
-        "A free prototype first â€” so you see it before we build it."
+        "A free prototype first — so you see it before we build it."
     ];
 
     return (
@@ -69,7 +69,7 @@ const OurSolution: React.FC = () => {
                         className="flex flex-col items-center gap-6"
                     >
                         <p className="text-xs sm:text-sm text-slate-600 dark:text-neutral-400 max-w-xl mx-auto leading-relaxed font-normal">
-                            Real challenges businesses face â€” and how Mindtrix Media solves them.
+                            Real challenges businesses face — and how Mindtrix Media solves them.
                         </p>
 
                         <div className="flex items-center gap-3 bg-white dark:bg-neutral-900/60 px-4 py-2 rounded-xl border border-slate-300 dark:border-white/[0.1] shadow-sm backdrop-blur-md mt-2">

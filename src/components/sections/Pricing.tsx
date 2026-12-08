@@ -23,17 +23,17 @@ const onePagerFeatures = [
     'Single high-converting landing page',
     'Custom design + React / Node / Tailwind build',
     '2 revision rounds',
-    'Delivered in 1â€“2 weeks',
+    'Delivered in 1–2 weeks',
     'SEO, hosting & deployment handled',
     '24-hour support on a private channel',
     'Add-on: Extra pages available',
 ];
 
 const companySiteFeatures = [
-    { text: 'Multiple pages', tag: '3â€“5 pages' },
+    { text: 'Multiple pages', tag: '3–5 pages' },
     { text: 'CMS integration + blog template' },
     { text: '3 revision rounds' },
-    { text: 'Delivered in 3â€“4 weeks' },
+    { text: 'Delivered in 3–4 weeks' },
     { text: 'Add-on: Extra pages available' },
 ];
 

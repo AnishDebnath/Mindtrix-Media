@@ -180,7 +180,7 @@ export const Products: React.FC<ProductsProps> = ({ onClose, isMobile = false })
                     ))}
                 </motion.div>
 
-                <motion.div variants={itemVariants} className={`grid ${isMobile ? 'grid-cols-1 gap-2.5' : 'grid-cols-3 gap-2 sm:gap-3'} mb-3.5`}>
+                <motion.div variants={itemVariants} className={`grid ${isMobile ? 'grid-cols-1 gap-2.5 max-h-[34vh] overflow-y-auto pr-1' : 'grid-cols-3 gap-2 sm:gap-3'} mb-3.5`}>
                     <AnimatePresence mode="popLayout">
                         {filteredProducts.map((product) => (
                             <motion.div
@@ -198,7 +198,7 @@ export const Products: React.FC<ProductsProps> = ({ onClose, isMobile = false })
                                     onClick={onClose}
                                     className="group flex flex-col items-center cursor-pointer"
                                 >
-                                    <div className={`relative w-full ${isMobile ? 'h-24' : 'h-20 sm:h-24 md:h-28'} rounded-xl bg-[#F8FAFC] dark:bg-black border border-slate-200 dark:border-white/10 group-hover:border-primary/50 group-hover:shadow-sm transition-all duration-300 ${isVideoAsset(product.logo) ? '' : 'p-2 sm:p-3'} flex items-center justify-center overflow-hidden`}>
+                                    <div className={`relative w-full ${isMobile ? 'aspect-video' : 'h-20 sm:h-24 md:h-28'} rounded-xl bg-[#F8FAFC] dark:bg-black border border-slate-200 dark:border-white/10 group-hover:border-primary/50 group-hover:shadow-sm transition-all duration-300 ${isVideoAsset(product.logo) ? '' : 'p-2 sm:p-3'} flex items-center justify-center overflow-hidden`}>
                                         <div className="absolute top-0 left-0 w-20 h-20 overflow-hidden pointer-events-none z-10 rounded-tl-xl">
                                             <div
                                                 style={{
@@ -221,7 +221,7 @@ export const Products: React.FC<ProductsProps> = ({ onClose, isMobile = false })
                                             className={
                                                 isVideoAsset(product.logo)
                                                     ? 'w-full h-full object-cover group-hover:scale-105 transition-transform duration-300'
-                                                    : 'max-h-9 sm:max-h-12 max-w-[85%] object-contain filter group-hover:scale-105 transition-transform duration-300'
+                                                    : `${isMobile ? 'max-h-14 max-w-[75%]' : 'max-h-9 sm:max-h-12 max-w-[85%]'} object-contain filter group-hover:scale-105 transition-transform duration-300`
                                             }
                                         />
                                     </div>

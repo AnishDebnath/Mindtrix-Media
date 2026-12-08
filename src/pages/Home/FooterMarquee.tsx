@@ -18,9 +18,9 @@ const MarqueeProduct: React.FC = () => {
                         {[...Array(12)].map((_, i) => (
                             <div key={i} className="flex items-center gap-8 md:gap-12">
                                 <span className="text-4xl sm:text-6xl md:text-7xl 2xl:text-8xl font-black text-slate-950 dark:text-white tracking-tight select-none">
-                                    Letâ€™s build together.
+                                    Let’s build together.
                                 </span>
-                                <span className="text-2xl sm:text-3xl md:text-5xl text-primary">âœ¦</span>
+                                <span className="text-2xl sm:text-3xl md:text-5xl text-primary">✦</span>
                             </div>
                         ))}
                     </motion.div>
@@ -36,9 +36,9 @@ const MarqueeProduct: React.FC = () => {
                         {[...Array(12)].map((_, i) => (
                             <div key={i} className="flex items-center gap-8 md:gap-12">
                                 <span className="text-4xl sm:text-6xl md:text-7xl 2xl:text-8xl font-black text-slate-950 dark:text-white tracking-tight select-none">
-                                    Letâ€™s build together.
+                                    Let’s build together.
                                 </span>
-                                <span className="text-2xl sm:text-3xl md:text-5xl text-secondary">âœ¦</span>
+                                <span className="text-2xl sm:text-3xl md:text-5xl text-secondary">✦</span>
                             </div>
                         ))}
                     </motion.div>

@@ -80,7 +80,7 @@ const AboutValues: React.FC = () => {
                                     Our Mission
                                 </h3>
                                 <p className="text-slate-600 dark:text-slate-400 text-xs sm:text-sm leading-relaxed">
-                                    To help businesses worldwide automate their operations, manage their customers, and scale efficiently through custom-built software systems â€” CRM platforms, ERP solutions, SaaS products, and digital infrastructure that actually fits how they work.
+                                    To help businesses worldwide automate their operations, manage their customers, and scale efficiently through custom-built software systems — CRM platforms, ERP solutions, SaaS products, and digital infrastructure that actually fits how they work.
                                 </p>
                             </div>
                         </div>
@@ -109,7 +109,7 @@ const AboutValues: React.FC = () => {
                                 Our Vision
                             </h3>
                             <p className="text-slate-600 dark:text-slate-400 text-xs sm:text-sm leading-relaxed">
-                                To be the world's most trusted custom software development agency â€” where every business, regardless of size or location, can access the same calibre of digital systems used by the world's leading enterprises.
+                                To be the world's most trusted custom software development agency — where every business, regardless of size or location, can access the same calibre of digital systems used by the world's leading enterprises.
                             </p>
                         </div>
                     </motion.div>
@@ -130,7 +130,7 @@ const AboutValues: React.FC = () => {
                         <div className="h-36 sm:h-40 bg-gradient-to-br from-slate-100 to-slate-200 dark:from-slate-800 dark:to-slate-900 relative overflow-hidden z-20">
                             <img
                                 src={approachImg}
-                                alt="Strategy"
+                                alt="Mindtrix Media strategy and approach"
                                 loading="lazy"
                                 className="w-full h-full object-cover opacity-70 group-hover:scale-105 group-hover:opacity-80 transition-all duration-700"
                             />
@@ -183,7 +183,7 @@ const AboutValues: React.FC = () => {
                                     Our Culture
                                 </h3>
                                 <p className="text-slate-600 dark:text-slate-400 text-xs sm:text-sm leading-relaxed mb-4">
-                                    A results-driven team of engineers, designers, and strategists who are deeply invested in the long-term success of every business we serve. We don't just build software â€” we build systems that help companies grow.
+                                    A results-driven team of engineers, designers, and strategists who are deeply invested in the long-term success of every business we serve. We don't just build software — we build systems that help companies grow.
                                 </p>
                             </div>
                             <div className="flex gap-2 flex-wrap">

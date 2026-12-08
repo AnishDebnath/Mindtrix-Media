@@ -52,7 +52,7 @@ const BlogPost: React.FC = () => {
                 },
             }
             : {
-                title: 'Article Not Found â€” Mindtrix Media Blog',
+                title: 'Article Not Found — Mindtrix Media Blog',
                 description: 'The article you are looking for could not be found.',
                 canonicalPath: '/blog',
             }
@@ -133,7 +133,7 @@ const BlogPost: React.FC = () => {
                                     viewport={{ once: true, margin: '-100px' }}
                                     className="w-full rounded-[1.2rem] overflow-hidden shadow-2xl ring-1 ring-slate-900/5 dark:ring-white/10"
                                 >
-                                    <img src={block.src} alt={block.alt} loading="lazy" className="w-full h-auto" />
+                                    <img src={block.src} alt={block.alt || article.title} loading="lazy" className="w-full h-auto" />
                                 </motion.div>
                             );
                         }

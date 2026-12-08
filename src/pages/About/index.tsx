@@ -13,11 +13,11 @@ const CTA = lazy(() => import('../../components/sections/CTA'));
 
 const AboutPage: React.FC = () => {
     useSEO({
-        title: 'About Mindtrix Media | Web & Software Development Agency â€” Kolkata, India',
-        description: 'Meet the team behind Mindtrix Media â€” a website and software development agency based in Kolkata, India. We build CRM, ERP, e-commerce & SaaS solutions for businesses worldwide.',
+        title: 'About Mindtrix Media | Web & Software Development Agency — Kolkata, India',
+        description: 'Meet the team behind Mindtrix Media — a website and software development agency based in Kolkata, India. We build CRM, ERP, e-commerce & SaaS solutions for businesses worldwide.',
         keywords: 'about Mindtrix Media, web development agency Kolkata, software development team India, digital agency about us, CRM ERP development agency',
         canonicalPath: '/about',
-        ogTitle: 'About Mindtrix Media â€” Our Mission, Vision & Team',
+        ogTitle: 'About Mindtrix Media — Our Mission, Vision & Team',
         ogDescription: 'We are a Kolkata-based digital agency building professional websites, CRM, ERP & SaaS products for companies worldwide. Learn our story and meet our team.',
         structuredData: {
             '@context': 'https://schema.org',

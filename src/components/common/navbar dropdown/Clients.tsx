@@ -114,6 +114,7 @@ export const Clients: React.FC<ClientsProps> = ({ onClose, isMobile = false }) =
                     </motion.div>
                 )}
 
+                <div className={isMobile ? 'max-h-[38vh] overflow-y-auto pr-1 mb-3.5' : ''}>
                 <motion.div variants={itemVariants} className="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-3 mb-3.5">
                     {featuredClients.map((client) => (
                         <motion.div key={client.id} whileHover={{ y: -3 }} whileTap={{ scale: 0.97 }} transition={{ duration: 0.2 }}>
@@ -122,12 +123,12 @@ export const Clients: React.FC<ClientsProps> = ({ onClose, isMobile = false }) =
                                 onClick={onClose}
                                 className="group flex flex-col items-center cursor-pointer"
                             >
-                                <div className="relative w-full h-18 sm:h-24 md:h-28 rounded-xl bg-[#F8FAFC] dark:bg-black border border-slate-200 dark:border-white/10 group-hover:border-primary/50 group-hover:shadow-sm transition-all duration-300 p-2 sm:p-3 flex items-center justify-center overflow-hidden">
+                                <div className={`relative w-full ${isMobile ? 'aspect-video' : 'h-20 sm:h-24 md:h-28'} rounded-xl bg-[#F8FAFC] dark:bg-black border border-slate-200 dark:border-white/10 group-hover:border-primary/50 group-hover:shadow-sm transition-all duration-300 p-2 sm:p-3 flex items-center justify-center overflow-hidden`}>
                                     <img
                                         src={client.logo}
                                         alt={client.name}
                                         loading="lazy"
-                                        className="max-h-8 sm:max-h-12 max-w-[80%] object-contain filter group-hover:scale-105 transition-transform duration-300"
+                                        className={`${isMobile ? 'max-h-12 max-w-[75%]' : 'max-h-8 sm:max-h-12 max-w-[80%]'} object-contain filter group-hover:scale-105 transition-transform duration-300`}
                                     />
                                 </div>
 
@@ -145,7 +146,7 @@ export const Clients: React.FC<ClientsProps> = ({ onClose, isMobile = false }) =
                     </span>
                 </motion.div>
 
-                <motion.div variants={itemVariants} className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 sm:gap-x-6 sm:gap-y-0.5 mb-3.5">
+                <motion.div variants={itemVariants} className={`grid grid-cols-1 sm:grid-cols-2 gap-1.5 sm:gap-x-6 sm:gap-y-0.5 ${isMobile ? '' : 'mb-3.5'}`}>
                     {projectList.map((item) => (
                         <motion.div key={item.id} whileHover={{ x: 2 }} whileTap={{ scale: 0.99 }} transition={{ duration: 0.15 }}>
                             <Link
@@ -169,6 +170,7 @@ export const Clients: React.FC<ClientsProps> = ({ onClose, isMobile = false }) =
                         </motion.div>
                     ))}
                 </motion.div>
+                </div>
 
                 <motion.div variants={itemVariants}>
                     {isMobile ? (

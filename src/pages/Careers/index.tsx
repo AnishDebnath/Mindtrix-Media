@@ -13,7 +13,7 @@ const CareersPage: React.FC = () => {
         description: 'We\'re hiring a Freelance Sales Executive (Female) in Kolkata. Commission-based, 100% work from home, flexible hours. Apply now at Mindtrix Media.',
         keywords: 'sales executive job Kolkata, Mindtrix Media careers, freelancing jobs Kolkata, digital marketing sales job, work from home sales job',
         canonicalPath: '/careers',
-        ogTitle: 'Careers â€” Mindtrix Media',
+        ogTitle: 'Careers — Mindtrix Media',
         ogDescription: 'Join our team or get in touch about potential opportunities at Mindtrix Media.',
         structuredData: {
             '@context': 'https://schema.org',
@@ -26,7 +26,7 @@ const CareersPage: React.FC = () => {
                 address: { '@type': 'PostalAddress', addressLocality: 'Kolkata', addressCountry: 'IN' },
             },
             hiringOrganization: { '@type': 'Organization', name: 'Mindtrix Media', sameAs: 'https://www.mindtrixmedia.com' },
-            description: 'Mindtrix Media is hiring a Freelance Sales Executive (Female), based in Kolkata, work from home. Commission-based income with no earning cap. Promote custom websites, CRM, ERP and business automation solutions to businesses across Kolkata and India. Transparent direct hiring â€” no fees, no middlemen.',
+            description: 'Mindtrix Media is hiring a Freelance Sales Executive (Female), based in Kolkata, work from home. Commission-based income with no earning cap. Promote custom websites, CRM, ERP and business automation solutions to businesses across Kolkata and India. Transparent direct hiring — no fees, no middlemen.',
             email: SITE_CONTACT.email,
         },
     });

@@ -15,12 +15,12 @@ const ServicesPage: React.FC = () => {
     const [activeCategory, setActiveCategory] = useState<'Development' | 'Creative'>('Development');
 
     useSEO({
-        title: 'Our Services | Custom Web Design, CRM, ERP & E-commerce Development â€” Mindtrix Media',
+        title: 'Our Services | Custom Web Design, CRM, ERP & E-commerce Development — Mindtrix Media',
         description: 'Mindtrix Media offers custom website design, e-commerce development, CRM & ERP system development, SEO optimisation, and website maintenance for businesses worldwide.',
         keywords: 'web design services, custom CRM development services, ERP development services, ecommerce development services, SEO services, website maintenance, responsive web design services, SaaS development services',
         canonicalPath: '/services',
-        ogTitle: 'Services â€” Custom Web, CRM, ERP & E-commerce Development | Mindtrix Media',
-        ogDescription: 'From custom websites and e-commerce to CRM & ERP systems â€” explore how Mindtrix Media can transform your business digitally.',
+        ogTitle: 'Services — Custom Web, CRM, ERP & E-commerce Development | Mindtrix Media',
+        ogDescription: 'From custom websites and e-commerce to CRM & ERP systems — explore how Mindtrix Media can transform your business digitally.',
         structuredData: {
             '@context': 'https://schema.org',
             '@type': 'ItemList',

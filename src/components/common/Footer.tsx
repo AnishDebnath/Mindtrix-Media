@@ -152,7 +152,7 @@ const Footer: React.FC = () => {
                             <h1 className="text-[20vw] md:text-[18vw] lg:text-[16vw] 2xl:text-[14vw] font-black text-center text-slate-900/[0.07] dark:text-white/[0.05] leading-[0.75] tracking-tighter whitespace-nowrap font-display translate-y-[15%]">Mindtrix</h1>
                         </div>
                         <div className="relative z-10 text-center">
-                            <p className="text-slate-500 text-xs md:text-sm font-medium">Â© All Right Reserved by Mindtrix Media - 2025</p>
+                            <p className="text-slate-500 text-xs md:text-sm font-medium">© All Right Reserved by Mindtrix Media - 2025</p>
                         </div>
                     </div>
                 </div>

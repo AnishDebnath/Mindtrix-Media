@@ -20,11 +20,11 @@ const ProductDetail: React.FC = () => {
     useSEO(
         product
             ? {
-                title: (product as any).seo?.metaTitle || `${product.title.split(':')[0]} | Case Study â€” Mindtrix Media`,
+                title: (product as any).seo?.metaTitle || `${product.title.split(':')[0]} | Case Study — Mindtrix Media`,
                 description: (product as any).seo?.metaDescription || product.description,
                 keywords: (product as any).seo?.keywords?.join(', ') || `${product.title}, ${product.industry}, ${product.services.join(', ')}, Mindtrix Media case study`,
                 canonicalPath: `/product/${product.id}`,
-                ogTitle: (product as any).seo?.metaTitle || `${product.title.split(':')[0]} â€” Mindtrix Media Case Study`,
+                ogTitle: (product as any).seo?.metaTitle || `${product.title.split(':')[0]} — Mindtrix Media Case Study`,
                 ogDescription: (product as any).seo?.metaDescription || product.subtitle,
                 ogImage: product.image,
                 twitterImage: product.image,
@@ -41,7 +41,7 @@ const ProductDetail: React.FC = () => {
                 },
             }
             : {
-                title: 'Product Not Found â€” Mindtrix Media',
+                title: 'Product Not Found — Mindtrix Media',
                 description: 'The product you are looking for could not be found.',
                 canonicalPath: '/product',
             }

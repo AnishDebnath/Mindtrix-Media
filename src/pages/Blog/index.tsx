@@ -9,11 +9,11 @@ const CTA = lazy(() => import('../../components/sections/CTA'));
 
 const BlogPage: React.FC = () => {
     useSEO({
-        title: 'Blog | Web Development, CRM, ERP & Business Software Insights â€” Mindtrix Media',
+        title: 'Blog | Web Development, CRM, ERP & Business Software Insights — Mindtrix Media',
         description: 'Read expert articles on custom web development, CRM & ERP systems, e-commerce growth, business automation and software architecture from the Mindtrix Media team.',
         keywords: 'web development blog, CRM insights, ERP software articles, ecommerce SEO tips, business automation blog, software development articles, Mindtrix Media blog',
         canonicalPath: '/blog',
-        ogTitle: 'Blog â€” Insights on Web, CRM, ERP & Business Software | Mindtrix Media',
+        ogTitle: 'Blog — Insights on Web, CRM, ERP & Business Software | Mindtrix Media',
         ogDescription: 'Expert articles on website development, custom software, e-commerce growth and business automation. Stay ahead with Mindtrix Media.',
         structuredData: {
             '@context': 'https://schema.org',

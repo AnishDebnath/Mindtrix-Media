@@ -49,7 +49,7 @@ const CareerCard: React.FC<CareerCardProps> = ({ opening, index }) => {
                                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
                                 <span className="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
                             </span>
-                            <span className="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase tracking-wider">Hiring â€” Apply Now</span>
+                            <span className="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase tracking-wider">Hiring — Apply Now</span>
                         </div>
                         <div className="flex flex-col gap-3">
                             <a
@@ -74,7 +74,7 @@ const CareerCard: React.FC<CareerCardProps> = ({ opening, index }) => {
                     </div>
                     <div className="flex items-center gap-2 text-slate-500 dark:text-slate-400 text-[10px] uppercase tracking-widest">
                         <span className="material-symbols-rounded text-sm text-primary">verified</span>
-                        Direct hiring Â· No fees Â· No middlemen
+                        Direct hiring · No fees · No middlemen
                     </div>
                 </div>
             </div>
