@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import TitleIconCapsule from '../../components/ui/TitleIconCapsule';
+import approachImg from '@/assets/approach.png';
 
 const missionIcons = [
     { icon: 'rocket_launch', color: 'text-primary' },
@@ -133,7 +134,7 @@ const AboutValues: React.FC = () => {
                         <div className="absolute inset-0 bg-gradient-to-tr from-secondary/0 via-secondary/5 to-secondary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none z-0" />
                         <div className="h-36 sm:h-40 bg-gradient-to-br from-slate-100 to-slate-200 dark:from-slate-800 dark:to-slate-900 relative overflow-hidden z-20">
                             <img
-                                src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=800&q=80"
+                                src={approachImg}
                                 alt="Strategy"
                                 loading="lazy"
                                 className="w-full h-full object-cover opacity-70 group-hover:scale-105 group-hover:opacity-80 transition-all duration-700"

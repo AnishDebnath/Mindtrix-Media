@@ -1,5 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
+import aboutImg from '@/assets/about.png';
 
 const AboutHeroImage: React.FC = () => {
     return (
@@ -14,14 +15,11 @@ const AboutHeroImage: React.FC = () => {
                 className="relative rounded-2xl md:rounded-3xl overflow-hidden aspect-[16/9] md:aspect-[21/9] shadow-xl border border-slate-200/80 dark:border-white/10"
             >
                 <img
-                    src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=2000&q=80"
-                    alt="Team working"
+                    src={aboutImg}
+                    alt="Mindtrix Media team"
                     loading="lazy"
                     className="w-full h-full object-cover"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent"></div>
-
-                {/* Optional: Add back a smaller cap badge if needed, but keeping it clean for now as user commented it out */}
             </motion.div>
         </div>
     );
