@@ -1,3 +1,8 @@
+export const SITE_URLS = {
+    main: 'https://mindtrixmedia.com',
+    creative: 'https://creative.mindtrixmedia.com',
+} as const;
+
 export const SITE_CONTACT = {
     email: 'mindtrixmediaindia@gmail.com',
     mailto: 'mailto:mindtrixmediaindia@gmail.com',

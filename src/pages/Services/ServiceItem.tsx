@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import ActionButton from '@/components/ui/ActionButton';
 import MediaPreview from '@/components/ui/MediaPreview';
+import { SITE_URLS } from '@/constants/site';
 
 interface ServiceItemProps {
     service: {
@@ -123,7 +124,7 @@ const ServiceItem: React.FC<ServiceItemProps> = ({ service, index }) => {
                             {service.isCreative ? (
                                 <>
                                     <ActionButton
-                                        href="https://creative.mindtrixmedia.com/contact"
+                                        href={`${SITE_URLS.creative}/contact`}
                                         target="_blank"
                                         rel="noopener noreferrer"
                                         className="h-10"
@@ -132,7 +133,7 @@ const ServiceItem: React.FC<ServiceItemProps> = ({ service, index }) => {
                                     </ActionButton>
 
                                     <a
-                                        href="https://creative.mindtrixmedia.com/videos"
+                                        href={`${SITE_URLS.creative}/videos`}
                                         target="_blank"
                                         rel="noopener noreferrer"
                                         className="inline-flex items-center justify-center gap-2 h-10 px-5 rounded-xl text-xs sm:text-sm font-semibold text-slate-800 hover:text-slate-950 dark:text-neutral-200 dark:hover:text-white bg-white hover:bg-slate-50 dark:bg-neutral-900/60 dark:hover:bg-neutral-800 border border-slate-300 dark:border-white/[0.1] shadow-sm backdrop-blur-md transition-all active:scale-95"

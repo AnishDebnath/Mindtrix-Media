@@ -1,4 +1,5 @@
 import React from 'react';
+import { SITE_URLS } from '@/constants/site';
 import { Link } from 'react-router-dom';
 import { motion, Variants } from 'framer-motion';
 
@@ -33,7 +34,7 @@ const mobileExtraLinks: MoreLinkItem[] = [
     {
         title: 'Creative Studio',
         icon: 'palette',
-        path: 'https://creative.mindtrixmedia.com/',
+        path: SITE_URLS.creative,
         isExternal: true,
         badge: 'New',
     },

@@ -54,7 +54,7 @@ const Process: React.FC = () => {
                     >
                         <div className="aspect-[16/10] relative mb-3 bg-slate-50 dark:bg-black rounded-xl md:rounded-2xl border border-slate-100 dark:border-white/[0.06] overflow-hidden shrink-0 mx-auto w-full">
                             <span className="absolute top-3 left-3 z-30 text-xs font-mono font-bold text-primary bg-white/95 dark:bg-neutral-900/90 backdrop-blur-md px-2.5 py-1 rounded-lg border border-muted-slate/40 shadow-sm">01</span>
-                            <MediaPreview src={dropRequirementVid} alt="Drop Your Requirement" preload="metadata" />
+                            <MediaPreview src={dropRequirementVid} alt="Drop Your Requirement" preload="none" />
                         </div>
                         <div className="px-2 pb-2 pt-0.5">
                             <h3 className="text-base md:text-lg font-bold text-slate-900 dark:text-white mb-1.5 tracking-tight">Drop Your Requirement</h3>
@@ -72,7 +72,7 @@ const Process: React.FC = () => {
                     >
                         <div className="aspect-[16/10] relative mb-3 bg-slate-50 dark:bg-black rounded-xl md:rounded-2xl border border-slate-100 dark:border-white/[0.06] overflow-hidden shrink-0 w-full">
                             <span className="absolute top-3 left-3 z-30 text-xs font-mono font-bold text-secondary bg-white/95 dark:bg-neutral-900/90 backdrop-blur-md px-2.5 py-1 rounded-lg border border-muted-slate/40 shadow-sm">02</span>
-                            <MediaPreview src={magicVid} alt="We Do Our Magic" preload="metadata" />
+                            <MediaPreview src={magicVid} alt="We Do Our Magic" preload="none" />
                         </div>
                         <div className="px-2 pb-2 pt-0.5">
                             <h3 className="text-base md:text-lg font-bold text-slate-900 dark:text-white mb-1.5 tracking-tight">We Do Our Magic</h3>
@@ -90,7 +90,7 @@ const Process: React.FC = () => {
                     >
                         <div className="aspect-[16/10] relative mb-3 bg-slate-50 dark:bg-black rounded-xl md:rounded-2xl border border-slate-100 dark:border-white/[0.06] overflow-hidden shrink-0 w-full">
                             <span className="absolute top-3 left-3 z-30 text-xs font-mono font-bold text-primary bg-white/95 dark:bg-neutral-900/90 backdrop-blur-md px-2.5 py-1 rounded-lg border border-muted-slate/40 shadow-sm">03</span>
-                            <MediaPreview src={feedbackVid} alt="Feedback? Easy" preload="metadata" />
+                            <MediaPreview src={feedbackVid} alt="Feedback? Easy" preload="none" />
                         </div>
                         <div className="px-2 pb-2 pt-0.5">
                             <h3 className="text-base md:text-lg font-bold text-slate-900 dark:text-white mb-1.5 tracking-tight">Feedback? Easy</h3>
@@ -108,7 +108,7 @@ const Process: React.FC = () => {
                     >
                         <div className="aspect-[16/10] relative mb-3 bg-slate-50 dark:bg-black rounded-xl md:rounded-2xl border border-slate-100 dark:border-white/[0.06] overflow-hidden shrink-0 w-full">
                             <span className="absolute top-3 left-3 z-30 text-xs font-mono font-bold text-secondary bg-white/95 dark:bg-neutral-900/90 backdrop-blur-md px-2.5 py-1 rounded-lg border border-muted-slate/40 shadow-sm">04</span>
-                            <MediaPreview src={launchVid} alt="Launch & Ongoing Support" preload="metadata" />
+                            <MediaPreview src={launchVid} alt="Launch & Ongoing Support" preload="none" />
                         </div>
                         <div className="px-2 pb-2 pt-0.5">
                             <h3 className="text-base md:text-lg font-bold text-slate-900 dark:text-white mb-1.5 tracking-tight">Launch & Ongoing Support</h3>

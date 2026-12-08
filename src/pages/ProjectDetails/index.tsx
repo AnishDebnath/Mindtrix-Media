@@ -1,5 +1,5 @@
-import React, { useEffect } from 'react';
-import { useParams, Link, useNavigate } from 'react-router-dom';
+import React from 'react';
+import { useParams, Link } from 'react-router-dom';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { products, productItems } from '../../data/products';
 import { prebuiltProjects } from '../../data/pre-built-projects';
@@ -18,7 +18,6 @@ const moreIcons = [
 
 const ProductDetail: React.FC = () => {
     const { id } = useParams<{ id: string }>();
-    const navigate = useNavigate();
     const product = products.find(p => p.id === id);
     const { scrollYProgress } = useScroll();
     const heroScale = useTransform(scrollYProgress, [0, 0.2], [1, 1.05]);

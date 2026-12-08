@@ -4,7 +4,7 @@ interface PageBackgroundProps {
     pathname: string;
 }
 
-const PageBackground: React.FC<PageBackgroundProps> = ({ pathname }) => {
+const PageBackground: React.FC<PageBackgroundProps> = () => {
     return (
         <div className="fixed inset-0 overflow-hidden pointer-events-none z-0">
             {/* Ambient Top Spotlight - Primary */}

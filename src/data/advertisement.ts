@@ -4,6 +4,7 @@ import brandingImg from '@/assets/creative.png';
 import digitalAlbumImg from '@/assets/products/digital-album/cover.png';
 import digitalInvitationImg from '@/assets/products/digital-invitation/cover.png';
 import rentalOneImg from '@/assets/products/rentalone/introducing-rentalone.png';
+import { SITE_URLS } from '@/constants/site';
 
 export interface AdvertisementSlide {
     id: string;
@@ -79,7 +80,7 @@ export const advertisementSlides: AdvertisementSlide[] = [
         highlights: ['Brand Identity', 'Visual Campaigns', 'Creative Direction'],
         primaryLabel: 'Visit Creative Studio',
         primaryIcon: 'palette',
-        primaryTo: 'https://creative.mindtrixmedia.com/',
+        primaryTo: SITE_URLS.creative,
         primaryExternal: true,
         secondaryLabel: 'Talk to Us',
         secondaryIcon: 'chat',

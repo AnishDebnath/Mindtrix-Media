@@ -132,6 +132,7 @@ export const Clients: React.FC<ClientsProps> = ({ onClose, isMobile = false }) =
                                     <img
                                         src={client.logo}
                                         alt={client.name}
+                                        loading="lazy"
                                         className="max-h-8 sm:max-h-12 max-w-[80%] object-contain filter group-hover:scale-105 transition-transform duration-300"
                                     />
                                 </div>

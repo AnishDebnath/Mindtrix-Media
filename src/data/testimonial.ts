@@ -10,12 +10,6 @@ export interface ImageTestimonial {
     image: string;
 }
 
-export interface ScrollTestimonial {
-    handle: string;
-    name: string;
-    text: string;
-}
-
 export interface ProductTestimonial {
     name: string;
     handle: string;
@@ -49,12 +43,6 @@ export const imageTestimonials: ImageTestimonial[] = [
         image: bnaCover
     }
 ];
-
-export const scrollTestimonials: ScrollTestimonial[] = imageTestimonials.map(({ name, title, text }) => ({
-    name,
-    handle: title,
-    text,
-}));
 
 export const productTestimonials: ProductTestimonial[] = [
     {

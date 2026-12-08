@@ -110,7 +110,7 @@ const Hero: React.FC = () => {
                         className="group flex items-center gap-2.5 sm:gap-3 p-2 sm:p-2.5 rounded-2xl bg-white dark:bg-neutral-900/70 border border-slate-200/90 dark:border-white/10 hover:border-primary/60 dark:hover:border-primary/60 shadow-[0_2px_10px_rgba(0,0,0,0.03)] hover:shadow-sm backdrop-blur-md transition-all duration-300 active:scale-95 cursor-pointer"
                     >
                         <div className="h-8 sm:h-9 w-8 sm:w-9 rounded-xl bg-transparent border border-slate-200/70 dark:border-white/10 flex items-center justify-center p-1 shrink-0 group-hover:scale-105 transition-transform overflow-hidden">
-                            <img src={mindtrixLogo} alt="Mindtrix Media" className="h-full w-full object-contain" />
+                            <img src={mindtrixLogo} alt="Mindtrix Media" loading="lazy" className="h-full w-full object-contain" />
                         </div>
 
                         <div className="min-w-0 flex-1 text-left">
@@ -128,7 +128,7 @@ const Hero: React.FC = () => {
                         className="group flex items-center gap-2.5 sm:gap-3 p-2 sm:p-2.5 rounded-2xl bg-white dark:bg-neutral-900/70 border border-slate-200/90 dark:border-white/10 hover:border-secondary/60 dark:hover:border-secondary/60 shadow-[0_2px_10px_rgba(0,0,0,0.03)] hover:shadow-sm backdrop-blur-md transition-all duration-300 active:scale-95 cursor-pointer"
                     >
                         <div className="h-8 sm:h-9 w-8 sm:w-9 rounded-xl bg-transparent border border-slate-200/70 dark:border-white/10 flex items-center justify-center p-1 shrink-0 group-hover:scale-105 transition-transform overflow-hidden">
-                            <img src={mindtrixLogo} alt="Mindtrix Media" className="h-full w-full object-contain" />
+                            <img src={mindtrixLogo} alt="Mindtrix Media" loading="lazy" className="h-full w-full object-contain" />
                         </div>
 
                         <div className="min-w-0 flex-1 text-left">

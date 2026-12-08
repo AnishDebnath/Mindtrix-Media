@@ -4,6 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import whiteLogo from '@/assets/white-logo.png';
 import blackLogo from '@/assets/black-logo.png';
 import { Products, Clients, More } from './navbar dropdown';
+import { SITE_URLS } from '@/constants/site';
 
 interface MobileNavbarProps {
     darkMode?: boolean;
@@ -87,6 +88,7 @@ const MobileNavbar: React.FC<MobileNavbarProps> = ({ darkMode = false }) => {
                         <img
                             src={darkMode ? whiteLogo : blackLogo}
                             alt="Mindtrix Media"
+                            loading="lazy"
                             className="h-7 sm:h-8 w-auto object-contain"
                         />
                     </Link>
@@ -95,7 +97,7 @@ const MobileNavbar: React.FC<MobileNavbarProps> = ({ darkMode = false }) => {
                     <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
                         {/* Creative Menu Pill with New Badge */}
                         <a
-                            href="https://creative.mindtrixmedia.com/"
+                            href={SITE_URLS.creative}
                             target="_blank"
                             rel="noopener noreferrer"
                             className="h-7 sm:h-8 px-2.5 sm:px-3 rounded-xl text-xs font-bold transition-all bg-gradient-to-r from-primary via-purple-600 to-pink-500 text-white shadow-xs hover:shadow-md hover:brightness-110 flex items-center gap-1.5 shrink-0 select-none"

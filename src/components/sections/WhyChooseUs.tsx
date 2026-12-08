@@ -1,4 +1,4 @@
-import React, { useState, useRef } from 'react';
+import React from 'react';
 import { motion } from 'framer-motion';
 import TitleIconCapsule from '../ui/TitleIconCapsule';
 import MediaPreview from '../ui/MediaPreview';
@@ -80,7 +80,7 @@ const WhyChooseUs: React.FC = () => {
                         className="flex flex-col md:flex-row lg:flex-col group bg-white dark:bg-neutral-950/70 rounded-2xl md:rounded-3xl p-2 md:p-2.5 shadow-[0_2px_12px_rgba(0,0,0,0.04)] border border-slate-200/90 dark:border-white/[0.08] hover:border-slate-300 dark:hover:border-neutral-700 backdrop-blur-md transition-all duration-300"
                     >
                         <div className="bg-slate-50 dark:bg-black rounded-xl md:rounded-2xl aspect-[4/3] md:w-1/2 lg:w-full mb-3 md:mb-0 lg:mb-3 relative overflow-hidden border border-slate-100 dark:border-white/[0.06] shrink-0">
-                            <MediaPreview src={builtForBusinessVid} alt="Built For Your Business" preload="metadata" />
+                            <MediaPreview src={builtForBusinessVid} alt="Built For Your Business" preload="none" />
                         </div>
                         <div className="px-2 pb-2 pt-0.5 md:pb-0 md:px-4 lg:px-2 lg:pb-2 md:flex-1 md:flex md:flex-col md:justify-center">
                             <h3 className="text-lg md:text-xl font-bold mb-2 text-slate-900 dark:text-white tracking-tight">Built For Your Business</h3>
@@ -97,7 +97,7 @@ const WhyChooseUs: React.FC = () => {
                         className="flex flex-col md:flex-row-reverse lg:flex-col group bg-white dark:bg-neutral-950/70 rounded-2xl md:rounded-3xl p-2 md:p-2.5 shadow-[0_2px_12px_rgba(0,0,0,0.04)] border border-slate-200/90 dark:border-white/[0.08] hover:border-slate-300 dark:hover:border-neutral-700 backdrop-blur-md transition-all duration-300"
                     >
                         <div className="bg-slate-50 dark:bg-black rounded-xl md:rounded-2xl aspect-[4/3] md:w-1/2 lg:w-full mb-3 md:mb-0 lg:mb-3 relative overflow-hidden border border-slate-100 dark:border-white/[0.06] shrink-0">
-                            <MediaPreview src={startSmallVid} alt="Start Small, Own Anytime" preload="metadata" />
+                            <MediaPreview src={startSmallVid} alt="Start Small, Own Anytime" preload="none" />
                         </div>
                         <div className="px-2 pb-2 pt-0.5 md:pb-0 md:px-4 lg:px-2 lg:pb-2 md:flex-1 md:flex md:flex-col md:justify-center">
                             <h3 className="text-lg md:text-xl font-bold mb-2 text-slate-900 dark:text-white tracking-tight">Start Small, Own Anytime</h3>
@@ -114,7 +114,7 @@ const WhyChooseUs: React.FC = () => {
                         className="flex flex-col md:flex-row lg:flex-col group bg-white dark:bg-neutral-950/70 rounded-2xl md:rounded-3xl p-2 md:p-2.5 shadow-[0_2px_12px_rgba(0,0,0,0.04)] border border-slate-200/90 dark:border-white/[0.08] hover:border-slate-300 dark:hover:border-neutral-700 backdrop-blur-md transition-all duration-300"
                     >
                         <div className="bg-slate-50 dark:bg-black rounded-xl md:rounded-2xl aspect-[4/3] md:w-1/2 lg:w-full mb-4 md:mb-0 lg:mb-4 relative overflow-hidden border border-slate-100 dark:border-white/[0.06] shrink-0">
-                            <MediaPreview src={onTimeVid} alt="On Time, Every Time" preload="metadata" />
+                            <MediaPreview src={onTimeVid} alt="On Time, Every Time" preload="none" />
                         </div>
                         <div className="px-2 pb-2 pt-0.5 md:pb-0 md:px-4 lg:px-2 lg:pb-2 md:flex-1 md:flex md:flex-col md:justify-center">
                             <h3 className="text-lg md:text-xl font-bold mb-2 text-slate-900 dark:text-white tracking-tight">On Time, Every Time</h3>

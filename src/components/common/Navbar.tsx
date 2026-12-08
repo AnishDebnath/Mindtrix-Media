@@ -4,6 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import whiteLogo from '@/assets/white-logo.png';
 import blackLogo from '@/assets/black-logo.png';
 import { Products, Clients, More } from './navbar dropdown';
+import { SITE_URLS } from '@/constants/site';
 import ActionButton from '@/components/ui/ActionButton';
 
 interface NavItem {
@@ -19,7 +20,7 @@ const navLinks: NavItem[] = [
     { name: 'Products', path: '/products', hasDropdown: true },
     { name: 'Services', path: '/services' },
     { name: 'Clients', path: '/clients', hasDropdown: true },
-    { name: 'Creative', path: 'https://creative.mindtrixmedia.com/', isExternal: true, isNew: true },
+    { name: 'Creative', path: SITE_URLS.creative, isExternal: true, isNew: true },
     { name: 'About us', path: '/about' },
     { name: 'More', path: '#', hasDropdown: true },
 ];
@@ -120,7 +121,7 @@ const Navbar: React.FC<NavbarProps> = ({ darkMode = false }) => {
                 >
                     {/* Logo */}
                     <Link to="/" className="flex items-center group ml-1 sm:ml-2 py-1">
-                        <img src={darkMode ? whiteLogo : blackLogo} alt="Mindtrix Media" className="h-6 md:h-7 2xl:h-8 w-auto object-contain" />
+                        <img src={darkMode ? whiteLogo : blackLogo} alt="Mindtrix Media" loading="lazy" className="h-6 md:h-7 2xl:h-8 w-auto object-contain" />
                     </Link>
 
                     {/* Desktop Nav Links */}

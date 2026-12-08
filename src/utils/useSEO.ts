@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { SITE_URLS } from '@/constants/site';
 
 interface SEOProps {
   title: string;
@@ -14,7 +15,7 @@ interface SEOProps {
   structuredData?: object;
 }
 
-const BASE_URL = 'https://mindtrixmedia.com';
+const BASE_URL = SITE_URLS.main;
 const DEFAULT_OG_IMAGE = `${BASE_URL}/og-image.png`;
 
 const useSEO = ({

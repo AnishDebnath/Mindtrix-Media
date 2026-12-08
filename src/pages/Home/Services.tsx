@@ -1,6 +1,5 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Link } from 'react-router-dom';
 import TitleIconCapsule from '../../components/ui/TitleIconCapsule';
 import ActionButton from '@/components/ui/ActionButton';
 import SectionHeader from '@/components/ui/SectionHeader';
