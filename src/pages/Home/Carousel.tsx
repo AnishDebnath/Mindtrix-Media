@@ -1,6 +1,7 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { motion, AnimatePresence, useMotionValue, useAnimationFrame } from 'framer-motion';
 import { Link } from 'react-router-dom';
+import { MediaPreview } from '@/components/ui';
 import { clientProjects } from '../../data/clients';
 import { prebuiltProjects } from '../../data/pre-built-projects';
 import { rentalOne, digitalAlbum, digitalInvitation } from '../../data/products';
@@ -575,24 +576,12 @@ const Carousel: React.FC<CarouselProps> = ({ windowWidth }) => {
                                     >
                                         {/* Clean 16/9 Aspect Ratio Image Frame (Nothing overlaid on card) */}
                                         <div className="w-full aspect-video rounded-xl sm:rounded-2xl overflow-hidden relative isolate group/image border border-slate-100 dark:border-white/[0.05]">
-                                            {/\.mp4(\?.*)?$/i.test(item.img || '') ? (
-                                                <video
-                                                    src={item.img}
-                                                    autoPlay
-                                                    loop
-                                                    muted
-                                                    playsInline
-                                                    preload="auto"
-                                                    className="w-full h-full object-cover transform group-hover/image:scale-105 transition-transform duration-700 ease-out pointer-events-none"
-                                                />
-                                            ) : (
-                                                <img
-                                                    src={item.img}
-                                                    alt={item.title}
-                                                    draggable={false}
-                                                    className="w-full h-full object-cover transform group-hover/image:scale-105 transition-transform duration-700 ease-out pointer-events-none"
-                                                />
-                                            )}
+                                            <MediaPreview
+                                                src={item.img}
+                                                alt={item.title}
+                                                loading="eager"
+                                                className="w-full h-full object-cover transform group-hover/image:scale-105 transition-transform duration-700 ease-out pointer-events-none"
+                                            />
                                         </div>
                                     </Link>
                                 </div>

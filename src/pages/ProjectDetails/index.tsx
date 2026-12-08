@@ -6,6 +6,7 @@ import { prebuiltProjects } from '../../data/pre-built-projects';
 import { CTA } from '../../components/sections';
 import ProjectDetailHeader from './ProjectDetailHeader';
 import TitleIconCapsule from '../../components/ui/TitleIconCapsule';
+import { MediaPreview, ProjectSummaryCard } from '@/components/ui';
 import useSEO from '../../utils/useSEO';
 
 const moreIcons = [
@@ -89,11 +90,7 @@ const ProductDetail: React.FC = () => {
                     style={{ scale: heroScale, opacity: heroOpacity }}
                     className="aspect-video w-full rounded-[1.5rem] overflow-hidden shadow-2xl mb-16 md:mb-24 ring-1 ring-slate-900/5 dark:ring-white/10"
                 >
-                    {/\.mp4(\?.*)?$/i.test(product.image || '') ? (
-                        <video src={product.image} autoPlay loop muted playsInline preload="auto" className="w-full h-full object-cover will-change-transform" />
-                    ) : (
-                        <img src={product.image} alt={product.title} className="w-full h-full object-cover will-change-transform" />
-                    )}
+                    <MediaPreview src={product.image} alt={product.title} loading="eager" className="w-full h-full object-cover will-change-transform" />
                 </motion.div>
 
                 {/* Overview Section */}
@@ -221,58 +218,14 @@ const ProductDetail: React.FC = () => {
 
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
                         {moreProducts.map((p, idx) => (
-                            <motion.div
+                            <ProjectSummaryCard
                                 key={p.id}
-                                initial={{ opacity: 0, y: 30 }}
-                                whileInView={{ opacity: 1, y: 0 }}
-                                whileHover="hover"
-                                viewport={{ once: true }}
-                                transition={{ delay: idx * 0.1 }}
-                                className="group bg-white dark:bg-neutral-950/70 backdrop-blur-md rounded-2xl md:rounded-3xl p-2 pb-3 border border-slate-200/90 dark:border-white/[0.08] shadow-[0_2px_12px_rgba(0,0,0,0.04)] hover:shadow-md hover:border-slate-300 transition-all duration-300"
-                            >
-                                <div
-                                    onClick={() => navigate(`/clients/${p.id}`)}
-                                    className="relative aspect-video rounded-xl md:rounded-2xl overflow-hidden bg-slate-100 mb-3 border border-slate-100 dark:border-slate-800 cursor-pointer"
-                                >
-                                    {/\.mp4(\?.*)?$/i.test(p.image || '') ? (
-                                        <video
-                                            src={p.image}
-                                            autoPlay
-                                            loop
-                                            muted
-                                            playsInline
-                                            preload="auto"
-                                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-90 group-hover:opacity-100"
-                                        />
-                                    ) : (
-                                        <img
-                                            src={p.image}
-                                            alt={p.title}
-                                            loading="lazy"
-                                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-90 group-hover:opacity-100"
-                                        />
-                                    )}
-                                </div>
-
-                                <div className="px-2 flex justify-between items-end gap-3">
-                                    <div className="min-w-0 flex-1">
-                                        <h3 className="text-base sm:text-lg font-semibold text-slate-900 dark:text-white mb-0.5 leading-tight truncate">{p.title.split(':')[0]}</h3>
-                                        <p className="text-slate-600 dark:text-slate-400 font-medium text-sm truncate">{p.client}</p>
-                                    </div>
-                                    <motion.div className="w-10 h-10 rounded-xl border border-slate-300 dark:border-slate-800 bg-white dark:bg-neutral-900 flex items-center justify-center group-hover:bg-primary group-hover:border-primary group-hover:text-white transition-all duration-300 overflow-hidden shadow-sm">
-                                        <motion.span
-                                            variants={{
-                                                initial: { rotate: 0 },
-                                                hover: { rotate: 45 }
-                                            }}
-                                            transition={{ duration: 0.3 }}
-                                            className="material-symbols-rounded text-slate-700 group-hover:text-white transition-colors text-xl"
-                                        >
-                                            arrow_outward
-                                        </motion.span>
-                                    </motion.div>
-                                </div>
-                            </motion.div>
+                                id={p.id}
+                                title={p.title}
+                                client={p.client}
+                                image={p.image}
+                                index={idx}
+                            />
                         ))}
                     </div>
                 </div>

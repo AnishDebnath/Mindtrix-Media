@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import ActionButton from '@/components/ui/ActionButton';
+import MediaPreview from '@/components/ui/MediaPreview';
 
 interface ServiceItemProps {
     service: {
@@ -66,24 +67,11 @@ const ServiceItem: React.FC<ServiceItemProps> = ({ service, index }) => {
                                         </div>
                                         <div className="flex items-center justify-center w-full px-1.5 pt-0.5 pb-0.5">
                                             <div className="relative w-full aspect-[9/16] rounded-[14px] overflow-hidden shadow-lg border border-white/90 bg-black group/video">
-                                                {service.videoSrc ? (
-                                                    <video
-                                                        src={service.videoSrc}
-                                                        poster={service.posterSrc}
-                                                        autoPlay
-                                                        loop
-                                                        muted
-                                                        playsInline
-                                                        className="w-full h-full object-cover group-hover/video:scale-105 transition-transform duration-500"
-                                                    />
-                                                ) : (
-                                                    <img
-                                                        src={service.image}
-                                                        alt={service.title}
-                                                        loading="lazy"
-                                                        className="w-full h-full object-cover group-hover/video:scale-105 transition-transform duration-500"
-                                                    />
-                                                )}
+                                                <MediaPreview
+                                                    src={service.videoSrc || service.image}
+                                                    alt={service.title}
+                                                    className="w-full h-full object-cover group-hover/video:scale-105 transition-transform duration-500"
+                                                />
                                             </div>
                                         </div>
                                     </div>

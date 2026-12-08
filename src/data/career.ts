@@ -1,3 +1,5 @@
+import { SITE_CONTACT } from '@/constants/site';
+
 export interface Opening {
     title: string;
     type: string;
@@ -22,7 +24,7 @@ export const openings: Opening[] = [
             'Strong communication, interpersonal & sales skills.',
             'Self-motivated; prior sales experience is a plus, not mandatory.',
         ],
-        applyEmail: 'mindtrixmediaindia@gmail.com',
+        applyEmail: SITE_CONTACT.email,
         whatsapp: '918910092451',
     },
 ];

@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import whiteLogo from '@/assets/white-logo.png';
 import blackLogo from '@/assets/black-logo.png';
+import { SOCIAL_LINKS } from '@/constants/site';
 
 // Socials array removed in favor of inline branded SVGs matching Creative-Mindtrix-Media
 
@@ -81,7 +82,7 @@ const Footer: React.FC = () => {
                                 <div className="flex items-center flex-wrap gap-2.5">
                                     {/* Facebook */}
                                     <a
-                                        href="https://www.facebook.com/people/Mindtrix-Media/61579576556432/?rdid=dQqTQc6SOeyMFPh7&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1BqXRrzU6g%2F"
+                                        href={SOCIAL_LINKS.facebook}
                                         target="_blank"
                                         rel="noreferrer"
                                         className="w-9 h-9 rounded-full bg-white dark:bg-neutral-900 hover:bg-neutral-100 dark:hover:bg-neutral-800 border border-slate-200 dark:border-white/10 hover:border-[#1877f2]/50 shadow-xs flex items-center justify-center hover:scale-110 transition-all text-[#1877f2]"
@@ -94,7 +95,7 @@ const Footer: React.FC = () => {
 
                                     {/* Instagram with signature colorful gradient */}
                                     <a
-                                        href="https://www.instagram.com/mindtrixmedia"
+                                        href={SOCIAL_LINKS.instagram}
                                         target="_blank"
                                         rel="noreferrer"
                                         className="w-9 h-9 rounded-full bg-white dark:bg-neutral-900 hover:bg-neutral-100 dark:hover:bg-neutral-800 border border-slate-200 dark:border-white/10 hover:border-[#e1306c]/50 shadow-xs flex items-center justify-center hover:scale-110 transition-all text-[#e1306c]"
@@ -116,7 +117,7 @@ const Footer: React.FC = () => {
 
                                     {/* YouTube */}
                                     <a
-                                        href="https://www.youtube.com/@Mindtrixmediaindia"
+                                        href={SOCIAL_LINKS.youtube}
                                         target="_blank"
                                         rel="noreferrer"
                                         className="w-9 h-9 rounded-full bg-white dark:bg-neutral-900 hover:bg-neutral-100 dark:hover:bg-neutral-800 border border-slate-200 dark:border-white/10 hover:border-[#ff0000]/50 shadow-xs flex items-center justify-center hover:scale-110 transition-all text-[#ff0000]"
@@ -129,7 +130,7 @@ const Footer: React.FC = () => {
 
                                     {/* X (Twitter) */}
                                     <a
-                                        href="https://x.com/Mindtrixmediain"
+                                        href={SOCIAL_LINKS.x}
                                         target="_blank"
                                         rel="noreferrer"
                                         className="w-9 h-9 rounded-full bg-white dark:bg-neutral-900 hover:bg-neutral-100 dark:hover:bg-neutral-800 border border-slate-200 dark:border-white/10 hover:border-black/50 dark:hover:border-white/50 shadow-xs flex items-center justify-center hover:scale-110 transition-all text-neutral-900 dark:text-white"
@@ -142,7 +143,7 @@ const Footer: React.FC = () => {
 
                                     {/* LinkedIn */}
                                     <a
-                                        href="https://www.linkedin.com/company/mindtrix-media"
+                                        href={SOCIAL_LINKS.linkedin}
                                         target="_blank"
                                         rel="noreferrer"
                                         className="w-9 h-9 rounded-full bg-white dark:bg-neutral-900 hover:bg-neutral-100 dark:hover:bg-neutral-800 border border-slate-200 dark:border-white/10 hover:border-[#0077b5]/50 shadow-xs flex items-center justify-center hover:scale-110 transition-all text-[#0077b5]"

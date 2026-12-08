@@ -17,6 +17,12 @@ interface ActionButtonProps {
     className?: string;
 }
 
+export const primaryBtnClass =
+    'inline-flex items-center justify-center gap-2 bg-slate-950 hover:bg-primary text-white px-4 py-2 rounded-xl font-medium text-xs sm:text-sm shadow-sm hover:shadow-md hover:scale-[1.02] active:scale-95 transition-all duration-200 group/btn whitespace-nowrap';
+
+export const secondaryBtnClass =
+    'inline-flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 dark:bg-neutral-900/60 dark:hover:bg-neutral-800 text-slate-700 dark:text-neutral-300 px-4 py-2 rounded-xl border border-slate-200/80 dark:border-white/[0.1] font-medium text-xs sm:text-sm backdrop-blur-md hover:scale-[1.02] active:scale-95 transition-all group/btn whitespace-nowrap';
+
 const baseClasses =
     'inline-flex items-center gap-2 bg-slate-950 hover:bg-primary text-white font-medium text-xs sm:text-sm pl-4 pr-1.5 py-1.5 rounded-xl transition-all duration-200 group shadow-sm hover:shadow-md hover:scale-[1.02] active:scale-95 disabled:opacity-70 disabled:cursor-not-allowed whitespace-nowrap';
 

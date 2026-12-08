@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import TitleIconCapsule from '../../components/ui/TitleIconCapsule';
-import ActionButton from '@/components/ui/ActionButton';
+import ActionButton, { primaryBtnClass, secondaryBtnClass } from '@/components/ui/ActionButton';
 
 const caseStudyIcons = [
     { icon: 'deployed_code', color: 'text-primary' },
@@ -23,12 +23,6 @@ interface ProjectDetailHeaderProps {
     isProduct?: boolean;
     logo?: string;
 }
-
-const primaryBtnClass =
-    'inline-flex items-center justify-center gap-2 bg-slate-950 hover:bg-primary text-white px-4 py-2 rounded-xl font-medium text-xs sm:text-sm shadow-sm hover:shadow-md hover:scale-[1.02] active:scale-95 transition-all duration-200 group/btn';
-
-const secondaryBtnClass =
-    'inline-flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 dark:bg-neutral-900/60 dark:hover:bg-neutral-800 text-slate-700 dark:text-neutral-300 px-4 py-2 rounded-xl border border-slate-200/80 dark:border-white/[0.1] font-medium text-xs sm:text-sm backdrop-blur-md hover:scale-[1.02] active:scale-95 transition-all group/btn';
 
 const ProjectDetailHeader: React.FC<ProjectDetailHeaderProps> = ({ productId, title, subtitle, liveLink, liveLabel, buyLink, customiseLink, isPrebuilt, isProduct, logo }) => {
     return (

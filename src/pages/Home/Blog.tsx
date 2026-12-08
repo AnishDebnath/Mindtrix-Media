@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import TitleIconCapsule from '../../components/ui/TitleIconCapsule';
 import ActionButton from '@/components/ui/ActionButton';
+import SectionHeader from '@/components/ui/SectionHeader';
 import { articles } from '../../data/blog';
 
 const articleIcons = [
@@ -24,40 +25,21 @@ const Blog: React.FC = () => {
     return (
         <section className="py-8 md:py-12 2xl:py-16 bg-transparent">
             <div className="max-w-5xl mx-auto px-4 md:px-8">
-                {/* Header */}
-                <div className="text-center mb-10 md:mb-12">
-                    <motion.div
-                        initial={{ opacity: 0, scale: 0.9 }}
-                        whileInView={{ opacity: 1, scale: 1 }}
-                        viewport={{ once: true }}
-                        className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl border border-slate-300 dark:border-white/[0.12] bg-white dark:bg-neutral-900/60 backdrop-blur-md mb-4 shadow-sm"
-                    >
-                        <span className="text-primary font-semibold uppercase text-xs tracking-wider flex items-center gap-1.5">
-                            <span className="material-symbols-rounded text-sm">edit_note</span> Blog
-                        </span>
-                    </motion.div>
-                    <motion.h2
-                        initial={{ opacity: 0, y: 20 }}
-                        whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true }}
-                        className="text-2xl sm:text-3xl md:text-4xl font-bold mb-2.5 text-slate-900 dark:text-white tracking-tight leading-tight"
-                    >
-                        Insights{' '}
-                        <TitleIconCapsule icons={articleIcons} delay={0} />{' '}
-                        & <span className="text-primary">Expertise</span>{' '}
-                        <TitleIconCapsule icons={trendIcons} delay={700} initialIndex={1} />{' '}
-                        <span className="text-secondary">Shared</span>
-                    </motion.h2>
-                    <motion.p
-                        initial={{ opacity: 0 }}
-                        whileInView={{ opacity: 1 }}
-                        viewport={{ once: true }}
-                        transition={{ delay: 0.2 }}
-                        className="text-xs sm:text-sm text-slate-600 dark:text-neutral-400 max-w-xl mx-auto leading-relaxed font-normal"
-                    >
-                        Fresh perspectives on custom software architecture, e-commerce engineering, and system automation.
-                    </motion.p>
-                </div>
+                <SectionHeader
+                    as="h2"
+                    badgeIcon="edit_note"
+                    badgeLabel="Blog"
+                    title={
+                        <>
+                            Insights{' '}
+                            <TitleIconCapsule icons={articleIcons} delay={0} />{' '}
+                            & <span className="text-primary">Expertise</span>{' '}
+                            <TitleIconCapsule icons={trendIcons} delay={700} initialIndex={1} />{' '}
+                            <span className="text-secondary">Shared</span>
+                        </>
+                    }
+                    subtitle="Fresh perspectives on custom software architecture, e-commerce engineering, and system automation."
+                />
 
                 {/* Grid */}
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-5 lg:gap-6 max-w-5xl mx-auto">

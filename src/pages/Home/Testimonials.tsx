@@ -2,8 +2,10 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import TitleIconCapsule from '../../components/ui/TitleIconCapsule';
 import ActionButton from '@/components/ui/ActionButton';
+import SectionHeader from '@/components/ui/SectionHeader';
 import { imageTestimonials } from '@/data/testimonial';
 import mindtrixLogo from '@/assets/mindtrix-media-logo.png';
+import { SITE_CONTACT } from '@/constants/site';
 
 const quoteIcons = [
     { icon: 'format_quote', color: 'text-primary' },
@@ -52,40 +54,22 @@ const Testimonials: React.FC = () => {
     return (
         <section className="py-8 md:py-12 2xl:py-16 bg-transparent relative">
             <div className="max-w-7xl mx-auto px-4 md:px-8 2xl:px-20 relative z-10">
-                {/* Header Section */}
-                <div className="text-center max-w-2xl mx-auto mb-8 md:mb-10">
-                    <motion.div
-                        initial={{ opacity: 0, scale: 0.9 }}
-                        whileInView={{ opacity: 1, scale: 1 }}
-                        viewport={{ once: true }}
-                        className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl border border-slate-300 dark:border-white/[0.12] bg-white dark:bg-neutral-900/60 backdrop-blur-md mb-4 shadow-sm"
-                    >
-                        <span className="text-primary font-semibold uppercase text-xs tracking-wider flex items-center gap-1.5">
-                            <span className="material-symbols-rounded text-sm">reviews</span> Testimonials
-                        </span>
-                    </motion.div>
-                    <motion.h2
-                        initial={{ opacity: 0, y: 20 }}
-                        whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true }}
-                        className="text-2xl sm:text-3xl md:text-4xl font-bold text-slate-900 dark:text-white mb-3 tracking-tight leading-tight"
-                    >
-                        Kind Words{' '}
-                        <TitleIconCapsule icons={quoteIcons} delay={0} />{' '}
-                        <span className="text-primary">from Clients</span>{' '}
-                        <TitleIconCapsule icons={worldIcons} delay={700} initialIndex={1} />{' '}
-                        <span className="text-secondary">Worldwide</span>
-                    </motion.h2>
-                    <motion.p
-                        initial={{ opacity: 0 }}
-                        whileInView={{ opacity: 1 }}
-                        viewport={{ once: true }}
-                        transition={{ delay: 0.2 }}
-                        className="text-xs sm:text-sm text-slate-600 dark:text-neutral-400 max-w-xl mx-auto leading-relaxed font-normal"
-                    >
-                        We've partnered with founders, startups, and established brands to build digital solutions that drive results.
-                    </motion.p>
-                </div>
+                <SectionHeader
+                    as="h2"
+                    badgeIcon="reviews"
+                    badgeLabel="Testimonials"
+                    title={
+                        <>
+                            Kind Words{' '}
+                            <TitleIconCapsule icons={quoteIcons} delay={0} />{' '}
+                            <span className="text-primary">from Clients</span>{' '}
+                            <TitleIconCapsule icons={worldIcons} delay={700} initialIndex={1} />{' '}
+                            <span className="text-secondary">Worldwide</span>
+                        </>
+                    }
+                    subtitle="We've partnered with founders, startups, and established brands to build digital solutions that drive results."
+                    className="text-center max-w-2xl mx-auto mb-8 md:mb-10"
+                />
 
                 {/* Two Column Layout */}
                 <div className="flex flex-col lg:flex-row gap-6 lg:gap-8 items-stretch">
@@ -207,10 +191,10 @@ const Testimonials: React.FC = () => {
                         <div className="flex flex-col items-center gap-0.5 relative z-10">
                             <p className="text-slate-500 text-xs font-semibold uppercase tracking-wider">Prefer to Email?</p>
                             <a
-                                href="mailto:mindtrixmediaindia@gmail.com"
+                                href={SITE_CONTACT.mailto}
                                 className="text-slate-800 hover:text-primary transition-colors text-sm font-semibold border-b border-slate-200"
                             >
-                                mindtrixmediaindia@gmail.com
+                                {SITE_CONTACT.email}
                             </a>
                         </div>
 

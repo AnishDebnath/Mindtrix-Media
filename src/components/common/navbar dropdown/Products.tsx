@@ -1,6 +1,7 @@
 import React, { useState, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence, Variants } from 'framer-motion';
+import { MediaPreview, isVideoAsset } from '@/components/ui';
 
 import rentaloneLogo from '@/assets/brand logo/rentalone.png';
 import digitalAlbumVideo from '@/assets/products/digital-album/cover-demo.mp4';
@@ -202,7 +203,7 @@ export const Products: React.FC<ProductsProps> = ({ onClose, isMobile = false })
                                     className="group flex flex-col items-center cursor-pointer"
                                 >
                                     {/* Card Graphic Viewport */}
-                                    <div className={`relative w-full ${isMobile ? 'h-24' : 'h-20 sm:h-24 md:h-28'} rounded-xl bg-[#F8FAFC] dark:bg-black border border-slate-200 dark:border-white/10 group-hover:border-primary/50 group-hover:shadow-sm transition-all duration-300 ${/\.mp4(\?.*)?$/i.test(product.logo) ? '' : 'p-2 sm:p-3'} flex items-center justify-center overflow-hidden`}>
+                                    <div className={`relative w-full ${isMobile ? 'h-24' : 'h-20 sm:h-24 md:h-28'} rounded-xl bg-[#F8FAFC] dark:bg-black border border-slate-200 dark:border-white/10 group-hover:border-primary/50 group-hover:shadow-sm transition-all duration-300 ${isVideoAsset(product.logo) ? '' : 'p-2 sm:p-3'} flex items-center justify-center overflow-hidden`}>
                                         {/* 45-degree Top-Left Corner Ribbon */}
                                         <div className="absolute top-0 left-0 w-20 h-20 overflow-hidden pointer-events-none z-10 rounded-tl-xl">
                                             <div
@@ -220,23 +221,16 @@ export const Products: React.FC<ProductsProps> = ({ onClose, isMobile = false })
                                             </div>
                                         </div>
 
-                                        {/\.mp4(\?.*)?$/i.test(product.logo) ? (
-                                            <video
-                                                src={product.logo}
-                                                autoPlay
-                                                loop
-                                                muted
-                                                playsInline
-                                                preload="auto"
-                                                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                                            />
-                                        ) : (
-                                            <img
-                                                src={product.logo}
-                                                alt={product.title}
-                                                className="max-h-9 sm:max-h-12 max-w-[85%] object-contain filter group-hover:scale-105 transition-transform duration-300"
-                                            />
-                                        )}
+                                        <MediaPreview
+                                            src={product.logo}
+                                            alt={product.title}
+                                            loading="eager"
+                                            className={
+                                                isVideoAsset(product.logo)
+                                                    ? 'w-full h-full object-cover group-hover:scale-105 transition-transform duration-300'
+                                                    : 'max-h-9 sm:max-h-12 max-w-[85%] object-contain filter group-hover:scale-105 transition-transform duration-300'
+                                            }
+                                        />
                                     </div>
 
                                     {/* Product Title Below Div */}

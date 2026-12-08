@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import TitleIconCapsule from '../ui/TitleIconCapsule';
 import ActionButton from '../ui/ActionButton';
+import { SITE_CONTACT } from '@/constants/site';
 
 const pricingIcons = [
     { icon: 'payments', color: 'text-primary' },
@@ -213,8 +214,8 @@ const Pricing: React.FC = () => {
                             Schedule a call
                         </Link>{' '}
                         or email us at{' '}
-                        <a href="mailto:mindtrixmediaindia@gmail.com" className="underline hover:text-primary transition-colors font-medium">
-                            mindtrixmediaindia@gmail.com
+                        <a href={SITE_CONTACT.mailto} className="underline hover:text-primary transition-colors font-medium">
+                            {SITE_CONTACT.email}
                         </a>
                     </p>
                 </div>
@@ -233,8 +234,8 @@ const Pricing: React.FC = () => {
                         </h4>
                         <p className="text-slate-600 dark:text-neutral-400 text-xs leading-relaxed">
                             If you have specific requirements, whether it's a unique landing page, a SaaS web app, custom CRM/ERP, or something completely custom, let's talk and get it done together. Or write us an email at{' '}
-                            <a href="mailto:mindtrixmediaindia@gmail.com" className="underline text-slate-900 dark:text-white hover:text-primary font-medium">
-                                mindtrixmediaindia@gmail.com
+                            <a href={SITE_CONTACT.mailto} className="underline text-slate-900 dark:text-white hover:text-primary font-medium">
+                                {SITE_CONTACT.email}
                             </a>.
                         </p>
                     </div>

@@ -4,6 +4,7 @@ import Hero from './Hero';
 import MarqueeTag from './MarqueeTag';
 import About from './About';
 import useSEO from '../../utils/useSEO';
+import { SITE_CONTACT, SOCIAL_LINKS } from '@/constants/site';
 
 // Lazy Components
 const Advertisement = lazy(() => import('../../components/sections/Advertisement'));
@@ -41,13 +42,13 @@ const Home: React.FC = () => {
                     url: 'https://mindtrixmedia.com',
                     logo: 'https://mindtrixmedia.com/src/assets/mindtrix-media-logo.png',
                     description: 'Website development and software solutions agency specialising in custom CRM, ERP, SaaS and e-commerce platforms for businesses worldwide.',
-                    address: { '@type': 'PostalAddress', addressLocality: 'Kolkata', addressCountry: 'IN' },
-                    contactPoint: { '@type': 'ContactPoint', contactType: 'customer support', email: 'mindtrixmediaindia@gmail.com' },
+                    address: { '@type': 'PostalAddress', addressLocality: SITE_CONTACT.locationShort, addressCountry: 'IN' },
+                    contactPoint: { '@type': 'ContactPoint', contactType: 'customer support', email: SITE_CONTACT.email },
                     sameAs: [
-                        'https://www.youtube.com/@Mindtrixmediaindia',
-                        'https://x.com/Mindtrixmediain',
-                        'https://www.linkedin.com/company/mindtrix-media',
-                        'https://www.instagram.com/mindtrixmedia',
+                        SOCIAL_LINKS.youtube,
+                        SOCIAL_LINKS.x,
+                        SOCIAL_LINKS.linkedin,
+                        SOCIAL_LINKS.instagram,
                         'https://www.facebook.com/people/Mindtrix-Media/61579576556432/'
                     ],
                 },

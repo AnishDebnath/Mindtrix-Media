@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { sendPrototypeEmail } from '@/api';
 import { sanitizePhone, isContactValid } from '@/utils/validation';
+import { useFormStatus } from '@/utils/form';
 import { servicesList } from '@/data/services';
 import ActionButton from '@/components/ui/ActionButton';
 
@@ -17,7 +18,7 @@ const PrototypeForm: React.FC = () => {
         website: '',
         description: ''
     });
-    const [status, setStatus] = useState<'idle' | 'sending' | 'success' | 'error' | 'invalid'>('idle');
+    const { status, setStatus, setTransientStatus } = useFormStatus();
 
     const handleSelect = (value: string) => {
         setFormData(prev => ({ ...prev, projectType: value }));
@@ -36,8 +37,7 @@ const PrototypeForm: React.FC = () => {
         e.preventDefault();
 
         if (!isContactValid(formData.email, formData.phone)) {
-            setStatus('invalid');
-            setTimeout(() => setStatus('idle'), 5000);
+            setTransientStatus('invalid');
             return;
         }
 
@@ -50,7 +50,7 @@ const PrototypeForm: React.FC = () => {
 
         try {
             await sendPrototypeEmail(formData);
-            setStatus('success');
+            setTransientStatus('success');
             setFormData({
                 fullName: '',
                 email: '',
@@ -59,11 +59,9 @@ const PrototypeForm: React.FC = () => {
                 website: '',
                 description: ''
             });
-            setTimeout(() => setStatus('idle'), 5000);
         } catch (error) {
             console.error('Failed to send prototype request:', error);
-            setStatus('error');
-            setTimeout(() => setStatus('idle'), 5000);
+            setTransientStatus('error');
         }
     };
 

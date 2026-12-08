@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Opening } from '../../data/career';
+import { primaryBtnClass, secondaryBtnClass } from '@/components/ui';
 
 interface CareerCardProps {
     opening: Opening;
@@ -12,12 +13,10 @@ const CareerCard: React.FC<CareerCardProps> = ({ opening, index }) => {
         <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
-            whileHover={{ y: -5, scale: 1.005 }}
             viewport={{ once: true }}
             transition={{ type: "tween", duration: 0.3, ease: "easeOut", delay: index * 0.1 }}
-            className="bg-white dark:bg-neutral-950/70 backdrop-blur-md rounded-2xl md:rounded-3xl p-4 md:p-5 border border-slate-200/90 dark:border-white/[0.08] shadow-[0_2px_12px_rgba(0,0,0,0.04)] group hover:shadow-xl hover:border-slate-300 overflow-hidden relative transition-all duration-300"
+            className="bg-white dark:bg-neutral-950/70 backdrop-blur-md rounded-2xl md:rounded-3xl p-4 md:p-5 border border-slate-200/90 dark:border-white/[0.08] shadow-[0_2px_12px_rgba(0,0,0,0.04)] overflow-hidden relative"
         >
-            <div className="absolute inset-0 bg-gradient-to-tr from-primary/0 via-primary/5 to-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
             <div className="relative z-10 grid grid-cols-1 lg:grid-cols-[1fr_360px] gap-6 lg:gap-10">
                 {/* Left - Role Info */}
                 <div>
@@ -29,7 +28,7 @@ const CareerCard: React.FC<CareerCardProps> = ({ opening, index }) => {
                             {opening.location}
                         </span>
                     </div>
-                    <h3 className="text-lg md:text-xl font-bold text-slate-900 dark:text-white mb-2 tracking-tight group-hover:text-primary transition-colors duration-300">
+                    <h3 className="text-lg md:text-xl font-bold text-slate-900 dark:text-white mb-2 tracking-tight">
                         {opening.title}
                     </h3>
                     <p className="text-slate-600 dark:text-neutral-400 text-xs sm:text-sm leading-relaxed mb-4 font-normal">
@@ -55,27 +54,23 @@ const CareerCard: React.FC<CareerCardProps> = ({ opening, index }) => {
                             <span className="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase tracking-wider">Hiring — Apply Now</span>
                         </div>
                         <div className="flex flex-col gap-3">
-                            <motion.a
+                            <a
                                 href={`mailto:${opening.applyEmail}?subject=${encodeURIComponent('Application: ' + opening.title)}`}
-                                whileHover={{ scale: 1.02 }}
-                                whileTap={{ scale: 0.98 }}
-                                className="inline-flex items-center justify-center gap-2 bg-slate-950 hover:bg-slate-800 dark:bg-white dark:hover:bg-neutral-200 text-white dark:text-black px-4 sm:px-5 h-9 sm:h-10 rounded-xl font-medium text-xs sm:text-sm shadow-sm transition-all"
+                                className={primaryBtnClass}
                             >
-                                <span className="material-symbols-rounded text-sm">send</span>
-                                Apply via Email
-                            </motion.a>
+                                <span className="material-symbols-rounded text-sm group-hover/btn:translate-x-0.5 transition-transform">send</span>
+                                <span>Apply via Email</span>
+                            </a>
                             {opening.whatsapp && (
-                                <motion.a
+                                <a
                                     href={`https://wa.me/${opening.whatsapp}`}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    whileHover={{ scale: 1.02 }}
-                                    whileTap={{ scale: 0.98 }}
-                                    className="inline-flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 dark:bg-neutral-900/60 dark:hover:bg-neutral-800 text-slate-700 dark:text-neutral-300 px-4 sm:px-5 h-9 sm:h-10 rounded-xl border border-slate-200/80 dark:border-white/[0.1] font-medium text-xs sm:text-sm backdrop-blur-md transition-all"
+                                    className={secondaryBtnClass}
                                 >
                                     <span className="material-symbols-rounded text-sm">chat</span>
-                                    WhatsApp
-                                </motion.a>
+                                    <span>WhatsApp</span>
+                                </a>
                             )}
                         </div>
                     </div>

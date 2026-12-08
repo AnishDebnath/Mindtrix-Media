@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { sendContactEmail } from '@/api';
 import { sanitizePhone, isContactValid } from '@/utils/validation';
+import { formInputClass, useFormStatus } from '@/utils/form';
 import ActionButton from '@/components/ui/ActionButton';
 
 const ContactForm: React.FC = () => {
@@ -12,14 +13,13 @@ const ContactForm: React.FC = () => {
         purpose: '',
         message: ''
     });
-    const [status, setStatus] = useState<'idle' | 'sending' | 'success' | 'error' | 'invalid'>('idle');
+    const { status, setStatus, setTransientStatus } = useFormStatus();
 
     const handleSubmit = async (e: React.FormEvent) => {
         e.preventDefault();
 
         if (!isContactValid(formData.email, formData.phone)) {
-            setStatus('invalid');
-            setTimeout(() => setStatus('idle'), 5000);
+            setTransientStatus('invalid');
             return;
         }
 
@@ -27,7 +27,7 @@ const ContactForm: React.FC = () => {
 
         try {
             await sendContactEmail(formData);
-            setStatus('success');
+            setTransientStatus('success');
             setFormData({
                 fullName: '',
                 email: '',
@@ -35,11 +35,9 @@ const ContactForm: React.FC = () => {
                 purpose: '',
                 message: ''
             });
-            setTimeout(() => setStatus('idle'), 5000);
         } catch (error) {
             console.error('Failed to send email:', error);
-            setStatus('error');
-            setTimeout(() => setStatus('idle'), 5000);
+            setTransientStatus('error');
         }
     };
 
@@ -72,7 +70,7 @@ const ContactForm: React.FC = () => {
                         name="fullName"
                         value={formData.fullName}
                         onChange={handleChange}
-                        className="w-full bg-white dark:bg-neutral-900/60 border border-slate-300 dark:border-white/10 rounded-xl px-4 py-2.5 text-xs sm:text-sm text-slate-900 dark:text-white outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all placeholder:text-slate-400 shadow-sm"
+                        className={formInputClass}
                         placeholder="John Doe"
                     />
                 </div>
@@ -86,7 +84,7 @@ const ContactForm: React.FC = () => {
                             name="email"
                             value={formData.email}
                             onChange={handleChange}
-                            className="w-full bg-white dark:bg-neutral-900/60 border border-slate-300 dark:border-white/10 rounded-xl px-4 py-2.5 text-xs sm:text-sm text-slate-900 dark:text-white outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all placeholder:text-slate-400 shadow-sm"
+                            className={formInputClass}
                             placeholder="john@example.com"
                         />
                     </div>
@@ -99,7 +97,7 @@ const ContactForm: React.FC = () => {
                             value={formData.phone}
                             onChange={handleChange}
                             pattern="[0-9+ ]*"
-                            className="w-full bg-white dark:bg-neutral-900/60 border border-slate-300 dark:border-white/10 rounded-xl px-4 py-2.5 text-xs sm:text-sm text-slate-900 dark:text-white outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all placeholder:text-slate-400 shadow-sm"
+                            className={formInputClass}
                             placeholder="+91 XXXXX-XXXXX"
                         />
                     </div>

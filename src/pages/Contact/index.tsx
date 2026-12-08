@@ -2,6 +2,7 @@ import React, { lazy, Suspense } from 'react';
 import ContactForm from './ContactForm';
 import ContactInfo from './ContactInfo';
 import useSEO from '../../utils/useSEO';
+import { SITE_CONTACT } from '@/constants/site';
 
 // Lazy Components
 const FAQ = lazy(() => import('../../components/sections/FAQ'));
@@ -21,7 +22,7 @@ const ContactPage: React.FC = () => {
             name: 'Contact Mindtrix Media',
             url: 'https://mindtrixmedia.com/contact',
             description: 'Reach out to Mindtrix Media to discuss your website, CRM, ERP, or e-commerce project.',
-            publisher: { '@type': 'Organization', name: 'Mindtrix Media', url: 'https://mindtrixmedia.com', email: 'mindtrixmediaindia@gmail.com' },
+            publisher: { '@type': 'Organization', name: 'Mindtrix Media', url: 'https://mindtrixmedia.com', email: SITE_CONTACT.email },
         },
     });
     return (

@@ -4,14 +4,12 @@ import { Link, useNavigate } from 'react-router-dom';
 
 import { Product, productItems } from '../../data/products';
 import { prebuiltProjects } from '../../data/pre-built-projects';
+import { MediaPreview, primaryBtnClass, secondaryBtnClass } from '@/components/ui';
 
 interface ProductCardProps {
     product: Product;
     index: number;
 }
-
-const primaryBtnClass =
-    'inline-flex items-center justify-center gap-2 bg-slate-950 hover:bg-primary text-white px-4 py-2 rounded-xl font-medium text-xs sm:text-sm shadow-sm hover:shadow-md hover:scale-[1.02] active:scale-95 transition-all duration-200 group/btn';
 
 const ProjectCard: React.FC<ProductCardProps> = ({ product, index }) => {
     const navigate = useNavigate();
@@ -52,24 +50,7 @@ const ProjectCard: React.FC<ProductCardProps> = ({ product, index }) => {
                         {/* Floating Inner Image Frame (Clean Image Only) */}
                         <div className="relative z-10 w-full max-w-[440px] bg-white dark:bg-neutral-950 rounded-xl md:rounded-2xl border border-slate-200/90 dark:border-white/10 shadow-xl overflow-hidden transform group-hover:scale-[1.02] transition-transform duration-500">
                             <div className="aspect-video w-full overflow-hidden bg-slate-100 dark:bg-black">
-                                {/\.mp4(\?.*)?$/i.test(product.image || '') ? (
-                                    <video
-                                        src={product.image}
-                                        autoPlay
-                                        loop
-                                        muted
-                                        playsInline
-                                        preload="auto"
-                                        className="w-full h-full object-cover"
-                                    />
-                                ) : (
-                                    <img
-                                        src={product.image}
-                                        alt={product.title}
-                                        loading="lazy"
-                                        className="w-full h-full object-cover"
-                                    />
-                                )}
+                                <MediaPreview src={product.image} alt={product.title} />
                             </div>
                         </div>
                     </div>
@@ -129,7 +110,7 @@ const ProjectCard: React.FC<ProductCardProps> = ({ product, index }) => {
                                             href={product.liveLink}
                                             target="_blank"
                                             rel="noopener noreferrer"
-                                            className="inline-flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 dark:bg-neutral-900/60 dark:hover:bg-neutral-800 text-slate-700 dark:text-neutral-300 px-4 py-2 rounded-xl border border-slate-200/80 dark:border-white/[0.1] font-medium text-xs sm:text-sm backdrop-blur-md hover:scale-[1.02] active:scale-95 transition-all"
+                                            className={secondaryBtnClass}
                                         >
                                             <span className="material-symbols-rounded text-sm">visibility</span>
                                             <span>{product.liveLabel || 'Live Preview'}</span>
@@ -148,7 +129,7 @@ const ProjectCard: React.FC<ProductCardProps> = ({ product, index }) => {
                                             href={product.liveLink}
                                             target="_blank"
                                             rel="noopener noreferrer"
-                                            className="inline-flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 dark:bg-neutral-900/60 dark:hover:bg-neutral-800 text-slate-700 dark:text-neutral-300 px-4 py-2 rounded-xl border border-slate-200/80 dark:border-white/[0.1] font-medium text-xs sm:text-sm backdrop-blur-md hover:scale-[1.02] active:scale-95 transition-all"
+                                            className={secondaryBtnClass}
                                         >
                                             <span className="material-symbols-rounded text-sm">open_in_new</span>
                                             <span>{product.liveLabel || 'Visit Site'}</span>
@@ -166,7 +147,7 @@ const ProjectCard: React.FC<ProductCardProps> = ({ product, index }) => {
                                     </Link>
                                     <Link
                                         to={product.customiseLink || "/contact"}
-                                        className="inline-flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 dark:bg-neutral-900/60 dark:hover:bg-neutral-800 text-slate-700 dark:text-neutral-300 px-4 py-2 rounded-xl border border-slate-200/80 dark:border-white/[0.1] font-medium text-xs sm:text-sm backdrop-blur-md hover:scale-[1.02] active:scale-95 transition-all group/btn"
+                                        className={secondaryBtnClass}
                                     >
                                         <span>Customise</span>
                                         <span className="material-symbols-rounded text-sm group-hover/btn:translate-x-0.5 transition-transform">tune</span>

@@ -4,6 +4,8 @@ import CareerHeader from './CareerHeader';
 import CareerCard from './CareerCard';
 import { openings } from '../../data/career';
 import useSEO from '../../utils/useSEO';
+import { SITE_CONTACT } from '@/constants/site';
+import { primaryBtnClass, secondaryBtnClass } from '@/components/ui';
 
 const CareersPage: React.FC = () => {
     useSEO({
@@ -25,7 +27,7 @@ const CareersPage: React.FC = () => {
             },
             hiringOrganization: { '@type': 'Organization', name: 'Mindtrix Media', sameAs: 'https://www.mindtrixmedia.com' },
             description: 'Mindtrix Media is hiring a Freelance Sales Executive (Female), based in Kolkata, work from home. Commission-based income with no earning cap. Promote custom websites, CRM, ERP and business automation solutions to businesses across Kolkata and India. Transparent direct hiring — no fees, no middlemen.',
-            email: 'mindtrixmediaindia@gmail.com',
+            email: SITE_CONTACT.email,
         },
     });
 
@@ -61,18 +63,15 @@ const CareersPage: React.FC = () => {
                             <motion.div
                                 initial={{ opacity: 0, y: 30 }}
                                 whileInView={{ opacity: 1, y: 0 }}
-                                whileHover={{ y: -10, scale: 1.015 }}
                                 viewport={{ once: true }}
                                 transition={{ type: "tween", duration: 0.3, ease: "easeOut" }}
-                                className="bg-white dark:bg-slate-900/40 backdrop-blur-xl rounded-[1.5rem] p-6 md:p-10 border border-slate-200/60 dark:border-white/10 shadow-xl group hover:shadow-2xl overflow-hidden relative flex flex-col justify-center"
+                                className="bg-white dark:bg-slate-900/40 backdrop-blur-xl rounded-[1.5rem] p-6 md:p-10 border border-slate-200/60 dark:border-white/10 shadow-xl overflow-hidden relative flex flex-col justify-center"
                             >
-                                {/* Gradient Overlay */}
-                                <div className="absolute inset-0 bg-gradient-to-tr from-primary/0 via-primary/5 to-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
                                 <div className="relative z-10">
-                                    <div className="inline-flex items-center justify-center w-14 h-14 bg-slate-100 dark:bg-slate-800 rounded-2xl shadow-lg mb-5 group-hover:bg-primary/20 transition-all duration-300">
-                                        <span className="material-symbols-rounded text-2xl text-primary group-hover:scale-110 transition-transform duration-300">work_off</span>
+                                    <div className="inline-flex items-center justify-center w-14 h-14 bg-slate-100 dark:bg-slate-800 rounded-2xl shadow-lg mb-5">
+                                        <span className="material-symbols-rounded text-2xl text-primary">work_off</span>
                                     </div>
-                                    <h3 className="text-lg sm:text-xl font-semibold text-slate-900 dark:text-white mb-2 tracking-tight group-hover:text-primary transition-colors duration-300">
+                                    <h3 className="text-lg sm:text-xl font-semibold text-slate-900 dark:text-white mb-2 tracking-tight">
                                         We&apos;re Not Hiring Right Now
                                     </h3>
                                     <p className="text-slate-600 dark:text-neutral-400 text-sm leading-relaxed mb-6 max-w-sm font-normal">
@@ -86,24 +85,20 @@ const CareersPage: React.FC = () => {
                                         <span className="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase tracking-wider">Open to Talent</span>
                                     </div>
                                     <div className="flex flex-col sm:flex-row gap-3">
-                                        <motion.a
-                                            href="mailto:mindtrixmediaindia@gmail.com?subject=Job%20Inquiry"
-                                            whileHover={{ scale: 1.02 }}
-                                            whileTap={{ scale: 0.98 }}
-                                            className="inline-flex items-center justify-center gap-2 bg-slate-950 hover:bg-slate-800 dark:bg-white dark:hover:bg-neutral-200 text-white dark:text-black px-4 sm:px-5 h-9 sm:h-10 rounded-xl font-medium text-xs sm:text-sm shadow-sm transition-all"
+                                        <a
+                                            href={`${SITE_CONTACT.mailto}?subject=Job%20Inquiry`}
+                                            className={primaryBtnClass}
                                         >
-                                            <span className="material-symbols-rounded text-sm">send</span>
-                                            Email Us
-                                        </motion.a>
-                                        <motion.a
+                                            <span className="material-symbols-rounded text-sm group-hover/btn:translate-x-0.5 transition-transform">send</span>
+                                            <span>Email Us</span>
+                                        </a>
+                                        <a
                                             href="/contact"
-                                            whileHover={{ scale: 1.02 }}
-                                            whileTap={{ scale: 0.98 }}
-                                            className="inline-flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 dark:bg-neutral-900/60 dark:hover:bg-neutral-800 text-slate-700 dark:text-neutral-300 px-4 sm:px-5 h-9 sm:h-10 rounded-xl border border-slate-200/80 dark:border-white/[0.1] font-medium text-xs sm:text-sm backdrop-blur-md transition-all"
+                                            className={secondaryBtnClass}
                                         >
                                             <span className="material-symbols-rounded text-sm">chat</span>
-                                            Contact Us
-                                        </motion.a>
+                                            <span>Contact Us</span>
+                                        </a>
                                     </div>
                                 </div>
                             </motion.div>
@@ -112,12 +107,10 @@ const CareersPage: React.FC = () => {
                             <motion.div
                                 initial={{ opacity: 0, y: 30 }}
                                 whileInView={{ opacity: 1, y: 0 }}
-                                whileHover={{ y: -10, scale: 1.015 }}
                                 viewport={{ once: true }}
                                 transition={{ type: "tween", duration: 0.3, ease: "easeOut", delay: 0.15 }}
-                                className="bg-white dark:bg-slate-900/40 backdrop-blur-xl rounded-[1.5rem] p-6 md:p-10 border border-slate-200/60 dark:border-white/10 shadow-xl group hover:shadow-2xl overflow-hidden relative flex flex-col"
+                                className="bg-white dark:bg-slate-900/40 backdrop-blur-xl rounded-[1.5rem] p-6 md:p-10 border border-slate-200/60 dark:border-white/10 shadow-xl overflow-hidden relative flex flex-col"
                             >
-                                <div className="absolute inset-0 bg-gradient-to-tr from-primary/0 via-primary/5 to-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
                                 <div className="relative z-10 flex-1">
                                     <h4 className="text-xs font-semibold uppercase tracking-wider text-primary mb-6">How Hiring Works</h4>
                                     <div className="space-y-6">
@@ -127,11 +120,11 @@ const CareersPage: React.FC = () => {
                                             { icon: 'group_add', step: 'Join the Team', desc: 'Onboard with us on a real client project.' },
                                         ].map((item, i) => (
                                             <div key={i} className="flex items-start gap-4">
-                                                <div className="flex-shrink-0 w-10 h-10 bg-slate-100 dark:bg-slate-800 rounded-xl flex items-center justify-center group-hover:bg-primary/20 transition-all duration-300">
+                                                <div className="flex-shrink-0 w-10 h-10 bg-slate-100 dark:bg-slate-800 rounded-xl flex items-center justify-center">
                                                     <span className="material-symbols-rounded text-primary text-xl">{item.icon}</span>
                                                 </div>
                                                 <div>
-                                                    <h5 className="text-sm md:text-base font-semibold text-slate-900 dark:text-white mb-1 tracking-tight group-hover:text-primary transition-colors duration-300">{item.step}</h5>
+                                                    <h5 className="text-sm md:text-base font-semibold text-slate-900 dark:text-white mb-1 tracking-tight">{item.step}</h5>
                                                     <p className="text-slate-500 dark:text-slate-400 text-xs md:text-sm leading-relaxed">{item.desc}</p>
                                                 </div>
                                             </div>

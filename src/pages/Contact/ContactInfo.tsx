@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion, animate } from 'framer-motion';
 import TitleIconCapsule from '../../components/ui/TitleIconCapsule';
+import { SITE_CONTACT } from '@/constants/site';
 
 const contactIcons = [
     { icon: 'mail', color: 'text-primary' },
@@ -12,21 +13,21 @@ const contactIcons = [
 const contactInfo = [
     {
         title: "Email Us",
-        value: "mindtrixmediaindia@gmail.com",
-        href: "mailto:mindtrixmediaindia@gmail.com",
+        value: SITE_CONTACT.email,
+        href: SITE_CONTACT.mailto,
         icon: "mail",
         color: "blue"
     },
     {
         title: "Call Us",
-        value: "+91 89100 92451",
-        href: "tel:+918910092451",
+        value: SITE_CONTACT.phoneDisplay,
+        href: SITE_CONTACT.phoneHref,
         icon: "call",
         color: "blue"
     },
     {
         title: "Office",
-        value: "Kolkata, India",
+        value: SITE_CONTACT.location,
         href: "https://maps.app.goo.gl/8CFaaPxF1kfkNXsB7",
         icon: "location_on",
         color: "orange"
