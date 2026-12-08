@@ -22,7 +22,7 @@ const Hero: React.FC = () => {
     return (
         <header className="pt-28 md:pt-36 2xl:pt-40 relative flex flex-col items-center justify-center">
 
-            <div className="max-w-7xl mx-auto px-3 sm:px-6 md:px-8 2xl:px-20 relative z-10 text-center pb-12 md:pb-16">
+            <div className="max-w-7xl mx-auto px-4 md:px-8 2xl:px-20 relative z-10 text-center pb-12 md:pb-16">
                 <motion.div
                     initial={{ opacity: 0, y: -10 }}
                     animate={{ opacity: 1, y: 0 }}
@@ -44,14 +44,14 @@ const Hero: React.FC = () => {
                     initial={{ opacity: 0, y: 25 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.8, delay: 0.2 }}
-                    className="text-[clamp(2.15rem,9vw,3rem)] sm:text-5xl md:text-[3.25rem] lg:text-[3.75rem] xl:text-[4.25rem] font-bold tracking-[-0.03em] sm:tracking-tight leading-[1.16] sm:leading-[1.12] text-slate-900 dark:text-white max-w-6xl mx-auto"
+                    className="text-[clamp(2.15rem,9vw,3rem)] sm:text-3xl md:text-4xl lg:text-[2.75rem] xl:text-[3.25rem] font-bold tracking-[-0.03em] sm:tracking-tight leading-[1.16] sm:leading-[1.18] text-slate-900 dark:text-white max-w-5xl mx-auto"
                 >
-                    <span className="lg:block lg:whitespace-nowrap">
+                    <span className="sm:block sm:whitespace-nowrap">
                         Websites, Systems{' '}
                         <TitleIconCapsule icons={webIcons} delay={0} />{' '}
                         &amp; Creative
                     </span>{' '}
-                    <span className="lg:block lg:mt-2.5 lg:whitespace-nowrap">
+                    <span className="sm:block sm:mt-2.5 sm:whitespace-nowrap">
                         <span className="text-primary">
                             Built to Scale{' '}
                             <TitleIconCapsule icons={scaleIcons} delay={700} initialIndex={1} />

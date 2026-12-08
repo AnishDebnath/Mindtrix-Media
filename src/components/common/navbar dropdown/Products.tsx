@@ -13,6 +13,7 @@ export interface ProductCardItem {
     category: string;
     logo: string;
     path: string;
+    badge: 'Coming Soon' | 'New';
 }
 
 export interface ProductsProps {
@@ -26,21 +27,24 @@ const featuredProducts: ProductCardItem[] = [
         title: 'RentalOne',
         category: 'erp',
         logo: rentaloneLogo,
-        path: '/product/rentalone-rental-management-software'
+        path: '/product/rentalone-rental-management-software',
+        badge: 'Coming Soon'
     },
     {
         id: 'digital-album',
         title: 'Digital Album',
         category: 'media',
         logo: digitalAlbumVideo,
-        path: '/product/digital-album'
+        path: '/product/digital-album',
+        badge: 'New'
     },
     {
         id: 'digital-invitation',
         title: 'Digital Invitation',
         category: 'events',
         logo: digitalInvitationVideo,
-        path: '/product/digital-invitation'
+        path: '/product/digital-invitation',
+        badge: 'New'
     }
 ];
 
@@ -211,7 +215,7 @@ export const Products: React.FC<ProductsProps> = ({ onClose, isMobile = false })
                                                 }}
                                                 className="absolute bg-secondary text-slate-950 font-black text-[8px] sm:text-[8.5px] uppercase tracking-wider flex items-center justify-center whitespace-nowrap shadow-xs select-none"
                                             >
-                                                Coming Soon
+                                                {product.badge}
                                             </div>
                                         </div>
 
