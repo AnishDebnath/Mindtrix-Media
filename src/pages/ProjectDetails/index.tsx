@@ -4,17 +4,11 @@ import { motion, useScroll, useTransform } from 'framer-motion';
 import { products, productItems } from '../../data/products';
 import { prebuiltProjects } from '../../data/pre-built-projects';
 import { CTA } from '../../components/sections';
-import ProjectDetailHeader from './ProjectDetailHeader';
-import TitleIconCapsule from '../../components/ui/TitleIconCapsule';
-import { MediaPreview, ProjectSummaryCard } from '@/components/ui';
+import { MediaPreview } from '@/components/ui';
 import useSEO from '../../utils/useSEO';
-
-const moreIcons = [
-    { icon: 'deployed_code', color: 'text-primary' },
-    { icon: 'auto_awesome', color: 'text-secondary' },
-    { icon: 'rocket_launch', color: 'text-primary' },
-    { icon: 'layers', color: 'text-secondary' },
-];
+import ProjectDetailHeader from './Header';
+import ProjectDetailContent from './Content';
+import RelatedProjects from './Related';
 
 const ProductDetail: React.FC = () => {
     const { id } = useParams<{ id: string }>();
@@ -26,11 +20,11 @@ const ProductDetail: React.FC = () => {
     useSEO(
         product
             ? {
-                title: (product as any).seo?.metaTitle || `${product.title.split(':')[0]} | Case Study — Mindtrix Media`,
+                title: (product as any).seo?.metaTitle || `${product.title.split(':')[0]} | Case Study â€” Mindtrix Media`,
                 description: (product as any).seo?.metaDescription || product.description,
                 keywords: (product as any).seo?.keywords?.join(', ') || `${product.title}, ${product.industry}, ${product.services.join(', ')}, Mindtrix Media case study`,
                 canonicalPath: `/product/${product.id}`,
-                ogTitle: (product as any).seo?.metaTitle || `${product.title.split(':')[0]} — Mindtrix Media Case Study`,
+                ogTitle: (product as any).seo?.metaTitle || `${product.title.split(':')[0]} â€” Mindtrix Media Case Study`,
                 ogDescription: (product as any).seo?.metaDescription || product.subtitle,
                 ogImage: product.image,
                 twitterImage: product.image,
@@ -47,7 +41,7 @@ const ProductDetail: React.FC = () => {
                 },
             }
             : {
-                title: 'Product Not Found — Mindtrix Media',
+                title: 'Product Not Found â€” Mindtrix Media',
                 description: 'The product you are looking for could not be found.',
                 canonicalPath: '/product',
             }
@@ -69,8 +63,6 @@ const ProductDetail: React.FC = () => {
     return (
         <div className="pt-28 md:pt-36 2xl:pt-40 pb-0 relative">
             <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-
-                {/* Header */}
                 <ProjectDetailHeader
                     productId={product.id}
                     title={product.title}
@@ -84,7 +76,6 @@ const ProductDetail: React.FC = () => {
                     logo={(product as any).logo}
                 />
 
-                {/* Main Hero Image with Parallax */}
                 <motion.div
                     style={{ scale: heroScale, opacity: heroOpacity }}
                     className="aspect-video w-full rounded-[1.5rem] overflow-hidden shadow-2xl mb-16 md:mb-24 ring-1 ring-slate-900/5 dark:ring-white/10"
@@ -92,143 +83,18 @@ const ProductDetail: React.FC = () => {
                     <MediaPreview src={product.image} alt={product.title} className="w-full h-full object-cover will-change-transform" />
                 </motion.div>
 
-                {/* Overview Section */}
-                <motion.div
-                    initial={{ opacity: 0, y: 30 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true }}
-                    className="mx-auto max-w-5xl px-4 md:px-0"
-                >
-                    <h2 className="text-3xl md:text-[40px] font-display font-bold text-slate-900 dark:text-white mb-8 tracking-tight">Overview</h2>
-                    <p className="text-[14px] md:text-[16px] text-slate-500 dark:text-slate-400 font-normal leading-[1.8] mb-10">
-                        {product.description}
-                    </p>
-
-                    <div className="mb-14">
-                        <h3 className="flex items-center gap-3 text-primary text-[12px] md:text-[14px] font-bold uppercase tracking-widest mb-4">
-                            <span className="w-6 h-[1px] bg-primary inline-block"></span>What we did</h3>
-                        <ul className="list-disc pl-5 space-y-2 text-[14px] md:text-[16px] text-slate-500 dark:text-slate-400 font-light">
-                            {product.services.map((s, i) => (
-                                <li key={i} className="pl-2">{s}</li>
-                            ))}
-                        </ul>
-                    </div>
-
-                    <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 mb-14 border-y border-slate-200 dark:border-white/10 py-8 md:py-12">
-                        <div className="flex flex-col text-left">
-                            <h3 className="flex items-center gap-3 text-primary text-[10px] font-bold uppercase tracking-widest mb-2">
-                                <span className="w-6 h-[1px] bg-primary inline-block"></span>Client</h3>
-                            <span className="text-[14px] md:text-[16px] font-medium text-slate-900 dark:text-white">{product.client}</span>
-                        </div>
-                        <div className="flex flex-col text-left">
-                            <h3 className="flex items-center gap-3 text-primary text-[10px] font-bold uppercase tracking-widest mb-2">
-                                <span className="w-6 h-[1px] bg-primary inline-block"></span>Industry</h3>
-                            <span className="text-[14px] md:text-[16px] font-medium text-slate-900 dark:text-white">{product.industry}</span>
-                        </div>
-                        <div className="flex flex-col text-left">
-                            <h3 className="flex items-center gap-3 text-primary text-[10px] font-bold uppercase tracking-widest mb-2">
-                                <span className="w-6 h-[1px] bg-primary inline-block"></span>Year</h3>
-                            <span className="text-[14px] md:text-[16px] font-medium text-slate-900 dark:text-white">{product.year}</span>
-                        </div>
-                    </div>
-                </motion.div>
-
-                {/* Content Sections */}
-                <div className="mx-auto mb-20 md:mb-32 space-y-10 md:space-y-16">
-                    {product.content.map((block, index) => {
-                        if (block.type === 'text' || block.type === 'results') {
-                            return (
-                                <motion.div
-                                    key={index}
-                                    initial={{ opacity: 0, y: 40 }}
-                                    whileInView={{ opacity: 1, y: 0 }}
-                                    viewport={{ once: true, margin: "-100px" }}
-                                    className="flex flex-col gap-6 px-4 md:px-0"
-                                >
-                                    {block.title && (
-                                        <div className="flex items-center gap-3">
-                                            <h3 className="flex items-center gap-3 text-primary text-[12px] md:text-[14px] font-bold uppercase tracking-widest">
-                                                <span className="w-6 h-[1px] bg-primary inline-block"></span>{block.title}</h3>
-                                        </div>
-                                    )}
-                                    <p className="leading-relaxed text-slate-800 dark:text-slate-200 text-[14px] md:text-[16px]">
-                                        {block.body}
-                                    </p>
-                                </motion.div>
-                            );
-                        } else if (block.type === 'image') {
-                            return (
-                                <motion.div
-                                    key={index}
-                                    initial={{ opacity: 0, scale: 0.95 }}
-                                    whileInView={{ opacity: 1, scale: 1 }}
-                                    viewport={{ once: true, margin: "-100px" }}
-                                    className={`aspect-video w-full rounded-[1.2rem] overflow-hidden shadow-2xl ring-1 ring-slate-900/5 dark:ring-white/10 ${block.className}`}
-                                >
-                                    <img src={block.src} alt={block.alt} loading="lazy" className="w-full h-full object-cover" />
-                                </motion.div>
-                            );
-                        } else if (block.type === 'grid') {
-                            return (
-                                <div key={index} className="grid md:grid-cols-2 gap-6 md:gap-8">
-                                    {block.images.map((img: any, i: number) => {
-                                        const imgSrc = typeof img === 'string' ? img : img.src;
-                                        const imgAlt = typeof img === 'string' ? '' : (img.alt || '');
-                                        return (
-                                            <motion.div
-                                                key={i}
-                                                initial={{ opacity: 0, y: 40 }}
-                                                whileInView={{ opacity: 1, y: 0 }}
-                                                viewport={{ once: true, margin: "-50px" }}
-                                                transition={{ delay: i * 0.2 }}
-                                                className="rounded-[1.2rem] overflow-hidden shadow-xl ring-1 ring-slate-900/5 dark:ring-white/10 aspect-video"
-                                            >
-                                                <img src={imgSrc} alt={imgAlt} loading="lazy" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
-                                            </motion.div>
-                                        );
-                                    })}
-                                </div>
-                            );
-                        }
-                        return null;
-                    })}
-                </div>
+                <ProjectDetailContent
+                    description={product.description}
+                    services={product.services}
+                    client={product.client}
+                    industry={product.industry}
+                    year={product.year}
+                    content={product.content}
+                />
 
                 <div className="border-t border-slate-200 dark:border-slate-800 my-16 w-full" />
 
-                {/* More Work */}
-                <div className="w-full">
-                    <motion.div
-                        initial={{ opacity: 0, y: 20 }}
-                        whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true }}
-                        className="flex flex-col md:flex-row justify-between items-center md:items-end gap-4 md:gap-8 mb-8 md:mb-10"
-                    >
-                        <h2 className="text-2xl md:text-3xl font-bold text-slate-900 dark:text-white tracking-tight">
-                            More{' '}
-                            <TitleIconCapsule icons={moreIcons} delay={0} />{' '}
-                            <span className="text-primary">Projects</span>
-                        </h2>
-                        <Link to="/clients" className="group inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-slate-700 dark:text-slate-400 hover:text-primary transition-colors">
-                            View All Projects
-                            <span className="material-symbols-rounded text-lg group-hover:translate-x-1 transition-transform">arrow_forward</span>
-                        </Link>
-                    </motion.div>
-
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
-                        {moreProducts.map((p, idx) => (
-                            <ProjectSummaryCard
-                                key={p.id}
-                                id={p.id}
-                                title={p.title}
-                                client={p.client}
-                                image={p.image}
-                                index={idx}
-                            />
-                        ))}
-                    </div>
-                </div>
-
+                <RelatedProjects projects={moreProducts} />
             </div>
             <CTA />
         </div>

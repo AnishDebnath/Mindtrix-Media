@@ -48,7 +48,6 @@ const ProductTestimonials: React.FC = () => {
 
     return (
         <section className="py-10 2xl:py-16 bg-transparent relative overflow-hidden">
-            {/* Background Decoration */}
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[400px] bg-primary/5 blur-[120px] rounded-full pointer-events-none -z-10" />
 
             <div className="mb-10 md:mb-12 px-4 text-center">
@@ -88,7 +87,6 @@ const ProductTestimonials: React.FC = () => {
             </div>
 
             <div className="flex flex-col gap-6 md:gap-8 relative">
-                {/* Row 1: Right to Left */}
                 <div className="flex overflow-hidden relative w-full group">
                     <motion.div
                         className="flex"
@@ -105,7 +103,6 @@ const ProductTestimonials: React.FC = () => {
                     </motion.div>
                 </div>
 
-                {/* Row 2: Left to Right */}
                 <div className="flex overflow-hidden relative w-full group">
                     <motion.div
                         className="flex"
@@ -122,7 +119,6 @@ const ProductTestimonials: React.FC = () => {
                     </motion.div>
                 </div>
 
-                {/* Gradient Mask Overlays */}
                 <div className="absolute inset-y-0 left-0 w-32 bg-gradient-to-r from-[#FAFAFA] dark:from-[#050505] to-transparent z-10 pointer-events-none" />
                 <div className="absolute inset-y-0 right-0 w-32 bg-gradient-to-l from-[#FAFAFA] dark:from-[#050505] to-transparent z-10 pointer-events-none" />
             </div>

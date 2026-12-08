@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import CareerHeader from './CareerHeader';
-import CareerCard from './CareerCard';
+import CareerHeader from './Header';
+import CareerCard from './Card';
 import { openings } from '../../data/career';
 import useSEO from '../../utils/useSEO';
 import { SITE_CONTACT } from '@/constants/site';
@@ -13,7 +13,7 @@ const CareersPage: React.FC = () => {
         description: 'We\'re hiring a Freelance Sales Executive (Female) in Kolkata. Commission-based, 100% work from home, flexible hours. Apply now at Mindtrix Media.',
         keywords: 'sales executive job Kolkata, Mindtrix Media careers, freelancing jobs Kolkata, digital marketing sales job, work from home sales job',
         canonicalPath: '/careers',
-        ogTitle: 'Careers — Mindtrix Media',
+        ogTitle: 'Careers â€” Mindtrix Media',
         ogDescription: 'Join our team or get in touch about potential opportunities at Mindtrix Media.',
         structuredData: {
             '@context': 'https://schema.org',
@@ -26,14 +26,13 @@ const CareersPage: React.FC = () => {
                 address: { '@type': 'PostalAddress', addressLocality: 'Kolkata', addressCountry: 'IN' },
             },
             hiringOrganization: { '@type': 'Organization', name: 'Mindtrix Media', sameAs: 'https://www.mindtrixmedia.com' },
-            description: 'Mindtrix Media is hiring a Freelance Sales Executive (Female), based in Kolkata, work from home. Commission-based income with no earning cap. Promote custom websites, CRM, ERP and business automation solutions to businesses across Kolkata and India. Transparent direct hiring — no fees, no middlemen.',
+            description: 'Mindtrix Media is hiring a Freelance Sales Executive (Female), based in Kolkata, work from home. Commission-based income with no earning cap. Promote custom websites, CRM, ERP and business automation solutions to businesses across Kolkata and India. Transparent direct hiring â€” no fees, no middlemen.',
             email: SITE_CONTACT.email,
         },
     });
 
     return (
         <div className="pt-28 md:pt-36 2xl:pt-40 pb-0 relative">
-            {/* Background Pattern */}
             <div className="absolute inset-0 opacity-[0.03] pointer-events-none"
                 style={{
                     backgroundImage: 'radial-gradient(#000 1px, transparent 1px)',
@@ -44,7 +43,6 @@ const CareersPage: React.FC = () => {
             <div className="max-w-7xl mx-auto px-4 md:px-8 2xl:px-20 relative z-10">
                 <CareerHeader />
 
-                {/* Current Openings Section */}
                 <motion.section
                     initial={{ opacity: 0, y: 30 }}
                     whileInView={{ opacity: 1, y: 0 }}
@@ -59,7 +57,6 @@ const CareersPage: React.FC = () => {
                         </div>
                     ) : (
                         <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 md:gap-6 items-stretch">
-                            {/* Left Card - No Openings Message */}
                             <motion.div
                                 initial={{ opacity: 0, y: 30 }}
                                 whileInView={{ opacity: 1, y: 0 }}
@@ -103,7 +100,6 @@ const CareersPage: React.FC = () => {
                                 </div>
                             </motion.div>
 
-                            {/* Right Card - How It Works */}
                             <motion.div
                                 initial={{ opacity: 0, y: 30 }}
                                 whileInView={{ opacity: 1, y: 0 }}

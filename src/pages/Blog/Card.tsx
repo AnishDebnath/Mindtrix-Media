@@ -26,7 +26,6 @@ const ArticleCard: React.FC<ArticleCardProps> = ({ article, delay }) => {
         >
             <Link to={`/blog/${article.id}`} className="block h-full">
                 <div className="bg-white dark:bg-neutral-950/70 backdrop-blur-md rounded-2xl md:rounded-3xl border border-slate-200/90 dark:border-white/[0.08] shadow-[0_2px_12px_rgba(0,0,0,0.04)] hover:shadow-md hover:border-slate-300 transition-all duration-300 p-2 h-full flex flex-col">
-                    {/* Image Container - Compacted */}
                     <div className="aspect-[16/10] relative overflow-hidden bg-slate-50 dark:bg-slate-800/50 rounded-xl md:rounded-2xl mb-2 border border-slate-100 dark:border-white/5">
                         <img
                             src={article.img}
@@ -37,7 +36,6 @@ const ArticleCard: React.FC<ArticleCardProps> = ({ article, delay }) => {
                         <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-60 group-hover:opacity-40 transition-opacity duration-500" />
                     </div>
 
-                    {/* Content Area - Compact Spacing */}
                     <div className="px-2.5 pb-2.5 flex flex-col flex-1">
                         <h2 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white mb-1.5 tracking-tight group-hover:text-primary transition-colors duration-300 line-clamp-2">
                             {article.title}

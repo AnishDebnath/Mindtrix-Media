@@ -71,10 +71,8 @@ const Testimonials: React.FC = () => {
                     className="text-center max-w-2xl mx-auto mb-8 md:mb-10"
                 />
 
-                {/* Two Column Layout */}
                 <div className="flex flex-col lg:flex-row gap-6 lg:gap-8 items-stretch">
 
-                    {/* Left Column - Featured Card */}
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
@@ -111,7 +109,7 @@ const Testimonials: React.FC = () => {
                                         transition={{ duration: 0.4, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
                                         className="text-sm md:text-base font-normal text-white leading-relaxed"
                                     >
-                                        “{featuredTestimonial.text}”
+                                        â€œ{featuredTestimonial.text}â€
                                     </motion.blockquote>
                                     <motion.div
                                         initial={{ opacity: 0, y: 10 }}
@@ -165,7 +163,6 @@ const Testimonials: React.FC = () => {
                         </div>
                     </motion.div>
 
-                    {/* Right Column - Sticky CTA Card */}
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
@@ -211,7 +208,6 @@ const Testimonials: React.FC = () => {
                             ))}
                         </div>
 
-                        {/* Background Effects */}
                         <div className="absolute top-0 right-0 w-80 h-80 bg-primary/5 blur-[100px] rounded-full pointer-events-none" />
                         <div className="absolute bottom-0 left-0 w-80 h-80 bg-primary/5 blur-[100px] rounded-full pointer-events-none" />
                     </motion.div>

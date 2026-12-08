@@ -6,7 +6,6 @@ import About from './About';
 import useSEO from '../../utils/useSEO';
 import { SITE_CONTACT, SOCIAL_LINKS } from '@/constants/site';
 
-// Lazy Components
 const Advertisement = lazy(() => import('../../components/sections/Advertisement'));
 const WhyChooseUs = lazy(() => import('../../components/sections/WhyChooseUs'));
 const Process = lazy(() => import('../../components/sections/Process'));
@@ -27,10 +26,10 @@ const Home: React.FC = () => {
 
     useSEO({
         title: 'Mindtrix Media | Website Development & Software Solutions',
-        description: 'Mindtrix Media builds professional websites, e-commerce stores, custom CRM systems, and ERP platforms for businesses worldwide. See a free prototype before you pay — zero risk.',
+        description: 'Mindtrix Media builds professional websites, e-commerce stores, custom CRM systems, and ERP platforms for businesses worldwide. See a free prototype before you pay â€” zero risk.',
         keywords: 'website development company, custom CRM development, ERP software development, ecommerce website development, business website design, web development agency India, SaaS development, responsive web design, Mindtrix Media',
         canonicalPath: '/',
-        ogTitle: 'Mindtrix Media — Professional Website & Software Development Agency',
+        ogTitle: 'Mindtrix Media â€” Professional Website & Software Development Agency',
         ogDescription: 'We build websites, e-commerce stores, CRM systems & ERP platforms for businesses worldwide. Free prototype before development. Zero risk.',
         structuredData: {
             '@context': 'https://schema.org',

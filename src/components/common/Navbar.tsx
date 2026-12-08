@@ -1,7 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import whiteLogo from '@/assets/white-logo.png';
 import blackLogo from '@/assets/black-logo.png';
 import { Products, Clients, More } from './navbar dropdown';
 import { SITE_URLS } from '@/constants/site';
@@ -119,12 +118,10 @@ const Navbar: React.FC<NavbarProps> = ({ darkMode = false }) => {
                     ref={navRef}
                     className="w-auto bg-white dark:bg-[#0A0A0A] border border-slate-300 dark:border-white/[0.1] rounded-2xl shadow-md shadow-slate-200/50 dark:shadow-[0_0_24px_rgba(0,0,0,0.5),inset_0_1px_0_0_rgba(255,255,255,0.08)] flex items-center justify-start gap-3 xl:gap-4 px-3 py-1.5 transition-all duration-300 relative z-20"
                 >
-                    {/* Logo */}
                     <Link to="/" className="flex items-center group ml-1 sm:ml-2 py-1">
-                        <img src={darkMode ? whiteLogo : blackLogo} alt="Mindtrix Media" loading="lazy" className="h-6 md:h-7 2xl:h-8 w-auto object-contain" />
+                        <img src={blackLogo} alt="Mindtrix Media" loading="lazy" className="h-6 md:h-7 2xl:h-8 w-auto object-contain" />
                     </Link>
 
-                    {/* Desktop Nav Links */}
                     <div
                         className="flex items-center bg-slate-100 dark:bg-neutral-900 rounded-xl p-1 border border-slate-200 dark:border-white/[0.06]"
                         onMouseLeave={() => setHoveredPath(null)}
@@ -195,7 +192,6 @@ const Navbar: React.FC<NavbarProps> = ({ darkMode = false }) => {
                         })}
                     </div>
 
-                    {/* Actions */}
                     <div className="flex items-center gap-2 mr-1">
                         <ActionButton to="/contact" className="pl-3.5">
                             Contact us
@@ -204,7 +200,6 @@ const Navbar: React.FC<NavbarProps> = ({ darkMode = false }) => {
 
                 </nav>
 
-                {/* Mega & Regular Dropdown Menu Views */}
                 <AnimatePresence mode="wait">
                     {activeDropdown && (
                         <motion.div

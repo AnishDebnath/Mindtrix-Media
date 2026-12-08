@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { articles } from '../../data/blog';
-import BlogCard from './BlogCard';
+import BlogCard from './Card';
 import { CTA } from '../../components/sections';
 import TitleIconCapsule from '../../components/ui/TitleIconCapsule';
 import useSEO from '../../utils/useSEO';
@@ -52,7 +52,7 @@ const BlogPost: React.FC = () => {
                 },
             }
             : {
-                title: 'Article Not Found — Mindtrix Media Blog',
+                title: 'Article Not Found â€” Mindtrix Media Blog',
                 description: 'The article you are looking for could not be found.',
                 canonicalPath: '/blog',
             }
@@ -75,7 +75,6 @@ const BlogPost: React.FC = () => {
         <div className="pt-28 md:pt-36 2xl:pt-40 pb-0 relative">
             <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
 
-                {/* Header */}
                 <div className="mb-12 text-center">
                     <motion.div
                         initial={{ opacity: 0, scale: 0.9 }}
@@ -115,7 +114,6 @@ const BlogPost: React.FC = () => {
                     </div>
                 </div>
 
-                {/* Main Hero Image with Parallax */}
                 <motion.div
                     style={{ scale: heroScale, opacity: heroOpacity }}
                     className="aspect-video w-full rounded-[1.5rem] overflow-hidden shadow-2xl mb-16 md:mb-24 ring-1 ring-slate-900/5 dark:ring-white/10"
@@ -124,7 +122,6 @@ const BlogPost: React.FC = () => {
                     <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent pointer-events-none" />
                 </motion.div>
 
-                {/* Content Sections */}
                 <div className="mx-auto mb-8 md:mb-10 space-y-8 md:space-y-12">
                     {article.content && (article.content as any[]).map((block: any, index: number) => {
                         if (block.type === 'image') {
@@ -156,7 +153,6 @@ const BlogPost: React.FC = () => {
                     })}
                 </div>
 
-                {/* Share Article */}
                 <div className="flex flex-wrap items-center justify-center gap-2.5 mt-4 mb-10">
                     <button
                         type="button"
@@ -201,7 +197,6 @@ const BlogPost: React.FC = () => {
 
                 <div className="border-t border-slate-200 dark:border-white/10 my-16 w-full" />
 
-                {/* More Articles */}
                 <div className="w-full mb-20 md:mb-32">
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}

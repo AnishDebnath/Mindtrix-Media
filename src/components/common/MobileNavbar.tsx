@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import whiteLogo from '@/assets/white-logo.png';
 import blackLogo from '@/assets/black-logo.png';
 import { Products, Clients, More } from './navbar dropdown';
 import { SITE_URLS } from '@/constants/site';
@@ -42,12 +41,10 @@ const MobileNavbar: React.FC<MobileNavbarProps> = ({ darkMode = false }) => {
         return () => window.removeEventListener('scroll', handleScroll);
     }, []);
 
-    // Close dropdown on route change
     useEffect(() => {
         setActiveDropdown(null);
     }, [location.pathname]);
 
-    // Prevent body scrolling when dropdown window is open
     useEffect(() => {
         if (activeDropdown) {
             document.body.style.overflow = 'hidden';
@@ -74,7 +71,6 @@ const MobileNavbar: React.FC<MobileNavbarProps> = ({ darkMode = false }) => {
 
     return (
         <div className="lg:hidden">
-            {/* Mobile Top Header Bar */}
             <motion.header
                 initial={{ y: -60, opacity: 0 }}
                 animate={{ y: 0, opacity: 1 }}
@@ -83,19 +79,16 @@ const MobileNavbar: React.FC<MobileNavbarProps> = ({ darkMode = false }) => {
                     }`}
             >
                 <div className="max-w-md mx-auto bg-white dark:bg-[#0A0A0A] border border-slate-300 dark:border-white/[0.1] rounded-2xl shadow-md shadow-slate-200/50 dark:shadow-[0_0_24px_rgba(0,0,0,0.5)] px-3 sm:px-3.5 py-1.5 sm:py-2 flex items-center justify-between gap-2">
-                    {/* Left Side: Brand Logo */}
                     <Link to="/" className="flex items-center group py-0.5 shrink-0">
                         <img
-                            src={darkMode ? whiteLogo : blackLogo}
+                            src={blackLogo}
                             alt="Mindtrix Media"
                             loading="lazy"
                             className="h-7 sm:h-8 w-auto object-contain"
                         />
                     </Link>
 
-                    {/* Right Side: Creative & Contact CTA */}
                     <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
-                        {/* Creative Menu Pill with New Badge */}
                         <a
                             href={SITE_URLS.creative}
                             target="_blank"
@@ -108,7 +101,6 @@ const MobileNavbar: React.FC<MobileNavbarProps> = ({ darkMode = false }) => {
                             </span>
                         </a>
 
-                        {/* Contact CTA matching desktop design and Creative size */}
                         <Link
                             to="/contact"
                             className="h-7 sm:h-8 pl-2.5 sm:pl-3 pr-1 rounded-xl text-xs font-semibold transition-all bg-slate-950 hover:bg-slate-800 dark:bg-white dark:hover:bg-neutral-200 text-white dark:text-black shadow-xs hover:shadow-md active:scale-95 flex items-center gap-1.5 shrink-0 select-none group"
@@ -124,7 +116,6 @@ const MobileNavbar: React.FC<MobileNavbarProps> = ({ darkMode = false }) => {
                 </div>
             </motion.header>
 
-            {/* Mobile Bottom App Navigation Dock */}
             <motion.nav
                 initial={{ y: 80, opacity: 0 }}
                 animate={{ y: 0, opacity: 1 }}
@@ -202,11 +193,9 @@ const MobileNavbar: React.FC<MobileNavbarProps> = ({ darkMode = false }) => {
                 </div>
             </motion.nav>
 
-            {/* Mobile Floating Dropdown Window: Ends just before bottom navbar */}
             <AnimatePresence>
                 {activeDropdown && (
                     <>
-                        {/* Backdrop */}
                         <motion.div
                             initial={{ opacity: 0 }}
                             animate={{ opacity: 1 }}
@@ -215,7 +204,6 @@ const MobileNavbar: React.FC<MobileNavbarProps> = ({ darkMode = false }) => {
                             className="fixed inset-0 bg-black/40 z-[980]"
                         />
 
-                        {/* Floating Window Above Bottom Navbar */}
                         <motion.div
                             key={activeDropdown}
                             initial={{ opacity: 0, y: 15, scale: 0.98 }}
@@ -224,7 +212,6 @@ const MobileNavbar: React.FC<MobileNavbarProps> = ({ darkMode = false }) => {
                             transition={{ duration: 0.2, ease: [0.16, 1, 0.3, 1] }}
                             className="fixed bottom-[5.5rem] inset-x-3 sm:inset-x-8 max-w-md mx-auto z-[985] bg-white dark:bg-[#0A0A0A] rounded-2xl border border-slate-200 dark:border-white/10 shadow-[0_16px_45px_rgba(0,0,0,0.2)] dark:shadow-[0_16px_45px_rgba(0,0,0,0.85)] max-h-[calc(100vh-9.5rem)] overflow-y-auto p-3.5"
                         >
-                            {/* Window Header */}
                             <div className="flex items-center justify-between pb-2.5 mb-2.5 border-b border-slate-100 dark:border-white/10 px-0.5">
                                 <div className="flex items-center gap-2 min-w-0">
                                     <div className="w-7 h-7 rounded-lg bg-primary/10 dark:bg-primary/20 flex items-center justify-center text-primary shrink-0">
@@ -254,7 +241,6 @@ const MobileNavbar: React.FC<MobileNavbarProps> = ({ darkMode = false }) => {
                                 </button>
                             </div>
 
-                            {/* Specific Dropdown Content */}
                             <div className="w-full">
                                 {activeDropdown === 'Products' && (
                                     <Products onClose={() => setActiveDropdown(null)} isMobile={true} />

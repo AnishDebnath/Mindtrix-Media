@@ -27,7 +27,6 @@ const CTA: React.FC = () => {
                 viewport={{ once: true }}
                 className="max-w-6xl mx-auto relative rounded-2xl md:rounded-3xl overflow-hidden bg-white dark:bg-neutral-950 border border-slate-200/90 dark:border-white/[0.1] p-8 md:p-14 2xl:p-16 shadow-[0_2px_12px_rgba(0,0,0,0.04)]"
             >
-                {/* Radial Top Spotlight Glow */}
                 <div
                     className="absolute inset-0 pointer-events-none"
                     style={{
@@ -35,11 +34,9 @@ const CTA: React.FC = () => {
                     }}
                 />
 
-                {/* Subtle Radial Dot Grid Overlay */}
                 <div className="absolute inset-0 [background-image:radial-gradient(rgba(100,116,139,0.18)_1.2px,transparent_1.2px)] [background-size:24px_24px] pointer-events-none" />
 
                 <div className="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
-                    {/* Left Side */}
                     <div className="text-left">
                         <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl border border-slate-300 dark:border-white/[0.12] bg-white dark:bg-white/[0.05] shadow-sm mb-4">
                             <span className="text-primary font-semibold uppercase text-xs tracking-wider flex items-center gap-1.5">
@@ -59,7 +56,6 @@ const CTA: React.FC = () => {
                         </ActionButton>
                     </div>
 
-                    {/* Right Side - The Card */}
                     <div className="relative flex justify-center lg:justify-end">
                         <motion.div
                             initial={{ opacity: 0, rotate: 3, y: 30 }}

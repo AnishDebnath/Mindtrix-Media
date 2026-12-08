@@ -29,7 +29,6 @@ const ProjectCard: React.FC<ProductCardProps> = ({ product, index }) => {
             <div className="bg-white dark:bg-neutral-950/70 rounded-2xl md:rounded-3xl p-2 md:p-2.5 border border-slate-200/90 dark:border-white/[0.08] shadow-[0_4px_20px_rgba(0,0,0,0.04)] backdrop-blur-md overflow-hidden">
                 <div className={`flex flex-col lg:flex-row items-stretch gap-4 lg:gap-6 ${isAlternate ? 'lg:flex-row-reverse' : ''}`}>
 
-                    {/* Left/Right Visual Box: Gradient Frame + Floating UI Preview Window */}
                     <div
                         onClick={() => navigate(detailPath)}
                         className={`w-full lg:w-[46%] rounded-xl md:rounded-2xl p-4 sm:p-5 md:p-5 flex items-center justify-center relative overflow-hidden cursor-pointer group ${
@@ -38,7 +37,6 @@ const ProjectCard: React.FC<ProductCardProps> = ({ product, index }) => {
                                 : 'bg-gradient-to-br from-primary/20 via-indigo-100/70 to-secondary/15 dark:from-primary/20 dark:via-neutral-900 dark:to-secondary/10'
                         }`}
                     >
-                        {/* Subtle Grid Line Pattern */}
                         <div
                             className="absolute inset-0 opacity-30 dark:opacity-15 pointer-events-none"
                             style={{
@@ -47,7 +45,6 @@ const ProjectCard: React.FC<ProductCardProps> = ({ product, index }) => {
                             }}
                         />
 
-                        {/* Floating Inner Image Frame (Clean Image Only) */}
                         <div className="relative z-10 w-full max-w-[440px] bg-white dark:bg-neutral-950 rounded-xl md:rounded-2xl border border-slate-200/90 dark:border-white/10 shadow-xl overflow-hidden transform group-hover:scale-[1.02] transition-transform duration-500">
                             <div className="aspect-video w-full overflow-hidden bg-slate-100 dark:bg-black">
                                 <MediaPreview src={product.image} alt={product.title} />
@@ -55,9 +52,7 @@ const ProjectCard: React.FC<ProductCardProps> = ({ product, index }) => {
                         </div>
                     </div>
 
-                    {/* Right/Left Details Content */}
                     <div className="w-full lg:w-[54%] p-4 sm:p-5 md:p-6 flex flex-col justify-center items-start text-left">
-                        {/* Category/Client Label */}
                         <div className="flex items-center gap-2.5 mb-2">
                             {(product as any).logo && (
                                 <img src={(product as any).logo} alt={product.client} loading="lazy" className="h-6 w-auto object-contain" />
@@ -67,7 +62,6 @@ const ProjectCard: React.FC<ProductCardProps> = ({ product, index }) => {
                             </span>
                         </div>
 
-                        {/* Title */}
                         <h3
                             onClick={() => navigate(detailPath)}
                             className="cursor-pointer text-xl sm:text-2xl md:text-3xl font-bold text-slate-900 dark:text-white mb-2.5 tracking-tight leading-tight hover:text-primary transition-colors"
@@ -75,12 +69,10 @@ const ProjectCard: React.FC<ProductCardProps> = ({ product, index }) => {
                             {product.title.split(':')[0]}
                         </h3>
 
-                        {/* Description */}
                         <p className="text-xs sm:text-sm text-slate-600 dark:text-neutral-400 leading-relaxed mb-4 line-clamp-2">
                             {product.description}
                         </p>
 
-                        {/* Services/Highlights List */}
                         <ul className="space-y-1.5 mb-6">
                             {product.services.slice(0, 4).map((service, idx) => (
                                 <li key={idx} className="flex items-start gap-2.5 text-xs sm:text-sm text-slate-600 dark:text-neutral-400">
@@ -92,7 +84,6 @@ const ProjectCard: React.FC<ProductCardProps> = ({ product, index }) => {
                             ))}
                         </ul>
 
-                        {/* Action Area */}
                         <div className="flex flex-wrap items-center gap-2.5 w-full sm:w-auto">
                             {productItems.some(p => p.id === product.id) ? (
                                 product.id === 'digital-album' || product.id === 'digital-invitation' ? (

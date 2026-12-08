@@ -1,11 +1,9 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import whiteLogo from '@/assets/white-logo.png';
 import blackLogo from '@/assets/black-logo.png';
 import { SOCIAL_LINKS } from '@/constants/site';
 
-// Socials array removed in favor of inline branded SVGs matching Creative-Mindtrix-Media
 
 const footerLinks = [
     {
@@ -40,11 +38,9 @@ const Footer: React.FC = () => {
             >
                 <div className="max-w-7xl mx-auto w-full h-full flex flex-col justify-between">
                     <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 mb-10 md:mb-20">
-                        {/* Branding */}
                         <div className="lg:col-span-5 flex flex-col items-start">
                             <Link to="/" className="inline-block mb-6 group">
-                                <img src={blackLogo} alt="Mindtrix Media" loading="lazy" className="h-7 md:h-8 2xl:h-9 w-auto object-contain block dark:hidden" />
-                                <img src={whiteLogo} alt="Mindtrix Media" loading="lazy" className="h-7 md:h-8 2xl:h-9 w-auto object-contain hidden dark:block" />
+                                <img src={blackLogo} alt="Mindtrix Media" loading="lazy" className="h-7 md:h-8 2xl:h-9 w-auto object-contain block" />
                             </Link>
                             <h3 className="text-lg md:text-xl font-semibold text-slate-900 dark:text-white mb-4 md:mb-5 leading-tight tracking-tight">Websites, Software & Creative <br />Built to Scale Your Business.</h3>
                             <p className="text-slate-600 dark:text-slate-400 text-sm md:text-base max-w-sm mb-5 md:mb-6 leading-relaxed">A software and creative studio building custom websites, CRM & ERP systems, brand identity, and digital products that turn ideas into measurable growth.</p>
@@ -54,7 +50,6 @@ const Footer: React.FC = () => {
                             </Link>
                         </div>
 
-                        {/* Links Grid */}
                         <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 lg:pl-12 pt-0 md:pt-4">
                             {footerLinks.map((col, idx) => (
                                 <div key={idx}>
@@ -75,12 +70,10 @@ const Footer: React.FC = () => {
                                 </div>
                             ))}
 
-                            {/* Socials - exact style from Creative-Mindtrix-Media */}
                             <div>
                                 <h4 className="text-slate-900 dark:text-white font-bold mb-5 md:mb-6 text-sm md:text-base">Get In Touch</h4>
                                 <p className="text-slate-600 dark:text-slate-400 mb-4 text-xs md:text-sm">Connect with us via our socials</p>
                                 <div className="flex items-center flex-wrap gap-2.5">
-                                    {/* Facebook */}
                                     <a
                                         href={SOCIAL_LINKS.facebook}
                                         target="_blank"
@@ -93,7 +86,6 @@ const Footer: React.FC = () => {
                                         </svg>
                                     </a>
 
-                                    {/* Instagram with signature colorful gradient */}
                                     <a
                                         href={SOCIAL_LINKS.instagram}
                                         target="_blank"
@@ -115,7 +107,6 @@ const Footer: React.FC = () => {
                                         </svg>
                                     </a>
 
-                                    {/* YouTube */}
                                     <a
                                         href={SOCIAL_LINKS.youtube}
                                         target="_blank"
@@ -128,7 +119,6 @@ const Footer: React.FC = () => {
                                         </svg>
                                     </a>
 
-                                    {/* X (Twitter) */}
                                     <a
                                         href={SOCIAL_LINKS.x}
                                         target="_blank"
@@ -141,7 +131,6 @@ const Footer: React.FC = () => {
                                         </svg>
                                     </a>
 
-                                    {/* LinkedIn */}
                                     <a
                                         href={SOCIAL_LINKS.linkedin}
                                         target="_blank"
@@ -158,13 +147,12 @@ const Footer: React.FC = () => {
                         </div>
                     </div>
 
-                    {/* Bottom */}
                     <div className="relative mt-auto pt-2 md:pt-8 lg:pt-16 pb-2 sm:pb-4">
                         <div className="absolute bottom-0 left-0 right-0 flex justify-center items-end pointer-events-none select-none">
                             <h1 className="text-[20vw] md:text-[18vw] lg:text-[16vw] 2xl:text-[14vw] font-black text-center text-slate-900/[0.07] dark:text-white/[0.05] leading-[0.75] tracking-tighter whitespace-nowrap font-display translate-y-[15%]">Mindtrix</h1>
                         </div>
                         <div className="relative z-10 text-center">
-                            <p className="text-slate-500 text-xs md:text-sm font-medium">© All Right Reserved by Mindtrix Media - 2025</p>
+                            <p className="text-slate-500 text-xs md:text-sm font-medium">Â© All Right Reserved by Mindtrix Media - 2025</p>
                         </div>
                     </div>
                 </div>

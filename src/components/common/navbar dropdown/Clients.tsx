@@ -20,7 +20,6 @@ export interface ClientsProps {
     isMobile?: boolean;
 }
 
-// 4 Active Long-term Partner Clients
 const featuredClients: ClientCardItem[] = [
     {
         id: 'tph',
@@ -48,7 +47,6 @@ const featuredClients: ClientCardItem[] = [
     }
 ];
 
-// Helper to assign semantic icons based on product id
 const getProjectIcon = (id: string): string => {
     switch (id) {
         case 'car-rental-erp':
@@ -68,7 +66,6 @@ const getProjectIcon = (id: string): string => {
     }
 };
 
-// Only show pre-built projects in the Pre-built Projects section
 const projectList = prebuiltProjects;
 
 const containerVariants: Variants = {
@@ -108,7 +105,6 @@ export const Clients: React.FC<ClientsProps> = ({ onClose, isMobile = false }) =
         >
             <div className={isMobile ? 'w-full' : 'bg-white dark:bg-[#0A0A0A] rounded-2xl p-3.5 sm:p-5 shadow-[0_20px_50px_rgba(0,0,0,0.15)] dark:shadow-[0_20px_50px_rgba(0,0,0,0.9)] border border-slate-200 dark:border-white/10 overflow-hidden'}>
 
-                {/* Top Header: Enterprise Partners (Desktop only, mobile sheet has own header) */}
                 {!isMobile && (
                     <motion.div variants={itemVariants} className="flex items-center gap-2 mb-4">
                         <span className="material-symbols-rounded text-primary text-xl">handshake</span>
@@ -118,7 +114,6 @@ export const Clients: React.FC<ClientsProps> = ({ onClose, isMobile = false }) =
                     </motion.div>
                 )}
 
-                {/* TOP ROW: 4 Active Long-term Partner Client Cards */}
                 <motion.div variants={itemVariants} className="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-3 mb-3.5">
                     {featuredClients.map((client) => (
                         <motion.div key={client.id} whileHover={{ y: -3 }} whileTap={{ scale: 0.97 }} transition={{ duration: 0.2 }}>
@@ -127,7 +122,6 @@ export const Clients: React.FC<ClientsProps> = ({ onClose, isMobile = false }) =
                                 onClick={onClose}
                                 className="group flex flex-col items-center cursor-pointer"
                             >
-                                {/* Card Graphic Viewport: Just Logo like products dropdown */}
                                 <div className="relative w-full h-18 sm:h-24 md:h-28 rounded-xl bg-[#F8FAFC] dark:bg-black border border-slate-200 dark:border-white/10 group-hover:border-primary/50 group-hover:shadow-sm transition-all duration-300 p-2 sm:p-3 flex items-center justify-center overflow-hidden">
                                     <img
                                         src={client.logo}
@@ -137,7 +131,6 @@ export const Clients: React.FC<ClientsProps> = ({ onClose, isMobile = false }) =
                                     />
                                 </div>
 
-                                {/* Client Name Below Div */}
                                 <span className="text-[11px] sm:text-xs font-semibold text-slate-800 dark:text-neutral-200 mt-1.5 group-hover:text-primary transition-colors text-center truncate w-full px-1">
                                     {client.name}
                                 </span>
@@ -146,14 +139,12 @@ export const Clients: React.FC<ClientsProps> = ({ onClose, isMobile = false }) =
                     ))}
                 </motion.div>
 
-                {/* SECTION LABEL: Projects */}
                 <motion.div variants={itemVariants} className="mb-1.5 px-0.5">
                     <span className="text-[10px] sm:text-[11px] font-semibold text-slate-400 dark:text-neutral-500 uppercase tracking-wider">
                         Pre-built Projects
                     </span>
                 </motion.div>
 
-                {/* MIDDLE SECTION: List of Mindtrix Built Projects */}
                 <motion.div variants={itemVariants} className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 sm:gap-x-6 sm:gap-y-0.5 mb-3.5">
                     {projectList.map((item) => (
                         <motion.div key={item.id} whileHover={{ x: 2 }} whileTap={{ scale: 0.99 }} transition={{ duration: 0.15 }}>
@@ -179,7 +170,6 @@ export const Clients: React.FC<ClientsProps> = ({ onClose, isMobile = false }) =
                     ))}
                 </motion.div>
 
-                {/* BOTTOM BANNER: Direct page redirect on mobile, full banner on desktop */}
                 <motion.div variants={itemVariants}>
                     {isMobile ? (
                         <Link

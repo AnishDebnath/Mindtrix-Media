@@ -2,7 +2,6 @@ import React, { useState, useEffect, Suspense, lazy } from 'react';
 import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 
-// Lazy loaded Pages
 const Home = lazy(() => import('./pages/Home'));
 const Blog = lazy(() => import('./pages/Blog'));
 const About = lazy(() => import('./pages/About'));
@@ -12,34 +11,29 @@ const Clients = lazy(() => import('./pages/Clients'));
 const Contact = lazy(() => import('./pages/Contact'));
 const FreePrototypePage = lazy(() => import('./pages/FreePrototype'));
 const ProductDetail = lazy(() => import('./pages/ProjectDetails'));
-const BlogPost = lazy(() => import('./pages/Blog/BlogPost'));
+const BlogPost = lazy(() => import('./pages/Blog/Post'));
 const Careers = lazy(() => import('./pages/Careers'));
 const Footer = lazy(() => import('./components/common/Footer'));
 
-// Components
 import { Navbar, MobileNavbar } from './components/common';
 import { Layout } from './components/layout';
 
-// Scroll to top component
 const ScrollToTop = () => {
   const { pathname } = useLocation();
 
   useEffect(() => {
-    // Save original style to restore it after the jump
     const htmlElement = document.documentElement;
     const currentScrollBehavior = htmlElement.style.scrollBehavior;
 
     // Disable smooth scrolling temporarily for an instant jump
     htmlElement.style.scrollBehavior = 'auto';
 
-    // Jump to top
     window.scrollTo(0, 0);
 
     // Some browsers need it directly on the element
     htmlElement.scrollTo(0, 0);
 
     // Restore original scroll behavior after a slight delay
-    // This delay is necessary to ensure the jump has been processed
     const timer = setTimeout(() => {
       htmlElement.style.scrollBehavior = currentScrollBehavior;
     }, 0);

@@ -59,7 +59,6 @@ const services = [
 const Services: React.FC = () => {
     return (
         <section className="py-8 md:py-12 2xl:py-16 bg-transparent relative overflow-hidden" id="services">
-            {/* Subtle Grid Pattern */}
             <div className="absolute inset-0 opacity-[0.03] dark:opacity-[0.05] pointer-events-none"
                 style={{
                     backgroundImage: `linear-gradient(#000 1px, transparent 1px), linear-gradient(90deg, #000 1px, transparent 1px)`,
@@ -88,7 +87,6 @@ const Services: React.FC = () => {
                         const isEvenRow = Math.floor(idx / 2) % 2 === 0;
                         const isFirstInRow = idx % 2 === 0;
 
-                        // Layout pattern: 
                         // Row 1: 7 spans, 5 spans
                         // Row 2: 5 spans, 7 spans
                         const colSpan = isEvenRow

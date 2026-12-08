@@ -1,24 +1,23 @@
 import React, { lazy, Suspense } from 'react';
-import AboutHeader from './AboutHeader';
-import AboutHeroImage from './AboutHeroImage';
-import AboutValues from './AboutValues';
-import AboutStats from './AboutStats';
-import AboutTeam from './AboutTeam';
+import AboutHeader from './Header';
+import AboutHeroImage from './HeroImage';
+import AboutValues from './Values';
+import AboutStats from './Stats';
+import AboutTeam from './Team';
 import { BrandShowcase } from '../../components/sections';
 import useSEO from '../../utils/useSEO';
 
-// Lazy Components
 const WhyChooseUs = lazy(() => import('../../components/sections/WhyChooseUs'));
 const ProductTestimonials = lazy(() => import('../../components/sections/ProductTestimonials'));
 const CTA = lazy(() => import('../../components/sections/CTA'));
 
 const AboutPage: React.FC = () => {
     useSEO({
-        title: 'About Mindtrix Media | Web & Software Development Agency — Kolkata, India',
-        description: 'Meet the team behind Mindtrix Media — a website and software development agency based in Kolkata, India. We build CRM, ERP, e-commerce & SaaS solutions for businesses worldwide.',
+        title: 'About Mindtrix Media | Web & Software Development Agency â€” Kolkata, India',
+        description: 'Meet the team behind Mindtrix Media â€” a website and software development agency based in Kolkata, India. We build CRM, ERP, e-commerce & SaaS solutions for businesses worldwide.',
         keywords: 'about Mindtrix Media, web development agency Kolkata, software development team India, digital agency about us, CRM ERP development agency',
         canonicalPath: '/about',
-        ogTitle: 'About Mindtrix Media — Our Mission, Vision & Team',
+        ogTitle: 'About Mindtrix Media â€” Our Mission, Vision & Team',
         ogDescription: 'We are a Kolkata-based digital agency building professional websites, CRM, ERP & SaaS products for companies worldwide. Learn our story and meet our team.',
         structuredData: {
             '@context': 'https://schema.org',
@@ -35,7 +34,6 @@ const AboutPage: React.FC = () => {
     });
     return (
         <div className="pt-28 md:pt-36 2xl:pt-40 pb-0 relative">
-            {/* Background Pattern */}
             <div className="absolute inset-0 opacity-[0.03] pointer-events-none"
                 style={{
                     backgroundImage: 'radial-gradient(#000 1px, transparent 1px)',

@@ -1,7 +1,6 @@
 import React, { useRef, useState } from 'react';
 import { motion, useMotionValue, useAnimationFrame } from 'framer-motion';
 
-// ponytail: import local brand assets directly
 import tphLogo from '@/assets/brand logo/the-photographer-house.png';
 import charuLogo from '@/assets/brand logo/charu-enterprises.png';
 import crhLogo from '@/assets/brand logo/camera-rental-house.png';
@@ -49,7 +48,6 @@ const BrandShowcase: React.FC = () => {
 
     return (
         <div className="py-4 md:py-6 px-4 md:px-8 overflow-hidden relative">
-            {/* Fade Filters */}
             <div className="absolute inset-y-0 left-0 w-16 md:w-28 bg-gradient-to-r from-canvas dark:from-black to-transparent z-10 pointer-events-none" />
             <div className="absolute inset-y-0 right-0 w-16 md:w-28 bg-gradient-to-l from-canvas dark:from-black to-transparent z-10 pointer-events-none" />
 

@@ -90,13 +90,11 @@ const PrototypeForm: React.FC = () => {
                     background: #94A3B8;
                 }
             `}</style>
-            {/* Decorative Ribbon */}
             <div className="absolute top-0 right-0 bg-secondary text-slate-950 text-[12px] md:text-[13px] font-black uppercase tracking-[0.15em] py-1.5 px-12 rotate-45 translate-x-[28%] translate-y-[45%] shadow-md z-10 border-b border-black/10">
                 Free
             </div>
 
 
-            {/* Decorative gradient blobs */}
             <div className="absolute -top-20 -right-20 w-64 h-64 bg-primary/10 rounded-full blur-3xl pointer-events-none" />
             <div className="absolute -bottom-20 -left-20 w-64 h-64 bg-secondary/10 rounded-full blur-3xl pointer-events-none" />
 

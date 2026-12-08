@@ -1,4 +1,3 @@
-// ponytail: local service images directly imported
 import customWebsiteDevImg from "@/assets/services/custom-website-development.png";
 import ecommerceSolutionsImg from "@/assets/services/ecommerce-solutions.png";
 import responsiveWebDesignImg from "@/assets/services/responsive-web-design.png";

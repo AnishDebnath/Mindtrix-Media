@@ -41,7 +41,6 @@ const Blog: React.FC = () => {
                     subtitle="Fresh perspectives on custom software architecture, e-commerce engineering, and system automation."
                 />
 
-                {/* Grid */}
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-5 lg:gap-6 max-w-5xl mx-auto">
                     {featuredArticles.map((post, i) => (
                         <Link to={`/blog/${post.id}`} key={i} className="block">

@@ -23,28 +23,26 @@ const onePagerFeatures = [
     'Single high-converting landing page',
     'Custom design + React / Node / Tailwind build',
     '2 revision rounds',
-    'Delivered in 1–2 weeks',
+    'Delivered in 1â€“2 weeks',
     'SEO, hosting & deployment handled',
     '24-hour support on a private channel',
     'Add-on: Extra pages available',
 ];
 
 const companySiteFeatures = [
-    { text: 'Multiple pages', tag: '3–5 pages' },
+    { text: 'Multiple pages', tag: '3â€“5 pages' },
     { text: 'CMS integration + blog template' },
     { text: '3 revision rounds' },
-    { text: 'Delivered in 3–4 weeks' },
+    { text: 'Delivered in 3â€“4 weeks' },
     { text: 'Add-on: Extra pages available' },
 ];
 
 const Pricing: React.FC = () => {
     return (
         <section id="pricing" className="py-8 md:py-12 2xl:py-16 bg-transparent relative overflow-hidden">
-            {/* Subtle background glow */}
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[400px] bg-primary/5 dark:bg-primary/[0.03] rounded-full blur-[140px] pointer-events-none" />
 
             <div className="max-w-7xl mx-auto px-4 md:px-8 2xl:px-20 relative z-10">
-                {/* Header Section */}
                 <div className="text-center max-w-2xl mx-auto mb-10 md:mb-12">
                     <motion.div
                         initial={{ opacity: 0, scale: 0.9 }}
@@ -83,7 +81,6 @@ const Pricing: React.FC = () => {
                     </motion.p>
                 </div>
 
-                {/* Main 2-Plan Section Container */}
                 <motion.div
                     initial={{ opacity: 0, y: 30 }}
                     whileInView={{ opacity: 1, y: 0 }}
@@ -92,10 +89,8 @@ const Pricing: React.FC = () => {
                     className="max-w-5xl mx-auto rounded-2xl md:rounded-3xl bg-white dark:bg-neutral-950/70 border border-slate-200/90 dark:border-white/[0.08] shadow-[0_2px_12px_rgba(0,0,0,0.04)] backdrop-blur-md overflow-hidden"
                 >
                     <div className="grid grid-cols-1 lg:grid-cols-2 divide-y lg:divide-y-0 lg:divide-x divide-slate-200/80 dark:divide-white/[0.08]">
-                        {/* Plan 1: One Pager */}
                         <div className="p-4 sm:p-5 md:p-6 flex flex-col justify-between relative group">
                             <div>
-                                {/* Top Header Row: Aligned with Company Site card */}
                                 <div className="flex items-center justify-between gap-3 mb-1.5 h-6 sm:h-7">
                                     <h3 className="text-lg sm:text-xl font-bold text-slate-900 dark:text-white tracking-tight leading-none">
                                         One Pager
@@ -107,7 +102,6 @@ const Pricing: React.FC = () => {
                                     designed and built end-to-end.
                                 </p>
 
-                                {/* Price Headline */}
                                 <div className="mb-4 pb-4 border-b border-slate-100 dark:border-white/[0.06]">
                                     <span className="block text-[10px] md:text-[11px] font-semibold text-slate-400 dark:text-neutral-500 uppercase tracking-wider mb-0.5">
                                         Fixed scope, one-time payment
@@ -117,7 +111,6 @@ const Pricing: React.FC = () => {
                                     </div>
                                 </div>
 
-                                {/* Checklist */}
                                 <ul className="space-y-2.5 mb-5">
                                     {onePagerFeatures.map((feat, idx) => (
                                         <li key={idx} className="flex items-start gap-2.5 text-xs sm:text-sm text-slate-700 dark:text-neutral-300">
@@ -130,19 +123,15 @@ const Pricing: React.FC = () => {
                                 </ul>
                             </div>
 
-                            {/* Button matching site Hero/Services canonical style */}
                             <ActionButton to="/contact" fullWidth className="mt-1">
                                 Book a call
                             </ActionButton>
                         </div>
 
-                        {/* Plan 2: Company Site */}
                         <div className="p-4 sm:p-5 md:p-6 flex flex-col justify-between relative bg-gradient-to-b from-primary/[0.03] to-transparent dark:from-primary/[0.06] group">
-                            {/* Accent Glow Top Right */}
                             <div className="absolute top-0 right-0 w-56 h-56 bg-primary/10 rounded-full blur-[80px] pointer-events-none" />
 
                             <div className="relative z-10">
-                                {/* Top Header Row: Aligned with One Pager card */}
                                 <div className="flex items-center justify-between gap-3 mb-1.5 h-6 sm:h-7">
                                     <h3 className="text-lg sm:text-xl font-bold text-primary tracking-tight leading-none">
                                         Company Site
@@ -158,7 +147,6 @@ const Pricing: React.FC = () => {
                                     makes you look like a category leader.
                                 </p>
 
-                                {/* Price Headline */}
                                 <div className="mb-4 pb-4 border-b border-slate-100 dark:border-white/[0.06]">
                                     <span className="block text-[10px] md:text-[11px] font-semibold text-slate-400 dark:text-neutral-500 uppercase tracking-wider mb-0.5">
                                         Fixed scope, part-by-part payment
@@ -168,13 +156,11 @@ const Pricing: React.FC = () => {
                                     </div>
                                 </div>
 
-                                {/* Divider */}
                                 <div className="text-[10px] font-bold uppercase tracking-wider text-primary mb-2.5 flex items-center gap-1.5">
                                     <span className="material-symbols-rounded text-xs text-secondary">add_circle</span>
                                     Everything in one pager, plus
                                 </div>
 
-                                {/* Checklist */}
                                 <ul className="space-y-2.5 mb-5">
                                     {companySiteFeatures.map((item, idx) => (
                                         <li key={idx} className="flex items-center gap-2.5 text-xs sm:text-sm text-slate-700 dark:text-neutral-300">
@@ -194,7 +180,6 @@ const Pricing: React.FC = () => {
                                 </ul>
                             </div>
 
-                            {/* Button matching site Hero/Services canonical style */}
                             <div className="relative z-10 mt-1">
                                 <ActionButton to="/contact" fullWidth>
                                     Book a call
@@ -204,7 +189,6 @@ const Pricing: React.FC = () => {
                     </div>
                 </motion.div>
 
-                {/* Subtext info */}
                 <div className="text-center mt-4 text-xs text-slate-500 dark:text-neutral-400 max-w-2xl mx-auto leading-relaxed">
                     <p className="mb-1">
                         Fixed scope, fixed price. No hourly billing, no surprises. Book a call and we will send you a quote. We only take on a handful of builds each month.
@@ -220,7 +204,6 @@ const Pricing: React.FC = () => {
                     </p>
                 </div>
 
-                {/* Bottom Custom Work Container (No section tag) */}
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}

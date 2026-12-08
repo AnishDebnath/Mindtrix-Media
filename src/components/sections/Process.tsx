@@ -4,7 +4,6 @@ import TitleIconCapsule from '../ui/TitleIconCapsule';
 import MediaPreview from '../ui/MediaPreview';
 import SectionHeader from '../ui/SectionHeader';
 
-// ponytail: local process video assets
 import dropRequirementVid from '@/assets/process/drop-requirement.mp4';
 import magicVid from '@/assets/process/magic.mp4';
 import feedbackVid from '@/assets/process/feedback.mp4';
@@ -44,7 +43,6 @@ const Process: React.FC = () => {
                 />
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-5 max-w-4xl mx-auto">
-                    {/* Step 01 */}
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
@@ -62,7 +60,6 @@ const Process: React.FC = () => {
                         </div>
                     </motion.div>
 
-                    {/* Step 02 */}
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
@@ -80,7 +77,6 @@ const Process: React.FC = () => {
                         </div>
                     </motion.div>
 
-                    {/* Step 03 */}
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
@@ -98,7 +94,6 @@ const Process: React.FC = () => {
                         </div>
                     </motion.div>
 
-                    {/* Step 04 */}
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}

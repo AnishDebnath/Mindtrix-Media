@@ -20,7 +20,6 @@ export interface ProductsProps {
     isMobile?: boolean;
 }
 
-// 3 Featured Products requested by user
 const featuredProducts: ProductCardItem[] = [
     {
         id: 'rentalone',
@@ -135,7 +134,6 @@ export const Products: React.FC<ProductsProps> = ({ onClose, isMobile = false })
         >
             <div className={isMobile ? 'w-full' : 'bg-white dark:bg-[#0A0A0A] rounded-2xl p-3.5 sm:p-5 shadow-[0_20px_50px_rgba(0,0,0,0.15)] dark:shadow-[0_20px_50px_rgba(0,0,0,0.9)] border border-slate-200 dark:border-white/10 overflow-hidden'}>
 
-                {/* Top Header: Semantic Products Icon + Heading (Desktop only, mobile sheet has own header) */}
                 {!isMobile && (
                     <motion.div variants={itemVariants} className="flex items-center gap-2 mb-4">
                         <span className="material-symbols-rounded text-primary text-xl">widgets</span>
@@ -145,7 +143,6 @@ export const Products: React.FC<ProductsProps> = ({ onClose, isMobile = false })
                     </motion.div>
                 )}
 
-                {/* Category Filter Pills: Draggable on mouse and touch */}
                 <motion.div
                     ref={scrollRef}
                     variants={itemVariants}
@@ -183,7 +180,6 @@ export const Products: React.FC<ProductsProps> = ({ onClose, isMobile = false })
                     ))}
                 </motion.div>
 
-                {/* Products Grid: Column format in mobile window, 3-column grid on desktop */}
                 <motion.div variants={itemVariants} className={`grid ${isMobile ? 'grid-cols-1 gap-2.5' : 'grid-cols-3 gap-2 sm:gap-3'} mb-3.5`}>
                     <AnimatePresence mode="popLayout">
                         {filteredProducts.map((product) => (
@@ -202,9 +198,7 @@ export const Products: React.FC<ProductsProps> = ({ onClose, isMobile = false })
                                     onClick={onClose}
                                     className="group flex flex-col items-center cursor-pointer"
                                 >
-                                    {/* Card Graphic Viewport */}
                                     <div className={`relative w-full ${isMobile ? 'h-24' : 'h-20 sm:h-24 md:h-28'} rounded-xl bg-[#F8FAFC] dark:bg-black border border-slate-200 dark:border-white/10 group-hover:border-primary/50 group-hover:shadow-sm transition-all duration-300 ${isVideoAsset(product.logo) ? '' : 'p-2 sm:p-3'} flex items-center justify-center overflow-hidden`}>
-                                        {/* 45-degree Top-Left Corner Ribbon */}
                                         <div className="absolute top-0 left-0 w-20 h-20 overflow-hidden pointer-events-none z-10 rounded-tl-xl">
                                             <div
                                                 style={{
@@ -232,7 +226,6 @@ export const Products: React.FC<ProductsProps> = ({ onClose, isMobile = false })
                                         />
                                     </div>
 
-                                    {/* Product Title Below Div */}
                                     <h4 className={`${isMobile ? 'text-xs' : 'text-[10px]'} sm:text-xs md:text-sm font-semibold text-slate-900 dark:text-neutral-200 tracking-tight group-hover:text-primary transition-colors mt-1.5 text-center truncate w-full px-0.5`}>
                                         {product.title}
                                     </h4>
@@ -242,7 +235,6 @@ export const Products: React.FC<ProductsProps> = ({ onClose, isMobile = false })
                     </AnimatePresence>
                 </motion.div>
 
-                {/* BOTTOM ROW: Direct page redirect on mobile, full banner on desktop */}
                 <motion.div variants={itemVariants}>
                     {isMobile ? (
                         <Link

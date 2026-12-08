@@ -55,9 +55,7 @@ const AboutValues: React.FC = () => {
                     </motion.p>
                 </div>
 
-                {/* Bento Grid Layout - Perfectly Synced Hover Effects */}
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
-                    {/* Mission Card - Large */}
                     <motion.div
                         initial={{ opacity: 0, y: 30 }}
                         whileInView={{ opacity: 1, y: 0 }}
@@ -70,7 +68,6 @@ const AboutValues: React.FC = () => {
                         }}
                         className="lg:col-span-2 bg-white dark:bg-neutral-950/70 backdrop-blur-md rounded-2xl md:rounded-3xl p-4 md:p-5 border border-slate-200/90 dark:border-white/[0.08] shadow-[0_2px_12px_rgba(0,0,0,0.04)] group hover:shadow-xl overflow-hidden relative transition-[background-color,border-color,box-shadow,opacity] duration-300"
                     >
-                        {/* Master Color Gradient - Perfectly Synced with Y-Shift and Scale */}
                         <div className="absolute inset-0 bg-gradient-to-tr from-primary/0 via-primary/5 to-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
                         <div className="relative z-10 flex flex-col md:flex-row gap-3.5 md:gap-4 items-start">
                             <div className="flex-shrink-0">
@@ -83,13 +80,12 @@ const AboutValues: React.FC = () => {
                                     Our Mission
                                 </h3>
                                 <p className="text-slate-600 dark:text-slate-400 text-xs sm:text-sm leading-relaxed">
-                                    To help businesses worldwide automate their operations, manage their customers, and scale efficiently through custom-built software systems — CRM platforms, ERP solutions, SaaS products, and digital infrastructure that actually fits how they work.
+                                    To help businesses worldwide automate their operations, manage their customers, and scale efficiently through custom-built software systems â€” CRM platforms, ERP solutions, SaaS products, and digital infrastructure that actually fits how they work.
                                 </p>
                             </div>
                         </div>
                     </motion.div>
 
-                    {/* Vision Card - Medium */}
                     <motion.div
                         initial={{ opacity: 0, y: 30 }}
                         whileInView={{ opacity: 1, y: 0 }}
@@ -113,12 +109,11 @@ const AboutValues: React.FC = () => {
                                 Our Vision
                             </h3>
                             <p className="text-slate-600 dark:text-slate-400 text-xs sm:text-sm leading-relaxed">
-                                To be the world's most trusted custom software development agency — where every business, regardless of size or location, can access the same calibre of digital systems used by the world's leading enterprises.
+                                To be the world's most trusted custom software development agency â€” where every business, regardless of size or location, can access the same calibre of digital systems used by the world's leading enterprises.
                             </p>
                         </div>
                     </motion.div>
 
-                    {/* Strategy Card - Medium with Image */}
                     <motion.div
                         initial={{ opacity: 0, y: 30 }}
                         whileInView={{ opacity: 1, y: 0 }}
@@ -156,7 +151,6 @@ const AboutValues: React.FC = () => {
                         </div>
                     </motion.div>
 
-                    {/* Culture Card - Large with Stats */}
                     <motion.div
                         initial={{ opacity: 0, y: 30 }}
                         whileInView={{ opacity: 1, y: 0 }}
@@ -171,7 +165,6 @@ const AboutValues: React.FC = () => {
                     >
                         <div className="absolute inset-0 bg-gradient-to-tr from-primary/0 via-primary/5 to-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
 
-                        {/* Background Pattern */}
                         <div className="absolute inset-0 opacity-[0.03]">
                             <div className="absolute inset-0" style={{
                                 backgroundImage: 'radial-gradient(circle at 1px 1px, currentcolor 1px, transparent 0)',
@@ -190,7 +183,7 @@ const AboutValues: React.FC = () => {
                                     Our Culture
                                 </h3>
                                 <p className="text-slate-600 dark:text-slate-400 text-xs sm:text-sm leading-relaxed mb-4">
-                                    A results-driven team of engineers, designers, and strategists who are deeply invested in the long-term success of every business we serve. We don't just build software — we build systems that help companies grow.
+                                    A results-driven team of engineers, designers, and strategists who are deeply invested in the long-term success of every business we serve. We don't just build software â€” we build systems that help companies grow.
                                 </p>
                             </div>
                             <div className="flex gap-2 flex-wrap">

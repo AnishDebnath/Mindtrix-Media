@@ -1,4 +1,3 @@
-// ponytail: unified API client
 async function postApi<T>(endpoint: string, body: unknown): Promise<T> {
     const res = await fetch(`/api/${endpoint}`, {
         method: 'POST',

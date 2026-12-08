@@ -1,4 +1,3 @@
-// ponytail: local product assets
 import coverDemoVideo from "@/assets/clients/the-photographer-house/cover-demo.mp4";
 import coverImg from "@/assets/clients/the-photographer-house/cover.png";
 import logoImg from "@/assets/brand logo/the-photographer-house.png";
@@ -37,7 +36,7 @@ export const thePhotographersHouse = {
     featured: true,
     featuredTag: "Featured",
     seo: {
-        metaTitle: "The Photographer House | Photography Portfolio Website Design — Mindtrix Media",
+        metaTitle: "The Photographer House | Photography Portfolio Website Design â€” Mindtrix Media",
         metaDescription: "Custom wedding photography and cinematography portfolio website with organised galleries, film library, service packages, and online booking enquiry form.",
         keywords: [
             "The Photographer House",
@@ -76,7 +75,7 @@ export const thePhotographersHouse = {
         {
             type: "text",
             title: "Our Approach",
-            body: "We designed the photography website around client discovery—guiding couples and brands from featured visual storytelling to categorized galleries, cinematic wedding films, service packages, client reviews, FAQs, and online booking."
+            body: "We designed the photography website around client discoveryâ€”guiding couples and brands from featured visual storytelling to categorized galleries, cinematic wedding films, service packages, client reviews, FAQs, and online booking."
         },
         {
             type: "image",

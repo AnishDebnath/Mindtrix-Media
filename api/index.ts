@@ -13,7 +13,6 @@ const PORT = process.env.PORT || 5000;
 app.use(cors());
 app.use(express.json());
 
-// ponytail: strictly read env vars; never hardcode env values in codebase
 const getRequiredEnv = (key: string): string => {
     const val = process.env[key];
     if (!val) {
@@ -61,12 +60,10 @@ const sendEmail = async ({
     return data;
 };
 
-// Health check endpoint
 app.get('/api/health', (_req, res) => {
     res.json({ status: 'server is running' });
 });
 
-// Contact form endpoint
 app.post('/api/contact', async (req, res) => {
     const { fullName, email, phone, purpose, message } = req.body;
 
@@ -98,7 +95,6 @@ app.post('/api/contact', async (req, res) => {
     }
 });
 
-// Prototype request endpoint
 app.post('/api/prototype', async (req, res) => {
     const { fullName, email, phone, projectType, website, description } = req.body;
 

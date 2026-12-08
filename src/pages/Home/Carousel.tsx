@@ -223,15 +223,12 @@ const Carousel: React.FC<CarouselProps> = ({ windowWidth }) => {
     };
 
     const currentItems = itemsMap[selectedCategory] || itemsMap['live-projects'];
-    // Duplicate items for seamless continuous loop
     const marqueeItems = [...currentItems, ...currentItems, ...currentItems];
 
     return (
         <div className="w-full relative z-20 pb-2 md:pb-4 2xl:pb-6 pt-0 bg-transparent">
-            {/* Top Category Select Pill Showcase: Drag to scroll on all screen sizes */}
             <div className="flex justify-center mb-6 sm:mb-8 px-4 relative z-40">
                 <div className="relative max-w-full inline-flex items-center">
-                    {/* Left Scroll Arrow (Desktop when overflow exists) */}
                     {canScrollLeft && (
                         <button
                             type="button"
@@ -294,7 +291,6 @@ const Carousel: React.FC<CarouselProps> = ({ windowWidth }) => {
                         })}
                     </div>
 
-                    {/* Right Scroll Arrow (Desktop when overflow exists) */}
                     {canScrollRight && (
                         <button
                             type="button"
@@ -308,13 +304,10 @@ const Carousel: React.FC<CarouselProps> = ({ windowWidth }) => {
                 </div>
             </div>
 
-            {/* Marquee Track Container with Localized Fade Filters (No overlap with Category Options) */}
             <div className="relative w-full overflow-hidden">
-                {/* Fade Filters - Strictly constrained to Marquee Track */}
                 <div className="absolute inset-y-0 left-0 w-20 md:w-40 bg-gradient-to-r from-background-light dark:from-background-dark to-transparent z-20 pointer-events-none" />
                 <div className="absolute inset-y-0 right-0 w-20 md:w-40 bg-gradient-to-l from-background-light dark:from-background-dark to-transparent z-20 pointer-events-none" />
 
-                {/* Marquee Track with Category Transition */}
                 <div className="flex overflow-hidden cursor-grab active:cursor-grabbing select-none touch-pan-y">
                     <AnimatePresence mode="wait">
                         <motion.div
@@ -340,7 +333,6 @@ const Carousel: React.FC<CarouselProps> = ({ windowWidth }) => {
                         >
                             {marqueeItems.map((item, index) => (
                                 <div key={`${item.id}-${index}`} className="flex flex-col flex-shrink-0 w-[290px] sm:w-[420px] md:w-[480px] lg:w-[520px] group">
-                                    {/* Outside Upper Title Row: Bold Name centered */}
                                     <div className="flex items-center justify-center px-2 mb-2 min-w-0 text-center">
                                         <span className="text-xs sm:text-sm font-bold text-slate-900 dark:text-white tracking-tight group-hover:text-primary transition-colors truncate">
                                             {item.title}
@@ -355,7 +347,6 @@ const Carousel: React.FC<CarouselProps> = ({ windowWidth }) => {
                                         }}
                                         className="relative w-full bg-white dark:bg-neutral-950/70 rounded-2xl sm:rounded-3xl p-1.5 sm:p-2 border border-slate-200/80 dark:border-white/[0.08] hover:border-slate-300 dark:hover:border-neutral-700 shadow-sm dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.06)] backdrop-blur-md transition-all duration-300 flex flex-col"
                                     >
-                                        {/* Clean 16/9 Aspect Ratio Image Frame (Nothing overlaid on card) */}
                                         <div className="w-full aspect-video rounded-xl sm:rounded-2xl overflow-hidden relative isolate group/image border border-slate-100 dark:border-white/[0.05]">
                                             <MediaPreview
                                                 src={item.img}

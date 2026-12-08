@@ -31,7 +31,6 @@ const StatItem: React.FC<{ stat: Stat; idx: number; isLast: boolean }> = ({ stat
         }
     }, [isInView, stat.count]);
 
-    // Handle suffixes/prefixes for labels
     const getFormattedCount = () => {
         const formatted = displayCount.toLocaleString();
         if (stat.label === 'Countries Reached') return `${formatted}+`;
@@ -54,7 +53,6 @@ const StatItem: React.FC<{ stat: Stat; idx: number; isLast: boolean }> = ({ stat
                 !isLast ? 'lg:border-r' : ''
             } border-slate-200/60 dark:border-white/[0.06] group relative overflow-hidden transition-all duration-500`}
         >
-            {/* Glossy Hover Highlight */}
             <div className={`absolute inset-0 bg-gradient-to-b ${isSecondary ? 'from-secondary/[0.06]' : 'from-primary/[0.04]'} to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none`} />
 
             <motion.div
@@ -85,7 +83,6 @@ const StatItem: React.FC<{ stat: Stat; idx: number; isLast: boolean }> = ({ stat
                 </div>
             </motion.div>
 
-            {/* Interactive Bottom Accent */}
             <motion.div
                 variants={{
                     hover: { width: '40%', opacity: 1 }
@@ -100,7 +97,6 @@ const StatItem: React.FC<{ stat: Stat; idx: number; isLast: boolean }> = ({ stat
 const AboutStats: React.FC = () => {
     return (
         <div className="relative">
-            {/* Background Decoration */}
             <div className="absolute -inset-4 bg-gradient-to-r from-primary/5 via-transparent to-primary/5 blur-3xl -z-10 rounded-[3rem] opacity-30" />
 
             <motion.div
@@ -121,7 +117,6 @@ const AboutStats: React.FC = () => {
                     ))}
                 </div>
 
-                {/* Bottom line accent */}
                 <div className="absolute bottom-0 left-0 right-0 h-[1.5px] bg-gradient-to-r from-transparent via-primary/20 to-transparent" />
             </motion.div>
         </div>

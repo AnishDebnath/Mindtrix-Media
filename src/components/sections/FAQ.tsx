@@ -24,7 +24,6 @@ const FAQ: React.FC = () => {
         <section className="py-8 md:py-12 2xl:py-16 bg-transparent">
             <div className="max-w-5xl mx-auto px-4 md:px-8">
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 2xl:gap-16 items-start">
-                    {/* Left Column - Text */}
                     <div className="lg:col-span-5 lg:sticky lg:top-32">
                         <motion.div
                             initial={{ opacity: 0, scale: 0.9 }}
@@ -61,7 +60,6 @@ const FAQ: React.FC = () => {
                         </motion.p>
                     </div>
 
-                    {/* Right Column - Accordion */}
                     <div className="lg:col-span-7 flex flex-col gap-2.5">
                         {homeFaqs.map((faq, index) => {
                             const isOpen = openFAQ === index;

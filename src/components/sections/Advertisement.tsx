@@ -64,10 +64,8 @@ const Advertisement: React.FC = () => {
             onMouseLeave={() => setIsPaused(false)}
         >
             <div className="max-w-7xl mx-auto px-4 md:px-8 2xl:px-20 relative z-10">
-                {/* Main Showcase Card */}
                 <div className="bg-white dark:bg-neutral-950 rounded-2xl md:rounded-3xl border border-slate-200/90 dark:border-white/[0.1] p-5 sm:p-6 md:p-8 overflow-hidden relative shadow-[0_2px_16px_rgba(0,0,0,0.04)]">
                     <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 items-center relative z-10">
-                        {/* Left Content */}
                         <div className="flex flex-col justify-end h-full">
                             <div>
                                 <AnimatePresence mode="wait">
@@ -109,7 +107,6 @@ const Advertisement: React.FC = () => {
                                         {current.description}
                                     </motion.p>
 
-                                    {/* Actions */}
                                     <motion.div variants={leftItemVariants} className="flex flex-col sm:flex-row sm:flex-nowrap gap-3.5">
                                         {current.primaryExternal ? (
                                             <a
@@ -155,7 +152,6 @@ const Advertisement: React.FC = () => {
                             </AnimatePresence>
                             </div>
 
-                            {/* Slide Controls */}
                                 <div className="mt-6 pt-4 border-t border-slate-200/70 dark:border-white/[0.08] flex items-center justify-between gap-4">
                                     <div className="flex items-center gap-1.5">
                                         {slides.map((slide, idx) => (
@@ -194,7 +190,6 @@ const Advertisement: React.FC = () => {
                                 </div>
                             </div>
 
-                            {/* Right Visual Preview: Stacked Cards */}
                             <div className="relative p-3 sm:p-5">
                                 <div className="relative aspect-[4/3] w-full">
                                     {[2, 1, 0].map((offset) => {

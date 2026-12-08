@@ -18,7 +18,6 @@ const CareerCard: React.FC<CareerCardProps> = ({ opening, index }) => {
             className="bg-white dark:bg-neutral-950/70 backdrop-blur-md rounded-2xl md:rounded-3xl p-4 md:p-5 border border-slate-200/90 dark:border-white/[0.08] shadow-[0_2px_12px_rgba(0,0,0,0.04)] overflow-hidden relative"
         >
             <div className="relative z-10 grid grid-cols-1 lg:grid-cols-[1fr_360px] gap-6 lg:gap-10">
-                {/* Left - Role Info */}
                 <div>
                     <div className="flex flex-wrap items-center gap-2 mb-3">
                         <span className="px-3 py-1 bg-indigo-50 dark:bg-primary/10 border border-indigo-100/80 dark:border-primary/20 rounded-lg text-[10px] md:text-xs font-semibold uppercase tracking-wider text-primary">
@@ -43,7 +42,6 @@ const CareerCard: React.FC<CareerCardProps> = ({ opening, index }) => {
                         ))}
                     </ul>
                 </div>
-                {/* Right - Apply Panel */}
                 <div className="flex flex-col justify-between gap-6 border-t lg:border-t-0 lg:border-l border-slate-100 dark:border-white/5 pt-6 lg:pt-0 lg:pl-8">
                     <div className="flex flex-col gap-6">
                         <div className="flex items-center gap-3">
@@ -51,7 +49,7 @@ const CareerCard: React.FC<CareerCardProps> = ({ opening, index }) => {
                                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
                                 <span className="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
                             </span>
-                            <span className="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase tracking-wider">Hiring — Apply Now</span>
+                            <span className="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase tracking-wider">Hiring â€” Apply Now</span>
                         </div>
                         <div className="flex flex-col gap-3">
                             <a
@@ -76,7 +74,7 @@ const CareerCard: React.FC<CareerCardProps> = ({ opening, index }) => {
                     </div>
                     <div className="flex items-center gap-2 text-slate-500 dark:text-slate-400 text-[10px] uppercase tracking-widest">
                         <span className="material-symbols-rounded text-sm text-primary">verified</span>
-                        Direct hiring · No fees · No middlemen
+                        Direct hiring Â· No fees Â· No middlemen
                     </div>
                 </div>
             </div>

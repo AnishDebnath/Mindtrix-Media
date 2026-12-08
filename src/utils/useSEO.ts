@@ -32,7 +32,6 @@ const useSEO = ({
   structuredData,
 }: SEOProps) => {
   useEffect(() => {
-    // Title
     document.title = title;
 
     const setMeta = (name: string, content: string, isProperty = false) => {
@@ -56,14 +55,11 @@ const useSEO = ({
       el.setAttribute('href', href);
     };
 
-    // Core meta
     setMeta('description', description);
     if (keywords) setMeta('keywords', keywords);
 
-    // Canonical URL
     setLink('canonical', `${BASE_URL}${canonicalPath}`);
 
-    // Open Graph
     setMeta('og:type', 'website', true);
     setMeta('og:site_name', 'Mindtrix Media', true);
     setMeta('og:url', `${BASE_URL}${canonicalPath}`, true);
@@ -73,14 +69,12 @@ const useSEO = ({
     setMeta('og:image:width', '1200', true);
     setMeta('og:image:height', '630', true);
 
-    // Twitter Card
     setMeta('twitter:card', 'summary_large_image');
     setMeta('twitter:site', '@MindtrixMedia');
     setMeta('twitter:title', twitterTitle ?? ogTitle ?? title);
     setMeta('twitter:description', twitterDescription ?? ogDescription ?? description);
     setMeta('twitter:image', twitterImage ?? ogImage ?? DEFAULT_OG_IMAGE);
 
-    // Structured Data (JSON-LD)
     let scriptEl = document.querySelector<HTMLScriptElement>('script[data-seo="structured-data"]');
     if (structuredData) {
       if (!scriptEl) {
@@ -91,7 +85,6 @@ const useSEO = ({
       }
       scriptEl.textContent = JSON.stringify(structuredData);
     } else if (scriptEl) {
-      // Remove structured data if none provided for this page
       scriptEl.remove();
     }
   }, [

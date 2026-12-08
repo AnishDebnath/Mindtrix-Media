@@ -56,7 +56,6 @@ const ContactForm: React.FC = () => {
             transition={{ delay: 0.3 }}
             className="relative h-full overflow-hidden bg-white dark:bg-neutral-950/70 backdrop-blur-md p-4 md:p-5 rounded-2xl md:rounded-3xl shadow-[0_2px_12px_rgba(0,0,0,0.04)] border border-slate-200/90 dark:border-white/[0.08]"
         >
-            {/* Decorative background gradients */}
             <div className="absolute -top-24 -right-24 w-72 h-72 bg-primary/10 rounded-full blur-3xl pointer-events-none" />
             <div className="absolute -bottom-24 -left-24 w-72 h-72 bg-secondary/10 rounded-full blur-3xl pointer-events-none" />
 

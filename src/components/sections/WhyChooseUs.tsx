@@ -3,7 +3,6 @@ import { motion } from 'framer-motion';
 import TitleIconCapsule from '../ui/TitleIconCapsule';
 import MediaPreview from '../ui/MediaPreview';
 
-// ponytail: local video assets
 import builtForBusinessVid from '@/assets/why-choose-us/built-for-business.mp4';
 import startSmallVid from '@/assets/why-choose-us/start-small.mp4';
 import onTimeVid from '@/assets/why-choose-us/on-time.mp4';
@@ -25,7 +24,6 @@ const mediaIcons = [
 const WhyChooseUs: React.FC = () => {
     return (
         <section className="py-8 md:py-12 2xl:py-16 bg-transparent relative overflow-hidden">
-            {/* Background Pattern */}
             <div className="absolute inset-0 opacity-[0.03] pointer-events-none"
                 style={{
                     backgroundImage: 'radial-gradient(#000 1px, transparent 1px)',
@@ -71,7 +69,6 @@ const WhyChooseUs: React.FC = () => {
                 </div>
 
                 <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 md:gap-8 lg:gap-5">
-                    {/* Card 1: Bold and purposeful */}
                     <motion.div
                         initial={{ opacity: 0, y: 30 }}
                         whileInView={{ opacity: 1, y: 0 }}
@@ -88,7 +85,6 @@ const WhyChooseUs: React.FC = () => {
                         </div>
                     </motion.div>
 
-                    {/* Card 2: Easy to customize */}
                     <motion.div
                         initial={{ opacity: 0, y: 30 }}
                         whileInView={{ opacity: 1, y: 0 }}
@@ -105,7 +101,6 @@ const WhyChooseUs: React.FC = () => {
                         </div>
                     </motion.div>
 
-                    {/* Card 3: Fast delivery time */}
                     <motion.div
                         initial={{ opacity: 0, y: 30 }}
                         whileInView={{ opacity: 1, y: 0 }}

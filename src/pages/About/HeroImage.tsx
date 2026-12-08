@@ -5,7 +5,6 @@ import aboutImg from '@/assets/about.png';
 const AboutHeroImage: React.FC = () => {
     return (
         <div className="relative mb-12 md:mb-16">
-            {/* Background Glow */}
             <div className="absolute -inset-4 bg-primary/20 blur-3xl opacity-10 -z-10 rounded-[3rem]"></div>
 
             <motion.div

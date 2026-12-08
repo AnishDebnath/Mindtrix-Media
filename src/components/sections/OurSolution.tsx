@@ -32,7 +32,7 @@ const OurSolution: React.FC = () => {
         "A trusted agency with a clear, proven process.",
         "A custom CRM that organizes your clients and sales.",
         "An ERP system that connects all your operations.",
-        "A free prototype first — so you see it before we build it."
+        "A free prototype first â€” so you see it before we build it."
     ];
 
     return (
@@ -69,10 +69,9 @@ const OurSolution: React.FC = () => {
                         className="flex flex-col items-center gap-6"
                     >
                         <p className="text-xs sm:text-sm text-slate-600 dark:text-neutral-400 max-w-xl mx-auto leading-relaxed font-normal">
-                            Real challenges businesses face — and how Mindtrix Media solves them.
+                            Real challenges businesses face â€” and how Mindtrix Media solves them.
                         </p>
 
-                        {/* Comparison Toggle */}
                         <div className="flex items-center gap-3 bg-white dark:bg-neutral-900/60 px-4 py-2 rounded-xl border border-slate-300 dark:border-white/[0.1] shadow-sm backdrop-blur-md mt-2">
                             <span className={`text-xs font-semibold uppercase tracking-wider transition-colors ${!highlightSolution ? 'text-slate-900 font-bold dark:text-white' : 'text-slate-600 dark:text-neutral-500'}`}>Problem</span>
                             <button
@@ -98,7 +97,6 @@ const OurSolution: React.FC = () => {
                         className="rounded-2xl md:rounded-3xl bg-white dark:bg-neutral-950/70 p-2.5 sm:p-3 border border-slate-200/90 dark:border-white/[0.08] shadow-[0_2px_12px_rgba(0,0,0,0.04)] backdrop-blur-md overflow-hidden"
                     >
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-3 relative z-10 items-stretch">
-                            {/* Problems Column */}
                             <motion.div
                                 className="p-5 sm:p-6 md:p-7 flex flex-col justify-between relative transition-all duration-500"
                                 animate={{
@@ -133,7 +131,6 @@ const OurSolution: React.FC = () => {
                                 </div>
                             </motion.div>
 
-                            {/* Solutions Column (Separate Inset Div) */}
                             <motion.div
                                 className="p-5 sm:p-6 md:p-7 flex flex-col justify-between relative bg-slate-50 dark:bg-neutral-900/80 rounded-xl md:rounded-2xl border border-slate-200/90 dark:border-white/[0.08] shadow-md transition-all duration-500 overflow-hidden"
                                 animate={{
@@ -142,7 +139,6 @@ const OurSolution: React.FC = () => {
                                     filter: highlightSolution ? 'grayscale(0%)' : 'grayscale(100%)'
                                 }}
                             >
-                                {/* Accent Glow Top Right */}
                                 <div className="absolute top-0 right-0 w-48 h-48 bg-primary/10 rounded-full blur-[70px] pointer-events-none" />
 
                                 <div className="relative z-10">

@@ -1,7 +1,7 @@
 import React, { useState, useEffect, lazy, Suspense } from 'react';
 import { useSearchParams, useLocation, useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import ProjectCard from './ProjectCard';
+import { ProjectCard } from '@/components/product';
 import ProjectHeader from './ProjectHeader';
 import ProjectFilter from './ProjectFilter';
 import { categories } from '../../data/products';
@@ -9,7 +9,6 @@ import { clientProjects } from '../../data/clients';
 import { prebuiltProjects } from '../../data/pre-built-projects';
 import useSEO from '../../utils/useSEO';
 
-// Lazy Components
 const ProductTestimonials = lazy(() => import('../../components/sections/ProductTestimonials'));
 const CTA = lazy(() => import('../../components/sections/CTA'));
 
@@ -21,7 +20,6 @@ const ProductPage: React.FC = () => {
         ? categories[1]
         : searchParams.get('category');
 
-    // Check if the query category exists in our categories list
     const validInitialCategory = initialCategory && categories.includes(initialCategory)
         ? initialCategory
         : categories[0];
@@ -34,23 +32,22 @@ const ProductPage: React.FC = () => {
     };
 
     useSEO({
-        title: 'Clients & Case Studies | Engineered Projects — Mindtrix Media',
-        description: 'Explore Mindtrix Media\'s portfolio of real client case studies and custom-built digital solutions — from e-commerce stores to ERP and CRM systems.',
+        title: 'Clients & Case Studies | Engineered Projects â€” Mindtrix Media',
+        description: 'Explore Mindtrix Media\'s portfolio of real client case studies and custom-built digital solutions â€” from e-commerce stores to ERP and CRM systems.',
         keywords: 'Mindtrix clients, client case studies, custom website portfolio, web design portfolio, e-commerce templates, corporate website design',
         canonicalPath: '/clients',
         ogTitle: 'Clients & Case Studies | Mindtrix Media',
-        ogDescription: 'Real-world digital platforms and systems we’ve engineered for industry leaders worldwide.',
+        ogDescription: 'Real-world digital platforms and systems weâ€™ve engineered for industry leaders worldwide.',
         structuredData: {
             '@context': 'https://schema.org',
             '@type': 'CollectionPage',
-            name: 'Clients & Case Studies — Mindtrix Media',
+            name: 'Clients & Case Studies â€” Mindtrix Media',
             url: 'https://mindtrixmedia.com/clients',
             description: 'A showcase of client transformations and custom digital solutions built by Mindtrix Media.',
             publisher: { '@type': 'Organization', name: 'Mindtrix Media', url: 'https://mindtrixmedia.com' },
         },
     });
 
-    // Update state if URL changes - e.g. when clicking a link from another page
     useEffect(() => {
         if (location.pathname === '/pre-built') {
             setActiveCategory(categories[1]);

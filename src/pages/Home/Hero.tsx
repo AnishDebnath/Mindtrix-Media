@@ -3,7 +3,6 @@ import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import TitleIconCapsule from '@/components/ui/TitleIconCapsule';
 import ActionButton from '@/components/ui/ActionButton';
-import mindtrixLogo from '@/assets/mindtrix-media-logo.png';
 
 const webIcons = [
     { icon: 'language', color: 'text-primary' },
@@ -23,9 +22,7 @@ const Hero: React.FC = () => {
     return (
         <header className="pt-28 md:pt-36 2xl:pt-40 relative flex flex-col items-center justify-center">
 
-            {/* Main Hero Content */}
             <div className="max-w-7xl mx-auto px-4 md:px-8 2xl:px-20 relative z-10 text-center pb-12 md:pb-16">
-                {/* Available for New Projects Badge */}
                 <motion.div
                     initial={{ opacity: 0, y: -10 }}
                     animate={{ opacity: 1, y: 0 }}
@@ -43,7 +40,6 @@ const Hero: React.FC = () => {
                     </div>
                 </motion.div>
 
-                {/* Heading: 3-4 lines on mobile for readability, strictly 2 lines on desktop */}
                 <motion.h1
                     initial={{ opacity: 0, y: 25 }}
                     animate={{ opacity: 1, y: 0 }}
@@ -66,7 +62,6 @@ const Hero: React.FC = () => {
                     </span>
                 </motion.h1>
 
-                {/* Subheading */}
                 <motion.p
                     initial={{ opacity: 0 }}
                     animate={{ opacity: 1 }}
@@ -76,7 +71,6 @@ const Hero: React.FC = () => {
                     A software and creative studio building custom websites, CRM & ERP systems, brand identity, and digital products that turn ideas into measurable growth.
                 </motion.p>
 
-                {/* CTA */}
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
@@ -96,52 +90,6 @@ const Hero: React.FC = () => {
                 <p className="mt-3 text-xs text-slate-600 dark:text-neutral-400 font-medium tracking-tight">
                     <span className="text-secondary font-bold">Zero risk</span> <span className="text-muted-slate">|</span> we build a working prototype before you pay anything.
                 </p>
-
-                {/* 2 Featured Products (temporarily commented out) */}
-                {/* 
-                <motion.div
-                    initial={{ opacity: 0, y: 20 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.6, delay: 0.85, ease: "easeOut" }}
-                    className="w-full max-w-md sm:max-w-lg mx-auto grid grid-cols-2 gap-2.5 sm:gap-4 mt-7 sm:mt-8"
-                >
-                    <Link
-                        to="/clients/the-photographers-house"
-                        className="group flex items-center gap-2.5 sm:gap-3 p-2 sm:p-2.5 rounded-2xl bg-white dark:bg-neutral-900/70 border border-slate-200/90 dark:border-white/10 hover:border-primary/60 dark:hover:border-primary/60 shadow-[0_2px_10px_rgba(0,0,0,0.03)] hover:shadow-sm backdrop-blur-md transition-all duration-300 active:scale-95 cursor-pointer"
-                    >
-                        <div className="h-8 sm:h-9 w-8 sm:w-9 rounded-xl bg-transparent border border-slate-200/70 dark:border-white/10 flex items-center justify-center p-1 shrink-0 group-hover:scale-105 transition-transform overflow-hidden">
-                            <img src={mindtrixLogo} alt="Mindtrix Media" loading="lazy" className="h-full w-full object-contain" />
-                        </div>
-
-                        <div className="min-w-0 flex-1 text-left">
-                            <span className="text-[10px] text-muted-slate dark:text-neutral-500 font-semibold uppercase tracking-wider block leading-none mb-0.5">
-                                Featured
-                            </span>
-                            <span className="text-xs sm:text-sm font-bold text-slate-900 dark:text-white tracking-tight group-hover:text-primary transition-colors truncate block">
-                                Digital Album
-                            </span>
-                        </div>
-                    </Link>
-
-                    <Link
-                        to="/product"
-                        className="group flex items-center gap-2.5 sm:gap-3 p-2 sm:p-2.5 rounded-2xl bg-white dark:bg-neutral-900/70 border border-slate-200/90 dark:border-white/10 hover:border-secondary/60 dark:hover:border-secondary/60 shadow-[0_2px_10px_rgba(0,0,0,0.03)] hover:shadow-sm backdrop-blur-md transition-all duration-300 active:scale-95 cursor-pointer"
-                    >
-                        <div className="h-8 sm:h-9 w-8 sm:w-9 rounded-xl bg-transparent border border-slate-200/70 dark:border-white/10 flex items-center justify-center p-1 shrink-0 group-hover:scale-105 transition-transform overflow-hidden">
-                            <img src={mindtrixLogo} alt="Mindtrix Media" loading="lazy" className="h-full w-full object-contain" />
-                        </div>
-
-                        <div className="min-w-0 flex-1 text-left">
-                            <span className="text-[10px] text-muted-slate dark:text-neutral-500 font-semibold uppercase tracking-wider block leading-none mb-0.5">
-                                Featured
-                            </span>
-                            <span className="text-xs sm:text-sm font-bold text-slate-900 dark:text-white tracking-tight group-hover:text-secondary transition-colors truncate block">
-                                Digital Invitation
-                            </span>
-                        </div>
-                    </Link>
-                </motion.div>
-                */}
             </div>
         </header>
     );

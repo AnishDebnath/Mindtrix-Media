@@ -84,7 +84,6 @@ export const More: React.FC<MoreProps> = ({ onClose, isMobile = false }) => {
         >
             <div className={isMobile ? 'w-full' : 'bg-white dark:bg-[#0A0A0A] rounded-2xl p-2.5 shadow-[0_20px_50px_rgba(0,0,0,0.15)] dark:shadow-[0_20px_50px_rgba(0,0,0,0.9)] border border-slate-200 dark:border-white/10 overflow-hidden'}>
 
-                {/* Nav Options */}
                 <div className="space-y-1.5 mb-2.5">
                     {allLinks.map((item) => {
                         const linkClass = `flex items-center justify-between px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all group/item ${
@@ -138,7 +137,6 @@ export const More: React.FC<MoreProps> = ({ onClose, isMobile = false }) => {
                     })}
                 </div>
 
-                {/* BOTTOM ROW: Free Prototype banner */}
                 <motion.div variants={itemVariants}>
                     <Link
                         to="/free-prototype"
@@ -162,7 +160,6 @@ export const More: React.FC<MoreProps> = ({ onClose, isMobile = false }) => {
                     </Link>
                 </motion.div>
 
-                {/* If mobile, include full Contact Team button */}
                 {isMobile && (
                     <motion.div variants={itemVariants} className="mt-2.5">
                         <Link
