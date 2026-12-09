@@ -5,7 +5,7 @@ import { products, productItems } from '../../data/products';
 import { prebuiltProjects } from '../../data/pre-built-projects';
 import { CTA } from '../../components/sections';
 import { MediaPreview } from '@/components/ui';
-import useSEO from '../../utils/useSEO';
+import useSEO from '../../hooks/useSEO';
 import ProjectDetailHeader from './Header';
 import ProjectDetailContent from './Content';
 import RelatedProjects from './Related';

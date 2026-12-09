@@ -5,7 +5,7 @@ import {
     contactConfirmationTemplate,
     prototypeAdminTemplate,
     prototypeConfirmationTemplate
-} from '../src/templates/index.js';
+} from '../src/email/index.js';
 
 const app = express();
 const PORT = process.env.PORT || 5000;

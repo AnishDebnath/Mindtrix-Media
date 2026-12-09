@@ -2,7 +2,7 @@ import React, { lazy, Suspense } from 'react';
 import { articles } from '../../data/blog';
 import BlogCard from './Card';
 import BlogHeader from './Header';
-import useSEO from '../../utils/useSEO';
+import useSEO from '../../hooks/useSEO';
 
 const FAQ = lazy(() => import('../../components/sections/FAQ'));
 const CTA = lazy(() => import('../../components/sections/CTA'));

@@ -1,7 +1,7 @@
 import React, { lazy, Suspense } from 'react';
 import PrototypeInfo from './Info';
 import PrototypeForm from './Form';
-import useSEO from '../../utils/useSEO';
+import useSEO from '../../hooks/useSEO';
 
 const Process = lazy(() => import('../../components/sections/Process'));
 const FAQ = lazy(() => import('../../components/sections/FAQ'));

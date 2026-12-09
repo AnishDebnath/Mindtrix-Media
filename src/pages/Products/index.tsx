@@ -1,6 +1,6 @@
 import React, { useState, lazy, Suspense } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import useSEO from '../../utils/useSEO';
+import useSEO from '../../hooks/useSEO';
 import { ProjectCard } from '@/components/product';
 import { productItems } from '../../data/products';
 import ProductsHeader from './Header';

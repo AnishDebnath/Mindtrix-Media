@@ -3,7 +3,7 @@ import { BrandShowcase } from '../../components/sections';
 import Hero from './Hero';
 import MarqueeTag from './MarqueeTag';
 import About from './About';
-import useSEO from '../../utils/useSEO';
+import useSEO from '../../hooks/useSEO';
 import { SITE_CONTACT, SOCIAL_LINKS } from '@/constants/site';
 import { mediaUrl } from '@/utils/media';
 

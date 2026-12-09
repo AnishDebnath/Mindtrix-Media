@@ -1,7 +1,7 @@
 import React, { lazy, Suspense } from 'react';
 import ContactForm from './Form';
 import ContactInfo from './Info';
-import useSEO from '../../utils/useSEO';
+import useSEO from '../../hooks/useSEO';
 import { SITE_CONTACT } from '@/constants/site';
 
 const FAQ = lazy(() => import('../../components/sections/FAQ'));

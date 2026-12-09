@@ -2,7 +2,8 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { sendContactEmail } from '@/api';
 import { sanitizePhone, isContactValid } from '@/utils/validation';
-import { formInputClass, useFormStatus } from '@/utils/form';
+import { formInputClass } from '@/utils/form';
+import { useFormStatus } from '@/hooks/useFormStatus';
 import ActionButton from '@/components/ui/ActionButton';
 
 const ContactForm: React.FC = () => {

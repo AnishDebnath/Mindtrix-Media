@@ -7,7 +7,7 @@ import ProjectFilter from './ProjectFilter';
 import { categories } from '../../data/products';
 import { clientProjects } from '../../data/clients';
 import { prebuiltProjects } from '../../data/pre-built-projects';
-import useSEO from '../../utils/useSEO';
+import useSEO from '../../hooks/useSEO';
 
 const ProductTestimonials = lazy(() => import('../../components/sections/ProductTestimonials'));
 const CTA = lazy(() => import('../../components/sections/CTA'));

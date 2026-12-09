@@ -5,7 +5,7 @@ import { articles } from '../../data/blog';
 import BlogCard from './Card';
 import { CTA } from '../../components/sections';
 import TitleIconCapsule from '../../components/ui/TitleIconCapsule';
-import useSEO from '../../utils/useSEO';
+import useSEO from '../../hooks/useSEO';
 import { mediaUrl } from '@/utils/media';
 
 const blogPostIcons = [

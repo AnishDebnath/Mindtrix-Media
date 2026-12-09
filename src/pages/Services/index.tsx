@@ -3,7 +3,7 @@ import { servicesList, creativeServices } from '../../data/services';
 import { ServiceCard } from '@/components/product';
 import ServicesHeader from './Header';
 import ServiceFilter from './Filter';
-import useSEO from '../../utils/useSEO';
+import useSEO from '../../hooks/useSEO';
 
 const FAQ = lazy(() => import('../../components/sections/FAQ'));
 const Process = lazy(() => import('../../components/sections/Process'));

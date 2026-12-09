@@ -5,7 +5,7 @@ import AboutValues from './Values';
 import AboutStats from './Stats';
 import AboutTeam from './Team';
 import { BrandShowcase } from '../../components/sections';
-import useSEO from '../../utils/useSEO';
+import useSEO from '../../hooks/useSEO';
 
 const WhyChooseUs = lazy(() => import('../../components/sections/WhyChooseUs'));
 const ProductTestimonials = lazy(() => import('../../components/sections/ProductTestimonials'));

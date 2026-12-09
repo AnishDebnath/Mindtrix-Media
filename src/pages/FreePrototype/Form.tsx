@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { sendPrototypeEmail } from '@/api';
 import { sanitizePhone, isContactValid } from '@/utils/validation';
-import { useFormStatus } from '@/utils/form';
+import { useFormStatus } from '@/hooks/useFormStatus';
 import { servicesList } from '@/data/services';
 import ActionButton from '@/components/ui/ActionButton';
 

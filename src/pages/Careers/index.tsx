@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import CareerHeader from './Header';
 import CareerCard from './Card';
 import { openings } from '../../data/career';
-import useSEO from '../../utils/useSEO';
+import useSEO from '../../hooks/useSEO';
 import { SITE_CONTACT } from '@/constants/site';
 import { primaryBtnClass, secondaryBtnClass } from '@/components/ui';
 
