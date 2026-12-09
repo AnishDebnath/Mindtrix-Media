@@ -1,11 +1,13 @@
-import logoImg from "@/assets/brand logo/biswabangla-nordic-association.png";
-import coverDemoVideo from "@/assets/clients/biswabangla-nordic-association/cover-demo.mp4";
-import coverImg from "@/assets/clients/biswabangla-nordic-association/cover.png";
-import invitationImg from "@/assets/clients/biswabangla-nordic-association/opening-invitation.png";
-import homeImg from "@/assets/clients/biswabangla-nordic-association/homepage.png";
-import scheduleImg from "@/assets/clients/biswabangla-nordic-association/five-day-schedule.png";
-import venueImg from "@/assets/clients/biswabangla-nordic-association/venue-travel.png";
-import rsvpImg from "@/assets/clients/biswabangla-nordic-association/rsvp-mobile-experience.png";
+import { mediaUrl } from '@/utils/media';
+
+const logoImg = mediaUrl('brand logo/biswabangla-nordic-association.png');
+const coverDemoVideo = mediaUrl('clients/biswabangla-nordic-association/cover-demo.mp4');
+const coverImg = mediaUrl('clients/biswabangla-nordic-association/cover.jpg');
+const invitationImg = mediaUrl('clients/biswabangla-nordic-association/opening-invitation.jpg');
+const homeImg = mediaUrl('clients/biswabangla-nordic-association/homepage.jpg');
+const scheduleImg = mediaUrl('clients/biswabangla-nordic-association/five-day-schedule.jpg');
+const venueImg = mediaUrl('clients/biswabangla-nordic-association/venue-travel.jpg');
+const rsvpImg = mediaUrl('clients/biswabangla-nordic-association/rsvp-mobile-experience.jpg');
 
 export const biswabanglaNordicAssociation = {
     id: "biswabangla-nordic-association",

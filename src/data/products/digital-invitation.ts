@@ -1,8 +1,10 @@
-import coverDemoVideo from "@/assets/products/digital-invitation/cover-demo.mp4";
-import invitationCoverImg from "@/assets/products/digital-invitation/cover.png";
-import invitationExperienceImg from "@/assets/products/digital-invitation/experience.png";
-import invitationDetailsImg from "@/assets/products/digital-invitation/details.png";
-import invitationVenueImg from "@/assets/products/digital-invitation/venue.png";
+import { mediaUrl } from '@/utils/media';
+
+const coverDemoVideo = mediaUrl('products/digital-invitation/cover-demo.mp4');
+const invitationCoverImg = mediaUrl('products/digital-invitation/cover.jpg');
+const invitationExperienceImg = mediaUrl('products/digital-invitation/experience.jpg');
+const invitationDetailsImg = mediaUrl('products/digital-invitation/details.jpg');
+const invitationVenueImg = mediaUrl('products/digital-invitation/venue.jpg');
 
 export const digitalInvitation = {
   id: "digital-invitation",

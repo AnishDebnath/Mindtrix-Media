@@ -1,10 +1,12 @@
-import coverImg from "@/assets/pre-built/fleetstream-erp/cover.png";
-import dashboardImg from "@/assets/pre-built/fleetstream-erp/dashboard.png";
-import fleetImg from "@/assets/pre-built/fleetstream-erp/ecosystem.png";
-import clientVendorImg from "@/assets/pre-built/fleetstream-erp/driver-client-vendor.png";
-import expensesImg from "@/assets/pre-built/fleetstream-erp/expenses-financial-control.png";
-import auditImg from "@/assets/pre-built/fleetstream-erp/audit-analytics.png";
-import settingsImg from "@/assets/pre-built/fleetstream-erp/system-settings.png";
+import { mediaUrl } from '@/utils/media';
+
+const coverImg = mediaUrl('pre-built/fleetstream-erp/cover.jpg');
+const dashboardImg = mediaUrl('pre-built/fleetstream-erp/dashboard.jpg');
+const fleetImg = mediaUrl('pre-built/fleetstream-erp/ecosystem.jpg');
+const clientVendorImg = mediaUrl('pre-built/fleetstream-erp/driver-client-vendor.jpg');
+const expensesImg = mediaUrl('pre-built/fleetstream-erp/expenses-financial-control.jpg');
+const auditImg = mediaUrl('pre-built/fleetstream-erp/audit-analytics.jpg');
+const settingsImg = mediaUrl('pre-built/fleetstream-erp/system-settings.jpg');
 
 export const fleetStreamERP = {
     id: "fleetstream-erp",

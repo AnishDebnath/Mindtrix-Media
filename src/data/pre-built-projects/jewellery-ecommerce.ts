@@ -1,10 +1,12 @@
-import coverImg from "@/assets/pre-built/jewellery-ecommerce/cover.png";
-import homeImg from "@/assets/pre-built/jewellery-ecommerce/homepage.png";
-import collectionImg from "@/assets/pre-built/jewellery-ecommerce/collection-product.png";
-import productImg from "@/assets/pre-built/jewellery-ecommerce/product-detail.png";
-import savedImg from "@/assets/pre-built/jewellery-ecommerce/wishlist.png";
-import accountImg from "@/assets/pre-built/jewellery-ecommerce/login.png";
-import ecosystemImg from "@/assets/pre-built/jewellery-ecommerce/complete-ecosystem.png";
+import { mediaUrl } from '@/utils/media';
+
+const coverImg = mediaUrl('pre-built/jewellery-ecommerce/cover.jpg');
+const homeImg = mediaUrl('pre-built/jewellery-ecommerce/homepage.jpg');
+const collectionImg = mediaUrl('pre-built/jewellery-ecommerce/collection-product.jpg');
+const productImg = mediaUrl('pre-built/jewellery-ecommerce/product-detail.jpg');
+const savedImg = mediaUrl('pre-built/jewellery-ecommerce/wishlist.jpg');
+const accountImg = mediaUrl('pre-built/jewellery-ecommerce/login.jpg');
+const ecosystemImg = mediaUrl('pre-built/jewellery-ecommerce/complete-ecosystem.jpg');
 
 export const JewelleryEcommerce = {
     id: "jewellery-ecommerce",

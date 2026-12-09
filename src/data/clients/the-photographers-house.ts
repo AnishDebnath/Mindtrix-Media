@@ -1,14 +1,16 @@
-import coverDemoVideo from "@/assets/clients/the-photographer-house/cover-demo.mp4";
-import coverImg from "@/assets/clients/the-photographer-house/cover.png";
-import logoImg from "@/assets/brand logo/the-photographer-house.png";
-import homepageHeroImg from "@/assets/clients/the-photographer-house/homepage-hero.png";
-import homepageOverviewImg from "@/assets/clients/the-photographer-house/homepage-overview.png";
-import weddingGalleryImg from "@/assets/clients/the-photographer-house/wedding-gallery.png";
-import cinematicFilmsImg from "@/assets/clients/the-photographer-house/cinematic-films.png";
-import servicesCatalogueImg from "@/assets/clients/the-photographer-house/services-catalogue.png";
-import portfolioDirectoryImg from "@/assets/clients/the-photographer-house/portfolio-directory.png";
-import responsiveDesignImg from "@/assets/clients/the-photographer-house/responsive-design.png";
-import bookingEnquiryImg from "@/assets/clients/the-photographer-house/booking-enquiry.png";
+import { mediaUrl } from '@/utils/media';
+
+const coverDemoVideo = mediaUrl('clients/the-photographer-house/cover-demo.mp4');
+const coverImg = mediaUrl('clients/the-photographer-house/cover.jpg');
+const logoImg = mediaUrl('brand logo/the-photographer-house.png');
+const homepageHeroImg = mediaUrl('clients/the-photographer-house/homepage-hero.jpg');
+const homepageOverviewImg = mediaUrl('clients/the-photographer-house/homepage-overview.jpg');
+const weddingGalleryImg = mediaUrl('clients/the-photographer-house/wedding-gallery.jpg');
+const cinematicFilmsImg = mediaUrl('clients/the-photographer-house/cinematic-films.jpg');
+const servicesCatalogueImg = mediaUrl('clients/the-photographer-house/services-catalogue.jpg');
+const portfolioDirectoryImg = mediaUrl('clients/the-photographer-house/portfolio-directory.jpg');
+const responsiveDesignImg = mediaUrl('clients/the-photographer-house/responsive-design.jpg');
+const bookingEnquiryImg = mediaUrl('clients/the-photographer-house/booking-enquiry.jpg');
 
 export const thePhotographersHouse = {
     id: "the-photographers-house",

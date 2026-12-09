@@ -1,8 +1,10 @@
-import coverImg from "@/assets/pre-built/fence-fitting-website/cover.png";
-import homepageImg from "@/assets/pre-built/fence-fitting-website/homepage.png";
-import productsImg from "@/assets/pre-built/fence-fitting-website/product-catalogue.png";
-import productDetailImg from "@/assets/pre-built/fence-fitting-website/product-detail.png";
-import aboutImg from "@/assets/pre-built/fence-fitting-website/brand-story.png";
+import { mediaUrl } from '@/utils/media';
+
+const coverImg = mediaUrl('pre-built/fence-fitting-website/cover.jpg');
+const homepageImg = mediaUrl('pre-built/fence-fitting-website/homepage.jpg');
+const productsImg = mediaUrl('pre-built/fence-fitting-website/product-catalogue.jpg');
+const productDetailImg = mediaUrl('pre-built/fence-fitting-website/product-detail.jpg');
+const aboutImg = mediaUrl('pre-built/fence-fitting-website/brand-story.jpg');
 
 export const project = {
     id: "fence-fittings-website",

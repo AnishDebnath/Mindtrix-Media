@@ -2,10 +2,12 @@ import React, { useState, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence, Variants } from 'framer-motion';
 import { MediaPreview, isVideoAsset } from '@/components/ui';
+import { mediaUrl } from '@/utils/media';
 
-import rentaloneLogo from '@/assets/brand logo/rentalone.png';
-import digitalAlbumVideo from '@/assets/products/digital-album/cover-demo.mp4';
-import digitalInvitationVideo from '@/assets/products/digital-invitation/cover-demo.mp4';
+const rentaloneLogo = mediaUrl('brand logo/rentalone.png');
+const digitalAlbumVideo = mediaUrl('products/digital-album/cover-demo.mp4');
+const digitalInvitationVideo = mediaUrl('products/digital-invitation/cover-demo.mp4');
+
 
 export interface ProductCardItem {
     id: string;

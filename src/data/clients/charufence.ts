@@ -1,13 +1,15 @@
-import logoImg from "@/assets/brand logo/charu-enterprises.png";
-import coverDemoVideo from "@/assets/clients/charufence/cover-demo.mp4";
-import coverImg from "@/assets/clients/charufence/cover.png";
-import homeImg from "@/assets/clients/charufence/homepage.png";
-import catalogueImg from "@/assets/clients/charufence/product-catalogue.png";
-import productDetailImg from "@/assets/clients/charufence/product-detail.png";
-import grid1Img from "@/assets/clients/charufence/applications.png";
-import grid2Img from "@/assets/clients/charufence/manufacturing-quality.png";
-import shippingProcessImg from "@/assets/clients/charufence/shipping-process.png";
-import contactQuoteImg from "@/assets/clients/charufence/contact-quote.png";
+import { mediaUrl } from '@/utils/media';
+
+const logoImg = mediaUrl('brand logo/charu-enterprises.png');
+const coverDemoVideo = mediaUrl('clients/charufence/cover-demo.mp4');
+const coverImg = mediaUrl('clients/charufence/cover.jpg');
+const homeImg = mediaUrl('clients/charufence/homepage.jpg');
+const catalogueImg = mediaUrl('clients/charufence/product-catalogue.jpg');
+const productDetailImg = mediaUrl('clients/charufence/product-detail.jpg');
+const grid1Img = mediaUrl('clients/charufence/applications.jpg');
+const grid2Img = mediaUrl('clients/charufence/manufacturing-quality.jpg');
+const shippingProcessImg = mediaUrl('clients/charufence/shipping-process.jpg');
+const contactQuoteImg = mediaUrl('clients/charufence/contact-quote.jpg');
 
 export const charuFence = {
     id: "charufence",

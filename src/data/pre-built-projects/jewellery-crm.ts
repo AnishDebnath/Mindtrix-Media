@@ -1,9 +1,11 @@
-import coverImg from "@/assets/pre-built/jewellery-crm/cover.png";
-import dashboardImg from "@/assets/pre-built/jewellery-crm/dashboard.png";
-import posBillingImg from "@/assets/pre-built/jewellery-crm/pos-billing.png";
-import accountsImg from "@/assets/pre-built/jewellery-crm/finance-payroll.png";
-import customersImg from "@/assets/pre-built/jewellery-crm/customer-crm.png";
-import liveRatesImg from "@/assets/pre-built/jewellery-crm/live-rates.png";
+import { mediaUrl } from '@/utils/media';
+
+const coverImg = mediaUrl('pre-built/jewellery-crm/cover.jpg');
+const dashboardImg = mediaUrl('pre-built/jewellery-crm/dashboard.jpg');
+const posBillingImg = mediaUrl('pre-built/jewellery-crm/pos-billing.jpg');
+const accountsImg = mediaUrl('pre-built/jewellery-crm/finance-payroll.jpg');
+const customersImg = mediaUrl('pre-built/jewellery-crm/customer-crm.jpg');
+const liveRatesImg = mediaUrl('pre-built/jewellery-crm/live-rates.jpg');
 
 export const project = {
     id: "jewellery-crm",

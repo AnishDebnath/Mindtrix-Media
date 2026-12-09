@@ -5,6 +5,7 @@ import MarqueeTag from './MarqueeTag';
 import About from './About';
 import useSEO from '../../utils/useSEO';
 import { SITE_CONTACT, SOCIAL_LINKS } from '@/constants/site';
+import { mediaUrl } from '@/utils/media';
 
 const Advertisement = lazy(() => import('../../components/sections/Advertisement'));
 const WhyChooseUs = lazy(() => import('../../components/sections/WhyChooseUs'));
@@ -39,7 +40,7 @@ const Home: React.FC = () => {
                     '@id': 'https://mindtrixmedia.com/#organization',
                     name: 'Mindtrix Media',
                     url: 'https://mindtrixmedia.com',
-                    logo: 'https://mindtrixmedia.com/src/assets/mindtrix-media-logo.png',
+                    logo: mediaUrl('approach.jpg'),
                     description: 'Website development and software solutions agency specialising in custom CRM, ERP, SaaS and e-commerce platforms for businesses worldwide.',
                     address: { '@type': 'PostalAddress', addressLocality: SITE_CONTACT.locationShort, addressCountry: 'IN' },
                     contactPoint: { '@type': 'ContactPoint', contactType: 'customer support', email: SITE_CONTACT.email },

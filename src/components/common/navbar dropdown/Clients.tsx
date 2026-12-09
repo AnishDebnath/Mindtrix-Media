@@ -2,11 +2,13 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion, Variants } from 'framer-motion';
 
-import tphLogo from '@/assets/brand logo/the-photographer-house.png';
-import charuLogo from '@/assets/brand logo/charu-enterprises.png';
-import garulinkLogo from '@/assets/brand logo/gaurlink.png';
-import biswabanglaLogo from '@/assets/brand logo/biswabangla-nordic-association.png';
 import { prebuiltProjects } from '@/data/pre-built-projects';
+import { mediaUrl } from '@/utils/media';
+
+const tphLogo = mediaUrl('brand logo/the-photographer-house.png');
+const charuLogo = mediaUrl('brand logo/charu-enterprises.png');
+const garulinkLogo = mediaUrl('brand logo/gaurlink.png');
+const biswabanglaLogo = mediaUrl('brand logo/biswabangla-nordic-association.png');
 
 export interface ClientCardItem {
     id: string;

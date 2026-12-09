@@ -1,13 +1,15 @@
-import logoImg from "@/assets/brand logo/gaurlink.png";
-import coverDemoVideo from "@/assets/clients/gaurlink/cover-demo.mp4";
-import coverImg from "@/assets/clients/gaurlink/cover.png";
-import homeImg from "@/assets/clients/gaurlink/homepage.png";
-import trustImg from "@/assets/clients/gaurlink/manufacturing-credentials.png";
-import catalogueImg from "@/assets/clients/gaurlink/product-catalogue.png";
-import productDetailImg from "@/assets/clients/gaurlink/product-specifications.png";
-import orderingImg from "@/assets/clients/gaurlink/factory-direct-ordering-journey.png";
-import logisticsImg from "@/assets/clients/gaurlink/US-freight-coverage.png";
-import mobileImg from "@/assets/clients/gaurlink/wholesale-mobile-experience.png";
+import { mediaUrl } from '@/utils/media';
+
+const logoImg = mediaUrl('brand logo/gaurlink.png');
+const coverDemoVideo = mediaUrl('clients/gaurlink/cover-demo.mp4');
+const coverImg = mediaUrl('clients/gaurlink/cover.jpg');
+const homeImg = mediaUrl('clients/gaurlink/homepage.jpg');
+const trustImg = mediaUrl('clients/gaurlink/manufacturing-credentials.jpg');
+const catalogueImg = mediaUrl('clients/gaurlink/product-catalogue.jpg');
+const productDetailImg = mediaUrl('clients/gaurlink/product-specifications.jpg');
+const orderingImg = mediaUrl('clients/gaurlink/factory-direct-ordering-journey.jpg');
+const logisticsImg = mediaUrl('clients/gaurlink/US-freight-coverage.jpg');
+const mobileImg = mediaUrl('clients/gaurlink/wholesale-mobile-experience.jpg');
 
 export const gaurLink = {
     id: "gaurlink",

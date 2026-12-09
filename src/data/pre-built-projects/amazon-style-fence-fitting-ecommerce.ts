@@ -1,8 +1,10 @@
-import coverImg from "@/assets/pre-built/amazon-style-fence-fitting-ecommerce/cover.png";
-import homepageImg from "@/assets/pre-built/amazon-style-fence-fitting-ecommerce/homepage.png";
-import categoryImg from "@/assets/pre-built/amazon-style-fence-fitting-ecommerce/category-discovery.png";
-import productDetailImg from "@/assets/pre-built/amazon-style-fence-fitting-ecommerce/product-page.png";
-import cartImg from "@/assets/pre-built/amazon-style-fence-fitting-ecommerce/cart.png";
+import { mediaUrl } from '@/utils/media';
+
+const coverImg = mediaUrl('pre-built/amazon-style-fence-fitting-ecommerce/cover.jpg');
+const homepageImg = mediaUrl('pre-built/amazon-style-fence-fitting-ecommerce/homepage.jpg');
+const categoryImg = mediaUrl('pre-built/amazon-style-fence-fitting-ecommerce/category-discovery.jpg');
+const productDetailImg = mediaUrl('pre-built/amazon-style-fence-fitting-ecommerce/product-page.jpg');
+const cartImg = mediaUrl('pre-built/amazon-style-fence-fitting-ecommerce/cart.jpg');
 
 export const project = {
   id: "us-industrial-hardware-store",

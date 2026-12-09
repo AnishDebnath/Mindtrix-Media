@@ -1,10 +1,12 @@
-import freePrototypeImg from '@/assets/free-prototype.png';
-import customWebsiteImg from '@/assets/services/responsive-web-design.png';
-import brandingImg from '@/assets/creative.png';
-import digitalAlbumImg from '@/assets/products/digital-album/cover.png';
-import digitalInvitationImg from '@/assets/products/digital-invitation/cover.png';
-import rentalOneImg from '@/assets/products/rentalone/introducing-rentalone.png';
 import { SITE_URLS } from '@/constants/site';
+import { mediaUrl } from '@/utils/media';
+
+const freePrototypeImg = mediaUrl('free-prototype.png');
+const customWebsiteImg = mediaUrl('services/responsive-web-design.jpg');
+const brandingImg = mediaUrl('creative.jpg');
+const digitalAlbumImg = mediaUrl('products/digital-album/cover.jpg');
+const digitalInvitationImg = mediaUrl('products/digital-invitation/cover.jpg');
+const rentalOneImg = mediaUrl('products/rentalone/introducing-rentalone.jpg');
 
 export interface AdvertisementSlide {
     id: string;

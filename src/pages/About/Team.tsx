@@ -2,8 +2,10 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import TeamMember from './TeamMember';
 import TitleIconCapsule from '../../components/ui/TitleIconCapsule';
-import preetamImg from '../../assets/team/preetam.jpeg';
-import anishImg from '../../assets/team/anish.png';
+import { mediaUrl } from '@/utils/media';
+
+const preetamImg = mediaUrl('team/preetam.jpeg');
+const anishImg = mediaUrl('team/anish.jpg');
 
 const teamIcons = [
     { icon: 'groups', color: 'text-primary' },

@@ -1,12 +1,14 @@
-import logoImg from "@/assets/brand logo/rentalone.png";
-import coverImg from "@/assets/products/rentalone/introducing-rentalone.png";
-import discoveryImg from "@/assets/products/rentalone/product-discovery.png";
-import bookingImg from "@/assets/products/rentalone/booking-management.png";
-import qrImg from "@/assets/products/rentalone/qr-verification.png";
-import inventoryImg from "@/assets/products/rentalone/asset-tracking.png";
-import handoverImg from "@/assets/products/rentalone/handover-returns.png";
-import dashboardImg from "@/assets/products/rentalone/business-dashboard.png";
-import ecosystemImg from "@/assets/products/rentalone/complete-ecosystem.png";
+import { mediaUrl } from '@/utils/media';
+
+const logoImg = mediaUrl('brand logo/rentalone.png');
+const coverImg = mediaUrl('products/rentalone/introducing-rentalone.jpg');
+const discoveryImg = mediaUrl('products/rentalone/product-discovery.jpg');
+const bookingImg = mediaUrl('products/rentalone/booking-management.jpg');
+const qrImg = mediaUrl('products/rentalone/qr-verification.jpg');
+const inventoryImg = mediaUrl('products/rentalone/asset-tracking.jpg');
+const handoverImg = mediaUrl('products/rentalone/handover-returns.jpg');
+const dashboardImg = mediaUrl('products/rentalone/business-dashboard.jpg');
+const ecosystemImg = mediaUrl('products/rentalone/complete-ecosystem.jpg');
 
 export const rentalOne = {
   id: "rentalone-rental-management-software",

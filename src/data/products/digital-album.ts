@@ -1,8 +1,10 @@
-import coverDemoVideo from "@/assets/products/digital-album/cover-demo.mp4";
-import coverImg from "@/assets/products/digital-album/cover.png";
-import collectionImg from "@/assets/products/digital-album/collection.png";
-import anniversaryCoverImg from "@/assets/products/digital-album/anniversary-cover.png";
-import spreadOverviewImg from "@/assets/products/digital-album/spread-overview.png";
+import { mediaUrl } from '@/utils/media';
+
+const coverDemoVideo = mediaUrl('products/digital-album/cover-demo.mp4');
+const coverImg = mediaUrl('products/digital-album/cover.jpg');
+const collectionImg = mediaUrl('products/digital-album/collection.jpg');
+const anniversaryCoverImg = mediaUrl('products/digital-album/anniversary-cover.jpg');
+const spreadOverviewImg = mediaUrl('products/digital-album/spread-overview.jpg');
 
 export const digitalAlbum = {
   id: "digital-album",

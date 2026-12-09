@@ -9,7 +9,7 @@ interface ServiceCardProps {
     service: {
         title: string;
         description: string;
-        image: string;
+        image?: string;
         tags: string[];
         videoSrc?: string;
         posterSrc?: string;
@@ -66,7 +66,7 @@ const ServiceCard: React.FC<ServiceCardProps> = ({ service, index }) => {
                                         <div className="flex items-center justify-center w-full px-1.5 pt-0.5 pb-0.5">
                                             <div className="relative w-full aspect-[9/16] rounded-[14px] overflow-hidden shadow-lg border border-white/90 bg-black group/video">
                                                 <MediaPreview
-                                                    src={service.videoSrc || service.image}
+                                                    src={service.videoSrc}
                                                     alt={service.title}
                                                     className="w-full h-full object-cover group-hover/video:scale-105 transition-transform duration-500"
                                                 />

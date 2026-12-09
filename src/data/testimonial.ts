@@ -1,7 +1,9 @@
-import tphCover from "@/assets/clients/the-photographer-house/cover.png";
-import charuCover from "@/assets/clients/charufence/applications.png";
-import gaurLinkCover from "@/assets/clients/gaurlink/cover.png";
-import bnaCover from "@/assets/clients/biswabangla-nordic-association/opening-invitation.png";
+import { mediaUrl } from '@/utils/media';
+
+const tphCover = mediaUrl('clients/the-photographer-house/cover.jpg');
+const charuCover = mediaUrl('clients/charufence/applications.jpg');
+const gaurLinkCover = mediaUrl('clients/gaurlink/cover.jpg');
+const bnaCover = mediaUrl('clients/biswabangla-nordic-association/opening-invitation.jpg');
 
 export interface ImageTestimonial {
     name: string;

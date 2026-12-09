@@ -1,7 +1,9 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import TitleIconCapsule from '../../components/ui/TitleIconCapsule';
-import approachImg from '@/assets/approach.png';
+import { mediaUrl } from '@/utils/media';
+
+const approachImg = mediaUrl('approach.jpg');
 
 const missionIcons = [
     { icon: 'rocket_launch', color: 'text-primary' },

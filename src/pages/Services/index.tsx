@@ -57,7 +57,6 @@ const ServicesPage: React.FC = () => {
                                     title: item.title,
                                     description: item.description,
                                     tags: item.features,
-                                    image: servicesList[idx % servicesList.length].image,
                                     videoSrc: item.videoSrc,
                                     isCreative: true,
                                 }}

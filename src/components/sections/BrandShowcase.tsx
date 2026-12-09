@@ -1,13 +1,15 @@
 import React, { useRef, useState } from 'react';
 import { motion, useMotionValue, useAnimationFrame } from 'framer-motion';
+import { mediaUrl } from '@/utils/media';
 
-import tphLogo from '@/assets/brand logo/the-photographer-house.png';
-import charuLogo from '@/assets/brand logo/charu-enterprises.png';
-import crhLogo from '@/assets/brand logo/camera-rental-house.png';
-import goldLogo from '@/assets/brand logo/rajkiya-jewellers.png';
-import biswabanglaLogo from '@/assets/brand logo/biswabangla-nordic-association.png';
-import garulinkLogo from '@/assets/brand logo/gaurlink.png';
-import rentaloneLogo from '@/assets/brand logo/rentalone.png';
+const tphLogo = mediaUrl('brand logo/the-photographer-house.png');
+const charuLogo = mediaUrl('brand logo/charu-enterprises.png');
+const crhLogo = mediaUrl('brand logo/camera-rental-house.png');
+const goldLogo = mediaUrl('brand logo/rajkiya-jewellers.png');
+const biswabanglaLogo = mediaUrl('brand logo/biswabangla-nordic-association.png');
+const garulinkLogo = mediaUrl('brand logo/gaurlink.png');
+const rentaloneLogo = mediaUrl('brand logo/rentalone.png');
+
 
 const BrandShowcase: React.FC = () => {
     const brands = [

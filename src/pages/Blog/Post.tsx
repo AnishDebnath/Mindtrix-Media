@@ -6,6 +6,7 @@ import BlogCard from './Card';
 import { CTA } from '../../components/sections';
 import TitleIconCapsule from '../../components/ui/TitleIconCapsule';
 import useSEO from '../../utils/useSEO';
+import { mediaUrl } from '@/utils/media';
 
 const blogPostIcons = [
     { icon: 'article', color: 'text-primary' },
@@ -45,7 +46,7 @@ const BlogPost: React.FC = () => {
                         '@type': 'Organization',
                         name: 'Mindtrix Media',
                         url: 'https://mindtrixmedia.com',
-                        logo: { '@type': 'ImageObject', url: 'https://mindtrixmedia.com/src/assets/mindtrix-media-logo.png' },
+                        logo: { '@type': 'ImageObject', url: mediaUrl('approach.jpg') },
                     },
                     keywords: article.tags.join(', '),
                     mainEntityOfPage: { '@type': 'WebPage', '@id': `https://mindtrixmedia.com/blog/${article.id}` },

@@ -1,6 +1,8 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import aboutImg from '@/assets/about.png';
+import { mediaUrl } from '@/utils/media';
+
+const aboutImg = mediaUrl('about.jpg');
 
 const AboutHeroImage: React.FC = () => {
     return (

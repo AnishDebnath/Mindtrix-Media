@@ -1,13 +1,15 @@
-import customWebsiteDevImg from "@/assets/services/custom-website-development.png";
-import ecommerceSolutionsImg from "@/assets/services/ecommerce-solutions.png";
-import responsiveWebDesignImg from "@/assets/services/responsive-web-design.png";
-import seoPerformanceImg from "@/assets/services/seo-website-performance-optimization.jpeg";
-import brandingConsultingImg from "@/assets/services/branding-consulting.jpg";
-import websiteMaintenanceImg from "@/assets/services/website-maintenance-support.png";
-import websiteMigrationImg from "@/assets/services/website-migration-upgrade.png";
-import crmSystemImg from "@/assets/services/crm-system-development.png";
-import erpSoftwareImg from "@/assets/services/erp-software-development.png";
-import businessWebsiteImg from "@/assets/services/business-website-development.png";
+import { mediaUrl, creativeVideoUrl } from '@/utils/media';
+
+const customWebsiteDevImg = mediaUrl('services/custom-website-development.jpg');
+const ecommerceSolutionsImg = mediaUrl('services/ecommerce-solutions.jpg');
+const responsiveWebDesignImg = mediaUrl('services/responsive-web-design.jpg');
+const seoPerformanceImg = mediaUrl('services/seo-website-performance-optimization.jpg');
+const brandingConsultingImg = mediaUrl('services/branding-consulting.jpg');
+const websiteMaintenanceImg = mediaUrl('services/website-maintenance-support.jpg');
+const websiteMigrationImg = mediaUrl('services/website-migration-upgrade.jpg');
+const crmSystemImg = mediaUrl('services/crm-system-development.jpg');
+const erpSoftwareImg = mediaUrl('services/erp-software-development.jpg');
+const businessWebsiteImg = mediaUrl('services/business-website-development.jpg');
 
 export const servicesList = [
     {
@@ -72,8 +74,6 @@ export const servicesList = [
     }
 ];
 
-const CREATIVE_VIDEO_BASE = `${(import.meta.env.VITE_IMAGEKIT_BASE_URL || 'https://ik.imagekit.io/mindtrixmedia/Creative-Mindtrix-Media').replace(/\/+$/, '')}/videos`;
-
 export const creativeServices = [
     {
         id: 'ai-powered-product-advertising',
@@ -81,7 +81,7 @@ export const creativeServices = [
         title: 'AI-Powered Product Advertising',
         description: 'Turn product photos into cinematic video ads that boost sales.',
         features: ['Cinematic Product Commercials', 'Scroll-Stopping Social Ads', 'High-Converting Campaigns'],
-        videoSrc: `${CREATIVE_VIDEO_BASE}/fashion/luxury-perfume-noir-splash.mp4`,
+        videoSrc: creativeVideoUrl('fashion/luxury-perfume-noir-splash.mp4'),
     },
     {
         id: 'product-photography-ai-image-creation',
@@ -89,7 +89,7 @@ export const creativeServices = [
         title: 'Product Photography & AI Image Creation',
         description: 'Studio-quality photos with realistic AI backgrounds and lighting.',
         features: ['Studio Shots & Retouching', 'AI Lifestyle Environments', 'Clean Background Replacement'],
-        videoSrc: `${CREATIVE_VIDEO_BASE}/beauty/mens-luxury-perfume-nocturne.mp4`,
+        videoSrc: creativeVideoUrl('beauty/mens-luxury-perfume-nocturne.mp4'),
     },
     {
         id: 'social-media-reels-video-content',
@@ -97,7 +97,7 @@ export const creativeServices = [
         title: 'Social Media Reels & Video Content',
         description: 'Engaging 9:16 reels for Instagram, TikTok, and YouTube Shorts.',
         features: ['Instagram Reels & Shorts', 'Viral Product Hooks', 'Weekly Ready-to-Post Content'],
-        videoSrc: `${CREATIVE_VIDEO_BASE}/fashion/fashion-model-lookbook.mp4`,
+        videoSrc: creativeVideoUrl('fashion/fashion-model-lookbook.mp4'),
     },
     {
         id: 'digital-advertising-creatives',
@@ -105,7 +105,7 @@ export const creativeServices = [
         title: 'Digital Advertising Creatives',
         description: 'High-converting ad creatives for Meta, Google, and TikTok.',
         features: ['Feed & Story Ads', 'Google & YouTube Creatives', 'Offer & Discount Banners'],
-        videoSrc: `${CREATIVE_VIDEO_BASE}/beauty/beauty-lipstick-spotlight.mp4`,
+        videoSrc: creativeVideoUrl('beauty/beauty-lipstick-spotlight.mp4'),
     },
     {
         id: 'ai-spokesperson-ugc-videos',
@@ -113,7 +113,7 @@ export const creativeServices = [
         title: 'AI Spokesperson & UGC-Style Videos',
         description: 'Photorealistic AI presenters and authentic UGC product reviews.',
         features: ['AI Presenter Videos', 'Creator-Style UGC Reviews', 'Product Explainer Demos'],
-        videoSrc: `${CREATIVE_VIDEO_BASE}/fashion/sukoon-wellness-essentials.mp4`,
+        videoSrc: creativeVideoUrl('fashion/sukoon-wellness-essentials.mp4'),
     },
     {
         id: 'ecommerce-product-content',
@@ -121,7 +121,7 @@ export const creativeServices = [
         title: 'E-commerce Product Content',
         description: 'Clear product callouts, lifestyle shots, and shop banners.',
         features: ['Amazon & Shopify Images', 'Feature Callout Infographics', 'Store Banners & Catalogs'],
-        videoSrc: `${CREATIVE_VIDEO_BASE}/fashion/streetwear-tee-technical.mp4`,
+        videoSrc: creativeVideoUrl('fashion/streetwear-tee-technical.mp4'),
     },
     {
         id: 'brand-identity-graphic-design',
@@ -129,7 +129,7 @@ export const creativeServices = [
         title: 'Brand Identity & Graphic Design',
         description: 'Custom logo, premium packaging, and brand marketing graphics.',
         features: ['Logo & Visual Identity', 'Packaging & Label Design', 'Marketing Flyers & Graphics'],
-        videoSrc: `${CREATIVE_VIDEO_BASE}/commercials/gourmet-food-branding.mp4`,
+        videoSrc: creativeVideoUrl('commercials/gourmet-food-branding.mp4'),
     },
     {
         id: 'brand-campaign-creative-strategy',
@@ -137,6 +137,6 @@ export const creativeServices = [
         title: 'Brand Campaign & Creative Strategy',
         description: 'Campaign concepts, viral video scripts, and sales ad copy.',
         features: ['Creative Concepts & Direction', 'Launch & Seasonal Campaigns', 'Ad Scripts & Copywriting'],
-        videoSrc: `${CREATIVE_VIDEO_BASE}/fashion/paris-fashion-runway.mp4`,
+        videoSrc: creativeVideoUrl('fashion/paris-fashion-runway.mp4'),
     },
 ];

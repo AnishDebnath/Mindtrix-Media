@@ -1,9 +1,11 @@
-import coverImg from "@/assets/pre-built/digital-business-card/cover.png";
-import introImg from "@/assets/pre-built/digital-business-card/shareable-digital-business-card.png";
-import mobileMeetingImg from "@/assets/pre-built/digital-business-card/business-owner-meeting.png";
-import capabilityImg from "@/assets/pre-built/digital-business-card/manufacturing-capabilities.png";
-import trustImg from "@/assets/pre-built/digital-business-card/heritage-leadership-trust.png";
-import inquiryImg from "@/assets/pre-built/digital-business-card/contact-inquiry.png";
+import { mediaUrl } from '@/utils/media';
+
+const coverImg = mediaUrl('pre-built/digital-business-card/cover.jpg');
+const introImg = mediaUrl('pre-built/digital-business-card/shareable-digital-business-card.jpg');
+const mobileMeetingImg = mediaUrl('pre-built/digital-business-card/business-owner-meeting.jpg');
+const capabilityImg = mediaUrl('pre-built/digital-business-card/manufacturing-capabilities.jpg');
+const trustImg = mediaUrl('pre-built/digital-business-card/heritage-leadership-trust.jpg');
+const inquiryImg = mediaUrl('pre-built/digital-business-card/contact-inquiry.jpg');
 
 export const digitalBusinessCard = {
     id: "b2b-digital-business-card",

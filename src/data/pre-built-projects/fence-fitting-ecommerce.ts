@@ -1,9 +1,11 @@
-import coverImg from "@/assets/pre-built/fence-fitting-ecommerce/cover.png";
-import homeImg from "@/assets/pre-built/fence-fitting-ecommerce/homepage.png";
-import categoryImg from "@/assets/pre-built/fence-fitting-ecommerce/product-discovery.png";
-import cartImg from "@/assets/pre-built/fence-fitting-ecommerce/cart.png";
-import bulkQuoteImg from "@/assets/pre-built/fence-fitting-ecommerce/wholesale.png";
-import contactImg from "@/assets/pre-built/fence-fitting-ecommerce/support-manufacturing.png";
+import { mediaUrl } from '@/utils/media';
+
+const coverImg = mediaUrl('pre-built/fence-fitting-ecommerce/cover.jpg');
+const homeImg = mediaUrl('pre-built/fence-fitting-ecommerce/homepage.jpg');
+const categoryImg = mediaUrl('pre-built/fence-fitting-ecommerce/product-discovery.jpg');
+const cartImg = mediaUrl('pre-built/fence-fitting-ecommerce/cart.jpg');
+const bulkQuoteImg = mediaUrl('pre-built/fence-fitting-ecommerce/wholesale.jpg');
+const contactImg = mediaUrl('pre-built/fence-fitting-ecommerce/support-manufacturing.jpg');
 
 export const project = {
     id: "fence-fittings-ecommerce",
