@@ -16,7 +16,7 @@ interface SEOProps {
 }
 
 const BASE_URL = SITE_URLS.main;
-const DEFAULT_OG_IMAGE = `${BASE_URL}/og-image.png`;
+const DEFAULT_OG_IMAGE = `${BASE_URL}/og-cover.jpg`;
 
 const useSEO = ({
   title,
