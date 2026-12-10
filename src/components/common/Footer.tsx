@@ -151,8 +151,13 @@ const Footer: React.FC = () => {
                         <div className="absolute bottom-0 left-0 right-0 flex justify-center items-end pointer-events-none select-none">
                             <h1 className="text-[20vw] md:text-[18vw] lg:text-[16vw] 2xl:text-[14vw] font-black text-center text-slate-900/[0.07] dark:text-white/[0.05] leading-[0.75] tracking-tighter whitespace-nowrap font-display translate-y-[15%]">Mindtrix</h1>
                         </div>
-                        <div className="relative z-10 text-center">
+                        <div className="relative z-10 flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-5 text-center">
                             <p className="text-slate-500 text-xs md:text-sm font-medium">© All Right Reserved by Mindtrix Media - 2025</p>
+                            <div className="flex items-center gap-4 text-xs md:text-sm font-medium text-slate-500">
+                                <Link to="/privacy-policy" className="hover:text-primary transition-colors">Privacy Policy</Link>
+                                <span className="text-slate-300 dark:text-neutral-700">|</span>
+                                <Link to="/terms-and-conditions" className="hover:text-primary transition-colors">Terms &amp; Conditions</Link>
+                            </div>
                         </div>
                     </div>
                 </div>

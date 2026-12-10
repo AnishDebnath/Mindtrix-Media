@@ -8,6 +8,12 @@ export const SITE_CONTACT = {
     mailto: 'mailto:mindtrixmediaindia@gmail.com',
     phoneDisplay: '+91 89100 92451',
     phoneHref: 'tel:+918910092451',
+    secondaryPhoneDisplay: '+91 90736 04457',
+    secondaryPhoneHref: 'tel:+919073604457',
+    phones: [
+        { display: '+91 89100 92451', href: 'tel:+918910092451' },
+        { display: '+91 90736 04457', href: 'tel:+919073604457' },
+    ],
     location: 'Kolkata, India',
     locationShort: 'Kolkata',
 } as const;

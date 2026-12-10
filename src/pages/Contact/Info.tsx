@@ -20,8 +20,7 @@ const contactInfo = [
     },
     {
         title: "Call Us",
-        value: SITE_CONTACT.phoneDisplay,
-        href: SITE_CONTACT.phoneHref,
+        items: SITE_CONTACT.phones.map((p) => ({ value: p.display, href: p.href })),
         icon: "call",
         color: "blue"
     },
@@ -106,14 +105,30 @@ const ContactInfo: React.FC = () => {
                         </div>
                         <div>
                             <h3 className="text-[10px] md:text-xs font-medium uppercase tracking-wider text-slate-500 dark:text-neutral-400 mb-0.5">{info.title}</h3>
-                            <a
-                                href={info.href}
-                                target={info.title === "Office" ? "_blank" : undefined}
-                                rel={info.title === "Office" ? "noopener noreferrer" : undefined}
-                                className="text-sm sm:text-base font-semibold text-slate-900 dark:text-white hover:text-primary dark:hover:text-secondary transition-colors duration-300"
-                            >
-                                {info.value}
-                            </a>
+                            {'items' in info && info.items ? (
+                                <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
+                                    {info.items.map((item, idx) => (
+                                        <React.Fragment key={item.href}>
+                                            {idx > 0 && <span className="text-slate-300 dark:text-neutral-600">/</span>}
+                                            <a
+                                                href={item.href}
+                                                className="text-sm sm:text-base font-semibold text-slate-900 dark:text-white hover:text-primary dark:hover:text-secondary transition-colors duration-300"
+                                            >
+                                                {item.value}
+                                            </a>
+                                        </React.Fragment>
+                                    ))}
+                                </div>
+                            ) : (
+                                <a
+                                    href={info.href}
+                                    target={info.title === "Office" ? "_blank" : undefined}
+                                    rel={info.title === "Office" ? "noopener noreferrer" : undefined}
+                                    className="text-sm sm:text-base font-semibold text-slate-900 dark:text-white hover:text-primary dark:hover:text-secondary transition-colors duration-300"
+                                >
+                                    {info.value}
+                                </a>
+                            )}
                         </div>
                     </div>
                 ))}

@@ -58,6 +58,20 @@
     <priority>0.8</priority>
   </url>
 
+  <url>
+    <loc>https://mindtrixmedia.com/privacy-policy</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <url>
+    <loc>https://mindtrixmedia.com/terms-and-conditions</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
   <!-- Product Detail Pages -->
   <url>
     <loc>https://mindtrixmedia.com/product/ecommerce-pro-template</loc>

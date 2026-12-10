@@ -13,6 +13,8 @@ const FreePrototypePage = lazy(() => import('./pages/FreePrototype'));
 const ProductDetail = lazy(() => import('./pages/ProjectDetails'));
 const BlogPost = lazy(() => import('./pages/Blog/Post'));
 const Careers = lazy(() => import('./pages/Careers'));
+const PrivacyPolicy = lazy(() => import('./pages/PrivacyPolicy'));
+const TermsConditions = lazy(() => import('./pages/TermsConditions'));
 const Footer = lazy(() => import('./components/common/Footer'));
 
 import { Navbar, MobileNavbar } from './components/common';
@@ -77,6 +79,8 @@ const AppContent: React.FC<{ darkMode: boolean; toggleTheme: () => void }> = ({ 
                 <Route path="/contact" element={<Contact />} />
                 <Route path="/careers" element={<Careers />} />
                 <Route path="/free-prototype" element={<FreePrototypePage />} />
+                <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+                <Route path="/terms-and-conditions" element={<TermsConditions />} />
               </Routes>
               <div className="w-full max-w-[1440px] mx-auto">
                 <Footer />
